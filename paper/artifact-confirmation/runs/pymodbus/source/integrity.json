@@ -1,0 +1,149 @@
+{
+  "project_dir": ".",
+  "head": "bf97423c1188bf854ae5dc680f8810f161aa37e3",
+  "tree": "fbb2400f3721b245bcf21c7528b74923b40637d3",
+  "source_archive_sha256": "9709482aad15b2768675af7c6ee6120388b004611189302ba1ae416915573596",
+  "working_tree_clean": true,
+  "working_tree_changes": [],
+  "signature_policy": "report",
+  "signatures": [
+    {
+      "sha": "bf97423c1188bf854ae5dc680f8810f161aa37e3",
+      "source": "git",
+      "reason": "unsigned",
+      "class": "unsigned"
+    },
+    {
+      "sha": "57226d5d8ac2dd02ad5fa22749740e3030589ab7",
+      "source": "git",
+      "reason": "unsigned",
+      "class": "unsigned"
+    },
+    {
+      "sha": "fe85d9d2c70cea5ed5c0b712071500a685ad1a8f",
+      "source": "git",
+      "reason": "unsigned",
+      "class": "unsigned"
+    },
+    {
+      "sha": "fd9d3f22c30e70f100f6e6e628ba1e42c769206d",
+      "source": "git",
+      "reason": "unsigned",
+      "class": "unsigned"
+    },
+    {
+      "sha": "9541bcf511a12fd6660db68515c6f7c5460a021e",
+      "source": "git",
+      "reason": "unsigned",
+      "class": "unsigned"
+    },
+    {
+      "sha": "fc3694ac8b9d74cfa103f7d76dacefe1669d9fee",
+      "source": "git",
+      "reason": "unsigned",
+      "class": "unsigned"
+    },
+    {
+      "sha": "e7c5cc043f4ca95b37f9532935b352f850f11eeb",
+      "source": "git",
+      "reason": "unsigned",
+      "class": "unsigned"
+    },
+    {
+      "sha": "cd70e065f1e6ecd567d6d56691b3595a6b739dbb",
+      "source": "git",
+      "reason": "unsigned",
+      "class": "unsigned"
+    },
+    {
+      "sha": "413b85ea2ade3b3b48d512b89d7e880147ab8cf5",
+      "source": "git",
+      "reason": "unsigned",
+      "class": "unsigned"
+    },
+    {
+      "sha": "23eaf5830c929ddd5aae4edecab5467c067a00fe",
+      "source": "git",
+      "reason": "unsigned",
+      "class": "unsigned"
+    },
+    {
+      "sha": "176f8153c5757693d5572dbdcf41860593594276",
+      "source": "git",
+      "reason": "unsigned",
+      "class": "unsigned"
+    },
+    {
+      "sha": "9c9fc278800ee750aba73d765f6d1a2d00713e3a",
+      "source": "git",
+      "reason": "unsigned",
+      "class": "unsigned"
+    },
+    {
+      "sha": "747e9e2835519a6aa54ff951360d5906d2b7678c",
+      "source": "git",
+      "reason": "unsigned",
+      "class": "unsigned"
+    },
+    {
+      "sha": "fe7d25cb564233d466ab4b85189d75a0e6e14674",
+      "source": "git",
+      "reason": "unsigned",
+      "class": "unsigned"
+    },
+    {
+      "sha": "8309a7101b5bf4dde24cdd33aab3e7a60575f866",
+      "source": "git",
+      "reason": "unsigned",
+      "class": "unsigned"
+    },
+    {
+      "sha": "0cdb29456c33774ea0269dd4f5c8cd70bb61b70e",
+      "source": "git",
+      "reason": "unsigned",
+      "class": "unsigned"
+    },
+    {
+      "sha": "d46d96ac4b932646e18610bf947beda19653b15c",
+      "source": "git",
+      "reason": "unsigned",
+      "class": "unsigned"
+    },
+    {
+      "sha": "7509a6b204e5c8a1cf9f67f4acf5e1c8db400017",
+      "source": "git",
+      "reason": "unknown_key",
+      "class": "unverifiable"
+    },
+    {
+      "sha": "b6d6c460f4762b403f50a919fc074b8dea73a854",
+      "source": "git",
+      "reason": "unknown_key",
+      "class": "unverifiable"
+    },
+    {
+      "sha": "c50599b80752255517c2370cf3b62b0cb8c61f32",
+      "source": "git",
+      "reason": "unknown_key",
+      "class": "unverifiable"
+    },
+    {
+      "sha": "0ccfdb4b160c6d1f8de078f7a3e2dfedcbe91498",
+      "source": "git",
+      "reason": "unknown_key",
+      "class": "unverifiable"
+    },
+    {
+      "sha": "a24350d9377d4e9b40924e5eeefa7d3db8ee97de",
+      "source": "git",
+      "reason": "unsigned",
+      "class": "unsigned"
+    }
+  ],
+  "signature_counts": {
+    "verified": 0,
+    "unsigned": 18,
+    "unverifiable": 4,
+    "bad": 0
+  }
+}

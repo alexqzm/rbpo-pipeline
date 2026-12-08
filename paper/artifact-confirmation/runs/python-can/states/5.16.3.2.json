@@ -1,0 +1,12 @@
+{
+  "artifact": "5.16.3.2",
+  "state": "P",
+  "files": [
+    "sca/sbom.cdx.json"
+  ],
+  "summary": {
+    "components": 7
+  },
+  "note": "компонентов с указанием версии и источника (purl): 7",
+  "producer": "syft"
+}

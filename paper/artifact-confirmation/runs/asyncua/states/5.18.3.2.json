@@ -1,0 +1,24 @@
+{
+  "artifact": "5.18.3.2",
+  "state": "F",
+  "files": [
+    "tests/junit.xml",
+    "tests/test.log"
+  ],
+  "summary": {
+    "tests": 1241,
+    "failures": 2,
+    "errors": 0,
+    "skipped": 8,
+    "failed": [
+      "tests.test_xml::test_xml_import_companion_specifications[client]",
+      "tests.test_xml::test_xml_import_companion_specifications[server]"
+    ],
+    "timestamps": [
+      "2026-12-07T23:02:57.096160+03:00"
+    ],
+    "exit_code": 1
+  },
+  "note": "тестов 1241, не прошли 2: tests.test_xml::test_xml_import_companion_specifications[client], tests.test_xml::test_xml_import_companion_specifications[server]",
+  "producer": "junit"
+}

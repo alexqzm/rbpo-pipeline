@@ -1,0 +1,45 @@
+{
+  "role": "build",
+  "command": "python -m pip install build==1.6.1 && python -m build --outdir dist .",
+  "project_dir": "/home/claude/run/ws/cantools/src",
+  "dist": "dist",
+  "head": "53a6c6bd39624bf21c9746cabd24f8de977ab8e0",
+  "source_date_epoch": "1796373501",
+  "started": "2026-12-07T19:53:31Z",
+  "finished": "2026-12-07T19:53:37Z",
+  "duration_s": 5.7,
+  "exit_code": 0,
+  "log_sha256": "4b6a312980bbae49c5c1b8a99afb3eab3cd41b1254dcd1ec01c9e668c243ad78",
+  "outputs": [
+    {
+      "path": "cantools-45.3.1-py3-none-any.whl",
+      "sha256": "7a573aaefff510f21aac550789eca2df3608ad235e0510d67046af4d7de7ae74",
+      "size": 179071
+    },
+    {
+      "path": "cantools-45.3.1.tar.gz",
+      "sha256": "9db6f8738baf19dc047c3d562f72ce0dd5d197d094a8238c411f6f787527db52",
+      "size": 1094769
+    }
+  ],
+  "runner": {
+    "RUNNER_NAME": "",
+    "RUNNER_OS": "",
+    "RUNNER_ARCH": "",
+    "RUNNER_ENVIRONMENT": "",
+    "ImageOS": "",
+    "ImageVersion": ""
+  },
+  "run": {
+    "GITHUB_REPOSITORY": "cantools/cantools",
+    "GITHUB_SHA": "",
+    "GITHUB_REF": "refs/tags/45.3.1",
+    "GITHUB_RUN_ID": "",
+    "GITHUB_RUN_ATTEMPT": "",
+    "GITHUB_WORKFLOW_REF": "",
+    "GITHUB_JOB": "",
+    "GITHUB_EVENT_NAME": "push",
+    "GITHUB_ACTOR": "",
+    "GITHUB_SERVER_URL": ""
+  }
+}

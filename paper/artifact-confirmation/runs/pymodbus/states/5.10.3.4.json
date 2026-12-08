@@ -1,0 +1,21 @@
+{
+  "artifact": "5.10.3.4",
+  "state": "P",
+  "files": [
+    "sast/semgrep.triaged.sarif",
+    "sast/semgrep.sarif"
+  ],
+  "summary": {
+    "results": 2,
+    "by_level": {
+      "warning": 2
+    },
+    "by_verdict": {
+      "untriaged": 2
+    },
+    "blocking": 0,
+    "fail_on": "error"
+  },
+  "note": "всего срабатываний 2; не ниже уровня «error» — все размечены (ложные или принятые с обоснованием)",
+  "producer": "semgrep"
+}

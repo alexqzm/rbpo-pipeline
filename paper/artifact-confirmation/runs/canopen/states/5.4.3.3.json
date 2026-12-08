@@ -1,0 +1,16 @@
+{
+  "artifact": "5.4.3.3",
+  "state": "P",
+  "files": [
+    "source/changes.json"
+  ],
+  "summary": {
+    "commits": 2,
+    "files": 2,
+    "project_files": 2,
+    "software": 1,
+    "documentation": 1
+  },
+  "note": "выпуск: предыдущий тег..текущий тег; коммитов 2, изменённых файлов 2 в репозитории (ПО 1, документация 1)",
+  "producer": "git"
+}

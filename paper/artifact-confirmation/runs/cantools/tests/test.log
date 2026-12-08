@@ -1,0 +1,821 @@
+[1m============================= test session starts ==============================[0m
+platform linux -- Python 3.13.18, pytest-7.4.4, pluggy-1.7.0 -- /home/claude/run/ws/cantools/venv-analyze/bin/python
+cachedir: .pytest_cache
+rootdir: /home/claude/run/ws/cantools/src
+configfile: tox.ini
+testpaths: tests
+[1mcollecting ... [0mcollected 651 items
+
+tests/test_autosar.py::CanToolsAutosarTest::test_autosar3_e2e_profile2 [32mPASSED[0m[32m [  0%][0m
+tests/test_autosar.py::CanToolsAutosarTest::test_autosar4_e2e [32mPASSED[0m[32m     [  0%][0m
+tests/test_autosar.py::CanToolsAutosarTest::test_autosar4_e2e_profile5 [32mPASSED[0m[32m [  0%][0m
+tests/test_autosar.py::CanToolsAutosarTest::test_autosar4_secoc [32mPASSED[0m[32m   [  0%][0m
+tests/test_command_line.py::CanToolsCommandLineTest::test_convert [32mPASSED[0m[32m [  0%][0m
+tests/test_command_line.py::CanToolsCommandLineTest::test_convert_bad_outfile [32mPASSED[0m[32m [  0%][0m
+tests/test_command_line.py::CanToolsCommandLineTest::test_decode [32mPASSED[0m[32m  [  1%][0m
+tests/test_command_line.py::CanToolsCommandLineTest::test_decode_can_fd [32mPASSED[0m[32m [  1%][0m
+tests/test_command_line.py::CanToolsCommandLineTest::test_decode_distinguishes_standard_and_extended_frame_ids [32mPASSED[0m[32m [  1%][0m
+tests/test_command_line.py::CanToolsCommandLineTest::test_decode_log_format [32mPASSED[0m[32m [  1%][0m
+tests/test_command_line.py::CanToolsCommandLineTest::test_decode_muxed_data [32mPASSED[0m[32m [  1%][0m
+tests/test_command_line.py::CanToolsCommandLineTest::test_decode_no_decode_choices_contained_message [32mPASSED[0m[32m [  1%][0m
+tests/test_command_line.py::CanToolsCommandLineTest::test_decode_single_line_muxed_data [32mPASSED[0m[32m [  1%][0m
+tests/test_command_line.py::CanToolsCommandLineTest::test_decode_single_line_undecodable_contained_message [32mPASSED[0m[32m [  2%][0m
+tests/test_command_line.py::CanToolsCommandLineTest::test_decode_timestamp_absolute [32mPASSED[0m[32m [  2%][0m
+tests/test_command_line.py::CanToolsCommandLineTest::test_decode_timestamp_zero [32mPASSED[0m[32m [  2%][0m
+tests/test_command_line.py::CanToolsCommandLineTest::test_dump [32mPASSED[0m[32m    [  2%][0m
+tests/test_command_line.py::CanToolsCommandLineTest::test_dump_j1939 [32mPASSED[0m[32m [  2%][0m
+tests/test_command_line.py::CanToolsCommandLineTest::test_dump_no_sender [32mPASSED[0m[32m [  2%][0m
+tests/test_command_line.py::CanToolsCommandLineTest::test_dump_signal_choices [32mPASSED[0m[32m [  3%][0m
+tests/test_command_line.py::CanToolsCommandLineTest::test_dump_with_comments [32mPASSED[0m[32m [  3%][0m
+tests/test_command_line.py::CanToolsCommandLineTest::test_dump_with_comments_mux [32mPASSED[0m[32m [  3%][0m
+tests/test_command_line.py::CanToolsCommandLineTest::test_generate_c_source [32mPASSED[0m[32m [  3%][0m
+tests/test_command_line.py::CanToolsCommandLineTest::test_generate_c_source_bit_fields [32mPASSED[0m[32m [  3%][0m
+tests/test_command_line.py::CanToolsCommandLineTest::test_generate_c_source_c_keyword_signal_names [32mPASSED[0m[32m [  3%][0m
+tests/test_command_line.py::CanToolsCommandLineTest::test_generate_c_source_comment_delimiters [32mPASSED[0m[32m [  3%][0m
+tests/test_command_line.py::CanToolsCommandLineTest::test_generate_c_source_database_name [32mPASSED[0m[32m [  4%][0m
+tests/test_command_line.py::CanToolsCommandLineTest::test_generate_c_source_generate_fuzzer [32mPASSED[0m[32m [  4%][0m
+tests/test_command_line.py::CanToolsCommandLineTest::test_generate_c_source_is_in_phys_range [32mPASSED[0m[32m [  4%][0m
+tests/test_command_line.py::CanToolsCommandLineTest::test_generate_c_source_is_in_phys_range_use_float [32mPASSED[0m[32m [  4%][0m
+tests/test_command_line.py::CanToolsCommandLineTest::test_generate_c_source_is_in_range_negative_scaling [32mPASSED[0m[32m [  4%][0m
+tests/test_command_line.py::CanToolsCommandLineTest::test_generate_c_source_no_signal_encode_decode [32mPASSED[0m[32m [  4%][0m
+tests/test_command_line.py::CanToolsCommandLineTest::test_generate_c_source_sender_node [32mPASSED[0m[32m [  5%][0m
+tests/test_command_line.py::CanToolsCommandLineTest::test_generate_c_source_sender_node_no_signal_encode_decode [32mPASSED[0m[32m [  5%][0m
+tests/test_command_line.py::CanToolsCommandLineTest::test_generate_c_source_sym [32mPASSED[0m[32m [  5%][0m
+tests/test_command_line.py::CanToolsCommandLineTest::test_generate_c_source_working_directory [32mPASSED[0m[32m [  5%][0m
+tests/test_command_line.py::CanToolsCommandLineTest::test_single_line_decode [32mPASSED[0m[32m [  5%][0m
+tests/test_command_line.py::CanToolsCommandLineTest::test_single_line_decode_log_format [32mPASSED[0m[32m [  5%][0m
+tests/test_conversion.py::TestConversions::test_base_conversion_factory [32mPASSED[0m[32m [  5%][0m
+tests/test_conversion.py::TestConversions::test_identity_conversion [32mPASSED[0m[32m [  6%][0m
+tests/test_conversion.py::TestConversions::test_linear_conversion [32mPASSED[0m[32m [  6%][0m
+tests/test_conversion.py::TestConversions::test_linear_integer_conversion [32mPASSED[0m[32m [  6%][0m
+tests/test_conversion.py::TestNamedSignalConversion::test_choice_to_number [32mPASSED[0m[32m [  6%][0m
+tests/test_conversion.py::TestNamedSignalConversion::test_choice_to_number_with_invalid_choice [32mPASSED[0m[32m [  6%][0m
+tests/test_conversion.py::TestNamedSignalConversion::test_raw_to_scaled [32mPASSED[0m[32m [  6%][0m
+tests/test_conversion.py::TestNamedSignalConversion::test_raw_to_scaled_with_choice [32mPASSED[0m[32m [  7%][0m
+tests/test_conversion.py::TestNamedSignalConversion::test_raw_to_scaled_without_choice [32mPASSED[0m[32m [  7%][0m
+tests/test_conversion.py::TestNamedSignalConversion::test_scaled_to_raw_with_choice [32mPASSED[0m[32m [  7%][0m
+tests/test_conversion.py::TestNamedSignalConversion::test_scaled_to_raw_without_choice [32mPASSED[0m[32m [  7%][0m
+tests/test_convert.py::CanToolsConvertFullTest::test_dbc_dump_default_sort_signals [32mPASSED[0m[32m [  7%][0m
+tests/test_convert.py::CanToolsConvertFullTest::test_dbc_dump_default_sort_signals2 [32mPASSED[0m[32m [  7%][0m
+tests/test_convert.py::CanToolsConvertFullTest::test_dbc_dump_sort_signals_by_name [32mPASSED[0m[32m [  7%][0m
+tests/test_convert.py::CanToolsConvertFullTest::test_dbc_load_and_dump [32mPASSED[0m[32m [  8%][0m
+tests/test_convert.py::CanToolsConvertFullTest::test_dbc_load_can_dump_canfd [32mPASSED[0m[32m [  8%][0m
+tests/test_convert.py::CanToolsConvertFullTest::test_kcd_dump_default_sort_signals [32mPASSED[0m[32m [  8%][0m
+tests/test_convert.py::CanToolsConvertFullTest::test_kcd_dump_sort_signals_by_name [32mPASSED[0m[32m [  8%][0m
+tests/test_convert.py::CanToolsConvertFullTest::test_sym_to_dbc__compare_databases [32mPASSED[0m[32m [  8%][0m
+tests/test_convert.py::CanToolsConvertFullTest::test_sym_to_dbc__compare_files [32mPASSED[0m[32m [  8%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_DAI_namespace [32mPASSED[0m[32m  [  9%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_add_bad_kcd_string [32mPASSED[0m[32m [  9%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_add_bad_sym_string [32mPASSED[0m[32m [  9%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_add_two_dbc_files [32mPASSED[0m[32m [  9%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_arxml_global_comment [32mPASSED[0m[32m [  9%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_arxml_to_dbc_preserves_fd_baudrate [32mPASSED[0m[32m [  9%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_arxml_version [32mPASSED[0m[32m  [  9%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_as_kcd_string [32mPASSED[0m[32m  [ 10%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_as_kcd_string_undeclared_nodes [32mPASSED[0m[32m [ 10%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_as_sym_string_dbc_hex_multiplexer_ids [32mPASSED[0m[32m [ 10%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_as_sym_string_dbc_multiline_comment [32mPASSED[0m[32m [ 10%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_as_sym_string_empty_database [32mPASSED[0m[32m [ 10%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_as_sym_string_hex_multiplexer_ids [32mPASSED[0m[32m [ 10%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_as_sym_string_kcd_same_signal_name_in_several_messages [32mPASSED[0m[32m [ 11%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_as_sym_string_last_message_without_signals [32mPASSED[0m[32m [ 11%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_as_sym_string_multiline_comments [32mPASSED[0m[32m [ 11%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_as_sym_string_multiple_multiplexer_values [32mPASSED[0m[32m [ 11%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_as_sym_string_multiplexer_comment [32mPASSED[0m[32m [ 11%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_as_sym_string_same_signal_name_in_several_messages [32mPASSED[0m[32m [ 11%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_as_sym_string_several_multiplexers [32mPASSED[0m[32m [ 11%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_attributes [32mPASSED[0m[32m     [ 12%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_auto_message_length_kcd [32mPASSED[0m[32m [ 12%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_big_endian [32mPASSED[0m[32m     [ 12%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_big_endian_no_decode_choices [32mPASSED[0m[32m [ 12%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_big_numbers [32mPASSED[0m[32m    [ 12%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_bus [32mPASSED[0m[32m            [ 12%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_cache_env_var [32mPASSED[0m[32m  [ 13%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_cache_prune_choices [32mPASSED[0m[32m [ 13%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_cache_warning_when_diskcache_unavailable [32mPASSED[0m[32m [ 13%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_comments_hex_and_motorola_sym [32mPASSED[0m[32m [ 13%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_cp1252_dbc [32mPASSED[0m[32m     [ 13%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_database_comment [32mPASSED[0m[32m [ 13%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_database_comment_bare [32mPASSED[0m[32m [ 13%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_database_comment_import [32mPASSED[0m[32m [ 14%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_database_comment_reparses_legacy_cache [32mPASSED[0m[32m [ 14%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_database_comment_set_and_clear [32mPASSED[0m[32m [ 14%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_database_signals_check_failure [32mPASSED[0m[32m [ 14%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_database_version [32mPASSED[0m[32m [ 14%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dbc_BU_BO_REL [32mPASSED[0m[32m  [ 14%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dbc_attribute_definition_ignores_extra_bounds [32mPASSED[0m[32m [ 15%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dbc_attribute_rejects_non_word_values_0_spaces [32mPASSED[0m[32m [ 15%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dbc_attribute_rejects_non_word_values_1_hyphen [32mPASSED[0m[32m [ 15%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dbc_attribute_rejects_non_word_values_2_dot [32mPASSED[0m[32m [ 15%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dbc_attribute_rejects_non_word_values_3_digit_prefix [32mPASSED[0m[32m [ 15%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dbc_attribute_rejects_non_word_values_4_keyword [32mPASSED[0m[32m [ 15%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dbc_attribute_rejects_non_word_values_5_missing [32mPASSED[0m[32m [ 15%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dbc_attribute_string_values_0_bare [32mPASSED[0m[32m [ 16%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dbc_attribute_string_values_1_underscore [32mPASSED[0m[32m [ 16%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dbc_attribute_string_values_2_quoted [32mPASSED[0m[32m [ 16%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dbc_attribute_string_values_3_empty [32mPASSED[0m[32m [ 16%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dbc_attribute_string_values_4_punctuation [32mPASSED[0m[32m [ 16%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dbc_attribute_string_values_5_keyword [32mPASSED[0m[32m [ 16%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dbc_attribute_string_values_6_number [32mPASSED[0m[32m [ 17%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dbc_attribute_string_values_7_scientific [32mPASSED[0m[32m [ 17%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dbc_attribute_string_values_with_escaped_quote [32mPASSED[0m[32m [ 17%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dbc_database_and_node_comments_are_separate [32mPASSED[0m[32m [ 17%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dbc_database_comment_round_trip_0_build [32mPASSED[0m[32m [ 17%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dbc_database_comment_round_trip_1_quoted [32mPASSED[0m[32m [ 17%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dbc_database_comment_round_trip_2_path [32mPASSED[0m[32m [ 17%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dbc_database_comment_round_trip_3_multiline [32mPASSED[0m[32m [ 18%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dbc_database_comment_round_trip_4_unicode [32mPASSED[0m[32m [ 18%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dbc_database_comment_round_trip_5_empty [32mPASSED[0m[32m [ 18%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dbc_dump_file_preserves_fd_baudrate [32mPASSED[0m[32m [ 18%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dbc_dump_keeps_loaded_reserved_frame_format [32mPASSED[0m[32m [ 18%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dbc_dump_spn [32mPASSED[0m[32m   [ 18%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dbc_dump_val_table [32mPASSED[0m[32m [ 19%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dbc_gensigstartval_from_raw_initial [32mPASSED[0m[32m [ 19%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dbc_issue_199_more_than_11_bits_standard_frame_id [32mPASSED[0m[32m [ 19%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dbc_issue_199_more_than_29_bits_extended_frame_id [32mPASSED[0m[32m [ 19%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dbc_issue_228_empty_signal_groups [32mPASSED[0m[32m [ 19%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dbc_load_bus_fd_baudrate [32mPASSED[0m[32m [ 19%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dbc_load_bus_fd_baudrate_alias [32mPASSED[0m[32m [ 19%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dbc_load_bus_float_baudrate [32mPASSED[0m[32m [ 20%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dbc_load_choices [32mPASSED[0m[32m [ 20%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dbc_load_choices_issue_with_name [32mPASSED[0m[32m [ 20%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dbc_load_empty_choice [32mPASSED[0m[32m [ 20%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dbc_modify_names [32mPASSED[0m[32m [ 20%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dbc_numeric_attribute_rejects_word_0_integer [32mPASSED[0m[32m [ 20%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dbc_numeric_attribute_rejects_word_1_hex [32mPASSED[0m[32m [ 21%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dbc_numeric_attribute_rejects_word_2_float [32mPASSED[0m[32m [ 21%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dbc_numeric_attribute_rejects_word_3_enum [32mPASSED[0m[32m [ 21%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dbc_parse_error_messages [32mPASSED[0m[32m [ 21%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dbc_remove_special_chars [32mPASSED[0m[33m [ 21%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dbc_shorten_long_names [32mPASSED[0m[33m [ 21%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dbc_signal_initial_value [32mPASSED[0m[33m [ 21%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dbc_sort_attribute_signals [32mPASSED[0m[33m [ 22%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dbc_sort_attributes [32mPASSED[0m[33m [ 22%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dbc_sort_choices [32mPASSED[0m[33m [ 22%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dbc_unquoted_attributes [32mPASSED[0m[33m [ 22%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dbc_vframeformat_without_default [32mPASSED[0m[33m [ 22%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dbc_with_signal_groups [32mPASSED[0m[33m [ 22%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_decode_truncated_multiplexed [32mPASSED[0m[33m [ 23%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_default_sort_signals [32mPASSED[0m[33m [ 23%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dont_sort_signals [32mPASSED[0m[33m [ 23%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dump_and_load_equivalence_00_dbc [32mPASSED[0m[33m [ 23%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dump_and_load_equivalence_01_dbc [32mPASSED[0m[33m [ 23%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dump_and_load_equivalence_02_dbc [32mPASSED[0m[33m [ 23%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dump_and_load_equivalence_03_dbc [32mPASSED[0m[33m [ 23%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dump_and_load_equivalence_04_dbc [32mPASSED[0m[33m [ 24%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dump_and_load_equivalence_05_dbc [32mPASSED[0m[33m [ 24%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dump_and_load_equivalence_06_dbc [32mPASSED[0m[33m [ 24%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dump_and_load_equivalence_07_dbc [32mPASSED[0m[33m [ 24%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dump_and_load_equivalence_08_dbc [32mPASSED[0m[33m [ 24%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dump_and_load_equivalence_09_dbc [32mPASSED[0m[33m [ 24%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dump_and_load_equivalence_10_kcd [32mPASSED[0m[33m [ 25%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dump_and_load_equivalence_11_sym [32mPASSED[0m[33m [ 25%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dump_and_load_equivalence_12_sym [32mPASSED[0m[33m [ 25%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dump_and_load_equivalence_13_sym [32mPASSED[0m[33m [ 25%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_dump_file_with_database_comment [32mPASSED[0m[33m [ 25%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_ecu_extract_arxml [32mPASSED[0m[33m [ 25%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_emc32 [32mPASSED[0m[33m          [ 25%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_empty_6_0_sym [32mPASSED[0m[33m  [ 26%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_empty_enum_6_0_sym [32mPASSED[0m[33m [ 26%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_empty_kcd [32mPASSED[0m[33m      [ 26%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_empty_ns_dbc [32mPASSED[0m[33m   [ 26%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_encode_decode_containers [32mPASSED[0m[33m [ 26%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_encode_decode_containers_little_endian_header [32mPASSED[0m[33m [ 26%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_encode_decode_no_scaling [32mPASSED[0m[33m [ 27%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_encode_decode_no_scaling_no_decode_choices [32mPASSED[0m[33m [ 27%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_encode_mixed_signal [32mPASSED[0m[33m [ 27%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_encode_signal_strict [32mPASSED[0m[33m [ 27%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_encode_signal_strict_negative_scaling_00_Error [32mPASSED[0m[33m [ 27%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_encode_signal_strict_negative_scaling_01_Error [32mPASSED[0m[33m [ 27%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_encode_signal_strict_negative_scaling_02_Init [32mPASSED[0m[33m [ 27%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_encode_signal_strict_negative_scaling_03_Init [32mPASSED[0m[33m [ 28%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_encode_signal_strict_negative_scaling_04 [32mPASSED[0m[33m [ 28%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_encode_signal_strict_negative_scaling_05 [32mPASSED[0m[33m [ 28%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_encode_signal_strict_negative_scaling_06 [32mPASSED[0m[33m [ 28%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_encode_signal_strict_negative_scaling_07 [32mPASSED[0m[33m [ 28%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_encode_signal_strict_negative_scaling_08 [32mPASSED[0m[33m [ 28%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_encode_signal_strict_negative_scaling_09 [32mPASSED[0m[33m [ 29%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_encode_signal_strict_negative_scaling_10 [32mPASSED[0m[33m [ 29%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_encode_signal_strict_negative_scaling_11 [32mPASSED[0m[33m [ 29%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_encode_signal_strict_negative_scaling_12 [32mPASSED[0m[33m [ 29%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_encode_signal_strict_negative_scaling_13 [32mPASSED[0m[33m [ 29%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_encode_signal_strict_negative_scaling_14 [32mPASSED[0m[33m [ 29%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_encode_signal_strict_negative_scaling_15 [32mPASSED[0m[33m [ 29%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_encode_signal_strict_negative_scaling_16 [32mPASSED[0m[33m [ 30%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_encode_signal_strict_negative_scaling_17 [32mPASSED[0m[33m [ 30%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_encode_signal_strict_negative_scaling_18 [32mPASSED[0m[33m [ 30%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_environment_variable_data [32mPASSED[0m[33m [ 30%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_environment_variable_multiple_access_nodes [32mPASSED[0m[33m [ 30%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_event_attributes [32mPASSED[0m[33m [ 30%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_exceptions_picklable [32mPASSED[0m[33m [ 31%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_extended_id_dump [32mPASSED[0m[33m [ 31%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_extended_id_sym_dump [32mPASSED[0m[33m [ 31%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_fd_dbc_dump_after_clearing_fd [32mPASSED[0m[33m [ 31%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_fd_dbc_dump_with_classic_frame_format_choices [32mPASSED[0m[33m [ 31%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_fd_dbc_dump_with_integer_frame_format_range [32mPASSED[0m[33m [ 31%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_fd_dbc_without_bus_type_dumps_no_new_definitions [32mPASSED[0m[33m [ 31%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_fd_detection [32mPASSED[0m[33m   [ 32%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_fd_detection_int [32mPASSED[0m[33m [ 32%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_fd_frames_from_arxml_dump_to_dbc [32mPASSED[0m[33m [ 32%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_fd_types_sym [32mPASSED[0m[33m   [ 32%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_files_raise_only_parse_error [32mPASSED[0m[33m [ 32%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_float_dbc [32mPASSED[0m[33m      [ 32%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_foobar [32mPASSED[0m[33m         [ 33%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_foobar_decode_masked_frame_id [32mPASSED[0m[33m [ 33%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_foobar_encode_decode [32mPASSED[0m[33m [ 33%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_foobar_encode_decode_frame_ids [32mPASSED[0m[33m [ 33%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_gather_signals [32mPASSED[0m[33m [ 33%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_get_bus_by_name [32mPASSED[0m[33m [ 33%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_get_message_by_frame_id_and_name [32mPASSED[0m[33m [ 33%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_get_node_by_name [32mPASSED[0m[33m [ 34%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_get_signal_by_name [32mPASSED[0m[33m [ 34%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_illegal_namespace [32mPASSED[0m[33m [ 34%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_illegal_root [32mPASSED[0m[33m   [ 34%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_illegal_version [32mPASSED[0m[33m [ 34%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_int_vframeformat_default_value [32mPASSED[0m[33m [ 34%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_int_vframeformat_dump [32mPASSED[0m[33m [ 35%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_invalid_kcd [32mPASSED[0m[33m    [ 35%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_issue_138 [32mPASSED[0m[33m      [ 35%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_issue_163_dbc_newlines [32mPASSED[0m[33m [ 35%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_issue_167_long_names_from_scratch [32mPASSED[0m[33m [ 35%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_issue_168_upper_case_file_extension [32mPASSED[0m[33m [ 35%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_issue_184_cascaded_multiplexors [32mPASSED[0m[33m [ 35%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_issue_184_independent_multiplexors [32mPASSED[0m[33m [ 36%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_issue_184_multiple_mux_values [32mPASSED[0m[33m [ 36%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_issue_207_tolerate_plus_in_dbc_sig_def [32mPASSED[0m[33m [ 36%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_issue_62 [32mPASSED[0m[33m       [ 36%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_issue_63 [32mPASSED[0m[33m       [ 36%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_issue_784_ba_rel_uses_shortened_signal_name [32mPASSED[0m[33m [ 36%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_j1939_dbc [32mPASSED[0m[33m      [ 37%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_j1939_frame_id_pack_bad_data [32mPASSED[0m[33m [ 37%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_j1939_frame_id_pack_unpack [32mPASSED[0m[33m [ 37%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_j1939_frame_id_unpack_bad_data [32mPASSED[0m[33m [ 37%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_j1939_pgn_pack_bad_data [32mPASSED[0m[33m [ 37%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_j1939_pgn_pack_unpack [32mPASSED[0m[33m [ 37%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_j1939_pgn_unpack_bad_data [32mPASSED[0m[33m [ 37%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_jopp_5_0_sym [32mPASSED[0m[33m   [ 38%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_jopp_6_0_sym [32mPASSED[0m[33m   [ 38%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_jopp_6_0_sym_re_read [32mPASSED[0m[33m [ 38%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_kcd_blank_document_preserves_existing_comment [32mPASSED[0m[33m [ 38%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_kcd_document_comment [32mPASSED[0m[33m [ 38%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_kcd_document_comment_reparses_legacy_cache [32mPASSED[0m[33m [ 38%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_little_endian_no_decode_choices [32mPASSED[0m[33m [ 39%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_load_bad_format [32mPASSED[0m[33m [ 39%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_load_file_encoding [32mPASSED[0m[33m [ 39%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_load_file_with_database_format [32mPASSED[0m[33m [ 39%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_load_string_does_not_warn_about_a_format_error [32mPASSED[0m[33m [ 39%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_load_string_probing [32mPASSED[0m[33m [ 39%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_load_string_sort_signals_exception [32mPASSED[0m[33m [ 39%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_load_string_still_reports_a_bad_format [32mPASSED[0m[33m [ 40%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_load_string_warns_about_an_unrelated_error [32mPASSED[0m[33m [ 40%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_long_names_converter [32mPASSED[0m[33m [ 40%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_long_names_dbc [32mPASSED[0m[33m [ 40%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_long_names_multiple_relations [32mPASSED[0m[33m [ 40%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_malformed_content_raises_parse_error [32mPASSED[0m[33m [ 40%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_malformed_string_raises_parse_error [32mPASSED[0m[33m [ 41%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_missing_dbc_specifics [32mPASSED[0m[33m [ 41%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_motohawk [32mPASSED[0m[33m       [ 41%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_motohawk_decode_truncated [32mPASSED[0m[33m [ 41%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_motohawk_encode_decode [32mPASSED[0m[33m [ 41%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_multiline_enum_sym_parsing [32mPASSED[0m[33m [ 41%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_multiline_notes_kcd [32mPASSED[0m[33m [ 41%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_multiple_senders [32mPASSED[0m[33m [ 42%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_multiplex [32mPASSED[0m[33m      [ 42%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_multiplex_2 [32mPASSED[0m[33m    [ 42%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_multiplex_allow_unknown_mux [32mPASSED[0m[33m [ 42%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_multiplex_allow_unknown_mux_extended [32mPASSED[0m[33m [ 42%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_multiplex_bad_multiplexer [32mPASSED[0m[33m [ 42%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_multiplex_choices [32mPASSED[0m[33m [ 43%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_multiplex_choices_padding_one [32mPASSED[0m[33m [ 43%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_multiplex_dump [32mPASSED[0m[33m [ 43%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_multiplex_extended [32mPASSED[0m[33m [ 43%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_multiplex_sym_dump [32mPASSED[0m[33m [ 43%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_multiplex_sym_with_empty_signal_name_dump [32mPASSED[0m[33m [ 43%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_multiplexed_sections_with_different_lengths_sym [32mPASSED[0m[33m [ 43%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_multiplexed_variables_sym [32mPASSED[0m[33m [ 44%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_no_compu_method_category_arxml [32mPASSED[0m[33m [ 44%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_num [32mPASSED[0m[33m            [ 44%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_overlapping_big_endian_signals_decode_and_encode [32mPASSED[0m[33m [ 44%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_overlapping_little_endian_signals_decode_and_encode [32mPASSED[0m[33m [ 44%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_overlapping_multiplexed_signals_decode_and_encode [32mPASSED[0m[33m [ 44%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_overlapping_signals_issue_205_sym [32mPASSED[0m[33m [ 45%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_overlapping_signals_padding [32mPASSED[0m[33m [ 45%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_padding_bit_order [32mPASSED[0m[33m [ 45%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_padding_one [32mPASSED[0m[33m    [ 45%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_performance_big_endian_signals [32mPASSED[0m[33m [ 45%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_receive_6_0_sym [32mPASSED[0m[33m [ 45%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_refresh [32mPASSED[0m[33m        [ 45%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_relation_attributes [32mPASSED[0m[33m [ 46%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_relation_environment_variable_attributes [32mPASSED[0m[33m [ 46%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_relation_message_attributes [32mPASSED[0m[33m [ 46%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_send_6_0_sym [32mPASSED[0m[33m   [ 46%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_sendreceive_6_0_sym [32mPASSED[0m[33m [ 46%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_setters [32mPASSED[0m[33m        [ 46%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_signal_types_6_0_sym [32mPASSED[0m[33m [ 47%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_signed_dbc [32mPASSED[0m[33m     [ 47%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_socialledge [32mPASSED[0m[33m    [ 47%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_socialledge_encode_decode_mux_0 [32mPASSED[0m[33m [ 47%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_socialledge_encode_decode_mux_1 [32mPASSED[0m[33m [ 47%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_sort_signals_by_name [32mPASSED[0m[33m [ 47%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_special_chars_6_0_sym [32mPASSED[0m[33m [ 47%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_strict_load [32mPASSED[0m[33m    [ 48%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_strict_multiplexer [32mPASSED[0m[33m [ 48%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_strict_no_multiplexer [32mPASSED[0m[33m [ 48%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_string_attribute_definition_dump [32mPASSED[0m[33m [ 48%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_string_attribute_escaping_dump_0_empty [32mPASSED[0m[33m [ 48%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_string_attribute_escaping_dump_1_plain [32mPASSED[0m[33m [ 48%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_string_attribute_escaping_dump_2_quotes [32mPASSED[0m[33m [ 49%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_string_attribute_escaping_dump_3_only_quotes [32mPASSED[0m[33m [ 49%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_string_attribute_escaping_dump_4_backslashes [32mPASSED[0m[33m [ 49%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_string_attribute_escaping_dump_5_backslash_before_quote [32mPASSED[0m[33m [ 49%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_string_attribute_escaping_dump_6_two_backslashes_before_quote [32mPASSED[0m[33m [ 49%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_system_3_arxml [32mPASSED[0m[33m [ 49%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_system_4_arxml [32mPASSED[0m[33m [ 49%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_system_arxml_float_values [32mPASSED[0m[33m [ 50%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_system_arxml_traversal [32mPASSED[0m[33m [ 50%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_system_bad_root_tag [32mPASSED[0m[33m [ 50%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_system_float_enumeration_limits_arxml [32mPASSED[0m[33m [ 50%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_system_float_limits_and_missing_compu_scale_arxml [32mPASSED[0m[33m [ 50%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_system_missing_denominator_arxml [32mPASSED[0m[33m [ 50%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_system_missing_factor_arxml [32mPASSED[0m[33m [ 50%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_system_missing_rational_arxml [32mPASSED[0m[33m [ 51%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_the_homer [32mPASSED[0m[33m      [ 51%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_the_homer_encode_decode_big_endian [32mPASSED[0m[33m [ 51%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_the_homer_encode_decode_choice_scaling [32mPASSED[0m[33m [ 51%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_the_homer_encode_decode_choices [32mPASSED[0m[33m [ 51%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_the_homer_encode_decode_signed [32mPASSED[0m[33m [ 51%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_the_homer_encode_length [32mPASSED[0m[33m [ 52%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_the_homer_float [32mPASSED[0m[33m [ 52%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_timing [32mPASSED[0m[33m         [ 52%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_type_parameter_overrides_is_extended_sym [32mPASSED[0m[33m [ 52%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_unsupported_autosar_version_arxml [32mPASSED[0m[33m [ 52%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_unused_bit_pattern [32mPASSED[0m[33m [ 52%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_variables_color_enum_6_0_sym [32mPASSED[0m[33m [ 52%][0m
+tests/test_database.py::CanToolsDatabaseTest::test_vehicle [32mPASSED[0m[33m        [ 53%][0m
+tests/test_database_merge.py::DatabaseMetadataMergeTest::test_arxml_import_merges_global_comment_languages [32mPASSED[0m[33m [ 53%][0m
+tests/test_database_merge.py::DatabaseMetadataMergeTest::test_autosar_metadata_survives_other_format_addition_0_dbc [32mPASSED[0m[33m [ 53%][0m
+tests/test_database_merge.py::DatabaseMetadataMergeTest::test_autosar_metadata_survives_other_format_addition_1_kcd [32mPASSED[0m[33m [ 53%][0m
+tests/test_database_merge.py::DatabaseMetadataMergeTest::test_autosar_metadata_survives_other_format_addition_2_sym [32mPASSED[0m[33m [ 53%][0m
+tests/test_database_merge.py::DatabaseMetadataMergeTest::test_disjoint_dbc_metadata_and_containers_are_preserved [32mPASSED[0m[33m [ 53%][0m
+tests/test_database_merge.py::DatabaseMetadataMergeTest::test_duplicate_nodes_and_buses_merge_metadata_in_first_seen_order [32mPASSED[0m[33m [ 54%][0m
+tests/test_database_merge.py::DatabaseMetadataMergeTest::test_environment_variable_collision_replaces_whole_variable [32mPASSED[0m[33m [ 54%][0m
+tests/test_database_merge.py::DatabaseMetadataMergeTest::test_failed_import_preserves_global_comment [32mPASSED[0m[33m [ 54%][0m
+tests/test_database_merge.py::DatabaseMetadataMergeTest::test_global_attribute_and_value_table_collisions_use_incoming_values [32mPASSED[0m[33m [ 54%][0m
+tests/test_database_merge.py::DatabaseMetadataMergeTest::test_import_without_global_comment_preserves_existing_0_dbc [32mPASSED[0m[33m [ 54%][0m
+tests/test_database_merge.py::DatabaseMetadataMergeTest::test_import_without_global_comment_preserves_existing_1_kcd [32mPASSED[0m[33m [ 54%][0m
+tests/test_database_merge.py::DatabaseMetadataMergeTest::test_import_without_global_comment_preserves_existing_2_sym [32mPASSED[0m[33m [ 54%][0m
+tests/test_database_merge.py::DatabaseMetadataMergeTest::test_incoming_arxml_metadata_replaces_previous_specifics [32mPASSED[0m[33m [ 55%][0m
+tests/test_database_merge.py::DatabaseMetadataMergeTest::test_incoming_version_policy_0_empty [32mPASSED[0m[33m [ 55%][0m
+tests/test_database_merge.py::DatabaseMetadataMergeTest::test_incoming_version_policy_1_absent [32mPASSED[0m[33m [ 55%][0m
+tests/test_database_merge.py::DatabaseMetadataMergeTest::test_incoming_version_policy_2_value [32mPASSED[0m[33m [ 55%][0m
+tests/test_database_merge.py::DatabaseMetadataMergeTest::test_incompatible_attribute_definition_is_atomic_0_kind [32mPASSED[0m[33m [ 55%][0m
+tests/test_database_merge.py::DatabaseMetadataMergeTest::test_incompatible_attribute_definition_is_atomic_1_type [32mPASSED[0m[33m [ 55%][0m
+tests/test_database_merge.py::DatabaseMetadataMergeTest::test_incompatible_attribute_definition_is_atomic_2_minimum [32mPASSED[0m[33m [ 56%][0m
+tests/test_database_merge.py::DatabaseMetadataMergeTest::test_incompatible_attribute_definition_is_atomic_3_maximum [32mPASSED[0m[33m [ 56%][0m
+tests/test_database_merge.py::DatabaseMetadataMergeTest::test_incompatible_attribute_definition_is_atomic_4_default [32mPASSED[0m[33m [ 56%][0m
+tests/test_database_merge.py::DatabaseMetadataMergeTest::test_incompatible_attribute_definition_is_atomic_5_choices [32mPASSED[0m[33m [ 56%][0m
+tests/test_database_merge.py::DatabaseMetadataMergeTest::test_incompatible_relation_definition_is_atomic_0_kind [32mPASSED[0m[33m [ 56%][0m
+tests/test_database_merge.py::DatabaseMetadataMergeTest::test_incompatible_relation_definition_is_atomic_1_type [32mPASSED[0m[33m [ 56%][0m
+tests/test_database_merge.py::DatabaseMetadataMergeTest::test_incompatible_relation_definition_is_atomic_2_minimum [32mPASSED[0m[33m [ 56%][0m
+tests/test_database_merge.py::DatabaseMetadataMergeTest::test_incompatible_relation_definition_is_atomic_3_maximum [32mPASSED[0m[33m [ 57%][0m
+tests/test_database_merge.py::DatabaseMetadataMergeTest::test_incompatible_relation_definition_is_atomic_4_default [32mPASSED[0m[33m [ 57%][0m
+tests/test_database_merge.py::DatabaseMetadataMergeTest::test_incompatible_relation_definition_is_atomic_5_choices [32mPASSED[0m[33m [ 57%][0m
+tests/test_database_merge.py::DatabaseMetadataMergeTest::test_message_addition_failure_leaves_database_unchanged [32mPASSED[0m[33m [ 57%][0m
+tests/test_database_merge.py::DatabaseMetadataMergeTest::test_message_append_and_lookup_policy [32mPASSED[0m[33m [ 57%][0m
+tests/test_database_merge.py::DatabaseMetadataMergeTest::test_metadata_survives_format_addition_0_dbc [32mPASSED[0m[33m [ 57%][0m
+tests/test_database_merge.py::DatabaseMetadataMergeTest::test_metadata_survives_format_addition_1_kcd [32mPASSED[0m[33m [ 58%][0m
+tests/test_database_merge.py::DatabaseMetadataMergeTest::test_metadata_survives_format_addition_2_sym [32mPASSED[0m[33m [ 58%][0m
+tests/test_database_merge.py::DatabaseMetadataMergeTest::test_metadata_survives_format_addition_3_arxml [32mPASSED[0m[33m [ 58%][0m
+tests/test_database_merge.py::DatabaseMetadataMergeTest::test_nested_relation_siblings_survive_addition [32mPASSED[0m[33m [ 58%][0m
+tests/test_database_merge.py::DatabaseMetadataMergeTest::test_original_metadata_roundtrips [32mPASSED[0m[33m [ 58%][0m
+tests/test_database_merge.py::DatabaseMetadataMergeTest::test_parse_failure_leaves_database_unchanged_0_dbc [32mPASSED[0m[33m [ 58%][0m
+tests/test_database_merge.py::DatabaseMetadataMergeTest::test_parse_failure_leaves_database_unchanged_1_kcd [32mPASSED[0m[33m [ 58%][0m
+tests/test_database_merge.py::DatabaseMetadataMergeTest::test_parse_failure_leaves_database_unchanged_2_sym [32mPASSED[0m[33m [ 59%][0m
+tests/test_database_merge.py::DatabaseMetadataMergeTest::test_parse_failure_leaves_database_unchanged_3_arxml [32mPASSED[0m[33m [ 59%][0m
+tests/test_database_merge.py::DatabaseMetadataMergeTest::test_relation_leaf_collision_retains_siblings_and_original_containers [32mPASSED[0m[33m [ 59%][0m
+tests/test_database_merge.py::DbcAttributeEqualityTest::test_attribute_equality_compares_value_and_definition [32mPASSED[0m[33m [ 59%][0m
+tests/test_database_merge.py::DbcAttributeEqualityTest::test_definition_equality_compares_all_fields_0_name [32mPASSED[0m[33m [ 59%][0m
+tests/test_database_merge.py::DbcAttributeEqualityTest::test_definition_equality_compares_all_fields_1_default_value [32mPASSED[0m[33m [ 59%][0m
+tests/test_database_merge.py::DbcAttributeEqualityTest::test_definition_equality_compares_all_fields_2_kind [32mPASSED[0m[33m [ 60%][0m
+tests/test_database_merge.py::DbcAttributeEqualityTest::test_definition_equality_compares_all_fields_3_type_name [32mPASSED[0m[33m [ 60%][0m
+tests/test_database_merge.py::DbcAttributeEqualityTest::test_definition_equality_compares_all_fields_4_minimum [32mPASSED[0m[33m [ 60%][0m
+tests/test_database_merge.py::DbcAttributeEqualityTest::test_definition_equality_compares_all_fields_5_maximum [32mPASSED[0m[33m [ 60%][0m
+tests/test_database_merge.py::DbcAttributeEqualityTest::test_definition_equality_compares_all_fields_6_choices [32mPASSED[0m[33m [ 60%][0m
+tests/test_database_merge.py::DbcAttributeEqualityTest::test_unrelated_objects_are_not_equal [32mPASSED[0m[33m [ 60%][0m
+tests/test_database_utils.py::CanToolsDatabaseUtilsTest::test_cdd_offset_to_dbc_start_bit_00_BE_0_8 [32mPASSED[0m[33m [ 60%][0m
+tests/test_database_utils.py::CanToolsDatabaseUtilsTest::test_cdd_offset_to_dbc_start_bit_01_LE_0_8 [32mPASSED[0m[33m [ 61%][0m
+tests/test_database_utils.py::CanToolsDatabaseUtilsTest::test_cdd_offset_to_dbc_start_bit_02_BE_0_4 [32mPASSED[0m[33m [ 61%][0m
+tests/test_database_utils.py::CanToolsDatabaseUtilsTest::test_cdd_offset_to_dbc_start_bit_03_LE_0_4 [32mPASSED[0m[33m [ 61%][0m
+tests/test_database_utils.py::CanToolsDatabaseUtilsTest::test_cdd_offset_to_dbc_start_bit_04_BE_4_4 [32mPASSED[0m[33m [ 61%][0m
+tests/test_database_utils.py::CanToolsDatabaseUtilsTest::test_cdd_offset_to_dbc_start_bit_05_LE_4_4 [32mPASSED[0m[33m [ 61%][0m
+tests/test_database_utils.py::CanToolsDatabaseUtilsTest::test_cdd_offset_to_dbc_start_bit_06_BE_0_16 [32mPASSED[0m[33m [ 61%][0m
+tests/test_database_utils.py::CanToolsDatabaseUtilsTest::test_cdd_offset_to_dbc_start_bit_07_LE_0_16 [32mPASSED[0m[33m [ 62%][0m
+tests/test_database_utils.py::CanToolsDatabaseUtilsTest::test_cdd_offset_to_dbc_start_bit_08_BE_0_32 [32mPASSED[0m[33m [ 62%][0m
+tests/test_database_utils.py::CanToolsDatabaseUtilsTest::test_cdd_offset_to_dbc_start_bit_09_LE_0_32 [32mPASSED[0m[33m [ 62%][0m
+tests/test_database_utils.py::CanToolsDatabaseUtilsTest::test_cdd_offset_to_dbc_start_bit_10_BE_32_16 [32mPASSED[0m[33m [ 62%][0m
+tests/test_database_utils.py::CanToolsDatabaseUtilsTest::test_cdd_offset_to_dbc_start_bit_11_LE_32_16 [32mPASSED[0m[33m [ 62%][0m
+tests/test_database_utils.py::CanToolsDatabaseUtilsTest::test_sawtooth_to_network_bitnum_00_0 [32mPASSED[0m[33m [ 62%][0m
+tests/test_database_utils.py::CanToolsDatabaseUtilsTest::test_sawtooth_to_network_bitnum_01_1 [32mPASSED[0m[33m [ 62%][0m
+tests/test_database_utils.py::CanToolsDatabaseUtilsTest::test_sawtooth_to_network_bitnum_02_2 [32mPASSED[0m[33m [ 63%][0m
+tests/test_database_utils.py::CanToolsDatabaseUtilsTest::test_sawtooth_to_network_bitnum_03_3 [32mPASSED[0m[33m [ 63%][0m
+tests/test_database_utils.py::CanToolsDatabaseUtilsTest::test_sawtooth_to_network_bitnum_04_4 [32mPASSED[0m[33m [ 63%][0m
+tests/test_database_utils.py::CanToolsDatabaseUtilsTest::test_sawtooth_to_network_bitnum_05_5 [32mPASSED[0m[33m [ 63%][0m
+tests/test_database_utils.py::CanToolsDatabaseUtilsTest::test_sawtooth_to_network_bitnum_06_6 [32mPASSED[0m[33m [ 63%][0m
+tests/test_database_utils.py::CanToolsDatabaseUtilsTest::test_sawtooth_to_network_bitnum_07_7 [32mPASSED[0m[33m [ 63%][0m
+tests/test_database_utils.py::CanToolsDatabaseUtilsTest::test_sawtooth_to_network_bitnum_08_8 [32mPASSED[0m[33m [ 64%][0m
+tests/test_database_utils.py::CanToolsDatabaseUtilsTest::test_sawtooth_to_network_bitnum_09_15 [32mPASSED[0m[33m [ 64%][0m
+tests/test_database_utils.py::CanToolsDatabaseUtilsTest::test_sawtooth_to_network_bitnum_10_32 [32mPASSED[0m[33m [ 64%][0m
+tests/test_database_utils.py::CanToolsDatabaseUtilsTest::test_sawtooth_to_network_bitnum_11_64 [32mPASSED[0m[33m [ 64%][0m
+tests/test_database_utils.py::CanToolsDatabaseUtilsTest::test_sawtooth_to_network_bitnum_12_65 [32mPASSED[0m[33m [ 64%][0m
+tests/test_dbc_display_text.py::DbcDisplayTextTest::test_choice_round_trip_0_empty [32mPASSED[0m[33m [ 64%][0m
+tests/test_dbc_display_text.py::DbcDisplayTextTest::test_choice_round_trip_1_plain [32mPASSED[0m[33m [ 64%][0m
+tests/test_dbc_display_text.py::DbcDisplayTextTest::test_choice_round_trip_2_quotes [32mPASSED[0m[33m [ 65%][0m
+tests/test_dbc_display_text.py::DbcDisplayTextTest::test_choice_round_trip_3_only_quotes [32mPASSED[0m[33m [ 65%][0m
+tests/test_dbc_display_text.py::DbcDisplayTextTest::test_choice_round_trip_4_backslashes [32mPASSED[0m[33m [ 65%][0m
+tests/test_dbc_display_text.py::DbcDisplayTextTest::test_choice_round_trip_5_backslash_before_quote [32mPASSED[0m[33m [ 65%][0m
+tests/test_dbc_display_text.py::DbcDisplayTextTest::test_choice_round_trip_6_two_backslashes_before_quote [32mPASSED[0m[33m [ 65%][0m
+tests/test_dbc_display_text.py::DbcDisplayTextTest::test_choice_round_trip_7_unicode [32mPASSED[0m[33m [ 65%][0m
+tests/test_dbc_display_text.py::DbcDisplayTextTest::test_unit_round_trip_0_empty [32mPASSED[0m[33m [ 66%][0m
+tests/test_dbc_display_text.py::DbcDisplayTextTest::test_unit_round_trip_1_plain [32mPASSED[0m[33m [ 66%][0m
+tests/test_dbc_display_text.py::DbcDisplayTextTest::test_unit_round_trip_2_quotes [32mPASSED[0m[33m [ 66%][0m
+tests/test_dbc_display_text.py::DbcDisplayTextTest::test_unit_round_trip_3_only_quotes [32mPASSED[0m[33m [ 66%][0m
+tests/test_dbc_display_text.py::DbcDisplayTextTest::test_unit_round_trip_4_backslashes [32mPASSED[0m[33m [ 66%][0m
+tests/test_dbc_display_text.py::DbcDisplayTextTest::test_unit_round_trip_5_backslash_before_quote [32mPASSED[0m[33m [ 66%][0m
+tests/test_dbc_display_text.py::DbcDisplayTextTest::test_unit_round_trip_6_two_backslashes_before_quote [32mPASSED[0m[33m [ 66%][0m
+tests/test_dbc_display_text.py::DbcDisplayTextTest::test_unit_round_trip_7_unicode [32mPASSED[0m[33m [ 67%][0m
+tests/test_dbc_display_text.py::DbcDisplayTextTest::test_value_table_round_trip_0_empty [32mPASSED[0m[33m [ 67%][0m
+tests/test_dbc_display_text.py::DbcDisplayTextTest::test_value_table_round_trip_1_plain [32mPASSED[0m[33m [ 67%][0m
+tests/test_dbc_display_text.py::DbcDisplayTextTest::test_value_table_round_trip_2_quotes [32mPASSED[0m[33m [ 67%][0m
+tests/test_dbc_display_text.py::DbcDisplayTextTest::test_value_table_round_trip_3_only_quotes [32mPASSED[0m[33m [ 67%][0m
+tests/test_dbc_display_text.py::DbcDisplayTextTest::test_value_table_round_trip_4_backslashes [32mPASSED[0m[33m [ 67%][0m
+tests/test_dbc_display_text.py::DbcDisplayTextTest::test_value_table_round_trip_5_backslash_before_quote [32mPASSED[0m[33m [ 68%][0m
+tests/test_dbc_display_text.py::DbcDisplayTextTest::test_value_table_round_trip_6_two_backslashes_before_quote [32mPASSED[0m[33m [ 68%][0m
+tests/test_dbc_display_text.py::DbcDisplayTextTest::test_value_table_round_trip_7_unicode [32mPASSED[0m[33m [ 68%][0m
+tests/test_diagnostics_database.py::CanToolsDiagnosticsDatabaseTest::test_be_cdd_add [32mPASSED[0m[33m [ 68%][0m
+tests/test_diagnostics_database.py::CanToolsDiagnosticsDatabaseTest::test_be_example_cdd [32mPASSED[0m[33m [ 68%][0m
+tests/test_diagnostics_database.py::CanToolsDiagnosticsDatabaseTest::test_be_example_cdd_repr [32mPASSED[0m[33m [ 68%][0m
+tests/test_diagnostics_database.py::CanToolsDiagnosticsDatabaseTest::test_datarefs [32mPASSED[0m[33m [ 68%][0m
+tests/test_diagnostics_database.py::CanToolsDiagnosticsDatabaseTest::test_le_cdd_add [32mPASSED[0m[33m [ 69%][0m
+tests/test_diagnostics_database.py::CanToolsDiagnosticsDatabaseTest::test_le_example_cdd [32mPASSED[0m[33m [ 69%][0m
+tests/test_diagnostics_database.py::CanToolsDiagnosticsDatabaseTest::test_le_example_cdd_repr [32mPASSED[0m[33m [ 69%][0m
+tests/test_diagnostics_database.py::CanToolsDiagnosticsDatabaseTest::test_struct_data_objects [32mPASSED[0m[33m [ 69%][0m
+tests/test_diagnostics_database.py::CanToolsDiagnosticsDatabaseTest::test_unknown_byteorder [32mPASSED[0m[33m [ 69%][0m
+tests/test_dump.py::CanToolsDumpTest::test_issue_63 [32mPASSED[0m[33m               [ 69%][0m
+tests/test_dump.py::CanToolsDumpTest::test_message_layout [32mPASSED[0m[33m         [ 70%][0m
+tests/test_dump.py::CanToolsDumpTest::test_message_layout_without_signal_names [32mPASSED[0m[33m [ 70%][0m
+tests/test_dump.py::CanToolsDumpTest::test_multiplex [32mPASSED[0m[33m              [ 70%][0m
+tests/test_dump.py::CanToolsDumpTest::test_multiplex_choices [32mPASSED[0m[33m      [ 70%][0m
+tests/test_dump.py::CanToolsDumpTest::test_multiplex_extended [32mPASSED[0m[33m     [ 70%][0m
+tests/test_dump.py::CanToolsDumpTest::test_the_homer [32mPASSED[0m[33m              [ 70%][0m
+tests/test_list.py::CanToolsListTest::test_arxml3 [32mPASSED[0m[33m                 [ 70%][0m
+tests/test_list.py::CanToolsListTest::test_arxml4 [32mPASSED[0m[33m                 [ 71%][0m
+tests/test_list.py::CanToolsListTest::test_dbc [32mPASSED[0m[33m                    [ 71%][0m
+tests/test_list.py::CanToolsListTest::test_explicit_messages_bypass_frame_filters_0 [32mPASSED[0m[33m [ 71%][0m
+tests/test_list.py::CanToolsListTest::test_explicit_messages_bypass_frame_filters_1 [32mPASSED[0m[33m [ 71%][0m
+tests/test_list.py::CanToolsListTest::test_explicit_messages_bypass_frame_filters_2 [32mPASSED[0m[33m [ 71%][0m
+tests/test_list.py::CanToolsListTest::test_explicit_messages_bypass_frame_filters_3 [32mPASSED[0m[33m [ 71%][0m
+tests/test_list.py::CanToolsListTest::test_explicit_messages_bypass_frame_filters_4 [32mPASSED[0m[33m [ 72%][0m
+tests/test_list.py::CanToolsListTest::test_explicit_messages_bypass_frame_filters_5 [32mPASSED[0m[33m [ 72%][0m
+tests/test_list.py::CanToolsListTest::test_explicit_messages_bypass_frame_filters_6 [32mPASSED[0m[33m [ 72%][0m
+tests/test_list.py::CanToolsListTest::test_explicit_messages_bypass_frame_filters_7 [32mPASSED[0m[33m [ 72%][0m
+tests/test_list.py::CanToolsListTest::test_kcd [32mPASSED[0m[33m                    [ 72%][0m
+tests/test_logreader.py::TestLogreaderFormats::test_candump [32mPASSED[0m[33m       [ 72%][0m
+tests/test_logreader.py::TestLogreaderFormats::test_candump_compact_log_zero_based_timestamp [32mPASSED[0m[33m [ 72%][0m
+tests/test_logreader.py::TestLogreaderFormats::test_candump_compact_log_zero_padded_epoch_timestamp [32mPASSED[0m[33m [ 73%][0m
+tests/test_logreader.py::TestLogreaderFormats::test_candump_error_frame [32mPASSED[0m[33m [ 73%][0m
+tests/test_logreader.py::TestLogreaderFormats::test_candump_error_frame_absolute [32mPASSED[0m[33m [ 73%][0m
+tests/test_logreader.py::TestLogreaderFormats::test_candump_error_frame_timestamped [32mPASSED[0m[33m [ 73%][0m
+tests/test_logreader.py::TestLogreaderFormats::test_candump_log [32mPASSED[0m[33m   [ 73%][0m
+tests/test_logreader.py::TestLogreaderFormats::test_candump_log_absolute_timestamp [32mPASSED[0m[33m [ 73%][0m
+tests/test_logreader.py::TestLogreaderFormats::test_candump_log_absolute_timestamp_with_nanoseconds [32mPASSED[0m[33m [ 74%][0m
+tests/test_logreader.py::TestLogreaderFormats::test_candump_log_ascii [32mPASSED[0m[33m [ 74%][0m
+tests/test_logreader.py::TestLogreaderFormats::test_candump_log_ascii_absolute [32mPASSED[0m[33m [ 74%][0m
+tests/test_logreader.py::TestLogreaderFormats::test_candump_log_ascii_timestamped [32mPASSED[0m[33m [ 74%][0m
+tests/test_logreader.py::TestLogreaderFormats::test_candump_log_error_frame [32mPASSED[0m[33m [ 74%][0m
+tests/test_logreader.py::TestLogreaderFormats::test_empty_line [32mPASSED[0m[33m    [ 74%][0m
+tests/test_logreader.py::TestLogreaderFormats::test_pcan_traceV10 [32mPASSED[0m[33m [ 74%][0m
+tests/test_logreader.py::TestLogreaderFormats::test_pcan_traceV11 [32mPASSED[0m[33m [ 75%][0m
+tests/test_logreader.py::TestLogreaderFormats::test_pcan_traceV12 [32mPASSED[0m[33m [ 75%][0m
+tests/test_logreader.py::TestLogreaderFormats::test_pcan_traceV13 [32mPASSED[0m[33m [ 75%][0m
+tests/test_logreader.py::TestLogreaderFormats::test_pcan_traceV20 [32mPASSED[0m[33m [ 75%][0m
+tests/test_logreader.py::TestLogreaderFormats::test_pcan_traceV21 [32mPASSED[0m[33m [ 75%][0m
+tests/test_logreader.py::TestLogreaderFormats::test_timestamped_candump [32mPASSED[0m[33m [ 75%][0m
+tests/test_logreader.py::TestLogreaderStreams::test_candump [32mPASSED[0m[33m       [ 76%][0m
+tests/test_logreader.py::TestLogreaderStreams::test_candump_absolute_timestamp [32mPASSED[0m[33m [ 76%][0m
+tests/test_logreader.py::TestLogreaderStreams::test_candump_error_frame_in_stream [32mPASSED[0m[33m [ 76%][0m
+tests/test_logreader.py::TestLogreaderStreams::test_candump_log [32mPASSED[0m[33m   [ 76%][0m
+tests/test_logreader.py::TestLogreaderStreams::test_candump_log_error_frame_in_stream [32mPASSED[0m[33m [ 76%][0m
+tests/test_logreader.py::TestLogreaderStreams::test_candump_log_fd_absolute_time [32mPASSED[0m[33m [ 76%][0m
+tests/test_logreader.py::TestLogreaderStreams::test_candump_time_since_start [32mPASSED[0m[33m [ 76%][0m
+tests/test_logreader.py::TestLogreaderStreams::test_none [32mPASSED[0m[33m          [ 77%][0m
+tests/test_logreader.py::TestLogreaderStreams::test_pcan_traceV10 [32mPASSED[0m[33m [ 77%][0m
+tests/test_logreader.py::TestLogreaderStreams::test_pcan_traceV11 [32mPASSED[0m[33m [ 77%][0m
+tests/test_logreader.py::TestLogreaderStreams::test_pcan_traceV12 [32mPASSED[0m[33m [ 77%][0m
+tests/test_logreader.py::TestLogreaderStreams::test_pcan_traceV13 [32mPASSED[0m[33m [ 77%][0m
+tests/test_logreader.py::TestLogreaderStreams::test_pcan_traceV20 [32mPASSED[0m[33m [ 77%][0m
+tests/test_logreader.py::TestLogreaderStreams::test_pcan_traceV21 [32mPASSED[0m[33m [ 78%][0m
+tests/test_logreader.py::test_pcan_multidigit_bus[1) 6357.213 {bus} Rx 0401 2 12 34] [32mPASSED[0m[33m [ 78%][0m
+tests/test_logreader.py::test_pcan_multidigit_bus[1) 6357.213 {bus} Rx 0401 - 2 12 34] [32mPASSED[0m[33m [ 78%][0m
+tests/test_logreader.py::test_pcan_multidigit_bus[1 6357.213 DT {bus} 0401 Rx - 2 12 34] [32mPASSED[0m[33m [ 78%][0m
+tests/test_logreader.py::test_data_frame_repr [32mPASSED[0m[33m                     [ 78%][0m
+tests/test_monitor.py::CanToolsMonitorTest::test_bad_message_length_error [32mPASSED[0m[33m [ 78%][0m
+tests/test_monitor.py::CanToolsMonitorTest::test_bus_kwargs_parsing [32mPASSED[0m[33m [ 78%][0m
+tests/test_monitor.py::CanToolsMonitorTest::test_can_fd [32mPASSED[0m[33m           [ 79%][0m
+tests/test_monitor.py::CanToolsMonitorTest::test_container_multiplex [32mPASSED[0m[33m [ 79%][0m
+tests/test_monitor.py::CanToolsMonitorTest::test_container_multiplex_singleline [32mPASSED[0m[33m [ 79%][0m
+tests/test_monitor.py::CanToolsMonitorTest::test_container_undecoded [32mPASSED[0m[33m [ 79%][0m
+tests/test_monitor.py::CanToolsMonitorTest::test_display_muxed_data [32mPASSED[0m[33m [ 79%][0m
+tests/test_monitor.py::CanToolsMonitorTest::test_display_muxed_data_multiple_single_line [32mPASSED[0m[33m [ 79%][0m
+tests/test_monitor.py::CanToolsMonitorTest::test_display_muxed_data_single_line [32mPASSED[0m[33m [ 80%][0m
+tests/test_monitor.py::CanToolsMonitorTest::test_display_one_frame [32mPASSED[0m[33m [ 80%][0m
+tests/test_monitor.py::CanToolsMonitorTest::test_display_one_frame_input_twice [32mPASSED[0m[33m [ 80%][0m
+tests/test_monitor.py::CanToolsMonitorTest::test_display_one_frame_single_line [32mPASSED[0m[33m [ 80%][0m
+tests/test_monitor.py::CanToolsMonitorTest::test_display_paginated_data [32mPASSED[0m[33m [ 80%][0m
+tests/test_monitor.py::CanToolsMonitorTest::test_filter [32mPASSED[0m[33m           [ 80%][0m
+tests/test_monitor.py::CanToolsMonitorTest::test_filter_container_signal [32mPASSED[0m[33m [ 80%][0m
+tests/test_monitor.py::CanToolsMonitorTest::test_filter_muxed_signal [32mPASSED[0m[33m [ 81%][0m
+tests/test_monitor.py::CanToolsMonitorTest::test_filter_signal [32mPASSED[0m[33m    [ 81%][0m
+tests/test_monitor.py::CanToolsMonitorTest::test_immediate_quit [32mPASSED[0m[33m   [ 81%][0m
+tests/test_monitor.py::CanToolsMonitorTest::test_malformed_and_correct_frame [32mPASSED[0m[33m [ 81%][0m
+tests/test_monitor.py::CanToolsMonitorTest::test_play_pause [32mPASSED[0m[33m       [ 81%][0m
+tests/test_monitor.py::CanToolsMonitorTest::test_reject_muxed_data_invalid_mux_index [32mPASSED[0m[33m [ 81%][0m
+tests/test_monitor.py::CanToolsMonitorTest::test_reset [32mPASSED[0m[33m            [ 82%][0m
+tests/test_monitor.py::CanToolsMonitorTest::test_resize [32mPASSED[0m[33m           [ 82%][0m
+tests/test_plot.py::CanToolsPlotTest::test_autocolor [32mPASSED[0m[33m              [ 82%][0m
+tests/test_plot.py::CanToolsPlotTest::test_break_time [32mPASSED[0m[33m             [ 82%][0m
+tests/test_plot.py::CanToolsPlotTest::test_break_time_none [32mPASSED[0m[33m        [ 82%][0m
+tests/test_plot.py::CanToolsPlotTest::test_case_sensitive [32mPASSED[0m[33m         [ 82%][0m
+tests/test_plot.py::CanToolsPlotTest::test_choices_stem [32mPASSED[0m[33m           [ 82%][0m
+tests/test_plot.py::CanToolsPlotTest::test_color [32mPASSED[0m[33m                  [ 83%][0m
+tests/test_plot.py::CanToolsPlotTest::test_do_not_replot [32mPASSED[0m[33m          [ 83%][0m
+tests/test_plot.py::CanToolsPlotTest::test_do_replot [32mPASSED[0m[33m              [ 83%][0m
+tests/test_plot.py::CanToolsPlotTest::test_empty_line [32mPASSED[0m[33m             [ 83%][0m
+tests/test_plot.py::CanToolsPlotTest::test_error_messages [32mPASSED[0m[33m         [ 83%][0m
+tests/test_plot.py::CanToolsPlotTest::test_format [32mPASSED[0m[33m                 [ 83%][0m
+tests/test_plot.py::CanToolsPlotTest::test_global_title [32mPASSED[0m[33m           [ 84%][0m
+tests/test_plot.py::CanToolsPlotTest::test_global_xlabel [32mPASSED[0m[33m          [ 84%][0m
+tests/test_plot.py::CanToolsPlotTest::test_global_ylabel [32mPASSED[0m[33m          [ 84%][0m
+tests/test_plot.py::CanToolsPlotTest::test_global_ymax [32mPASSED[0m[33m            [ 84%][0m
+tests/test_plot.py::CanToolsPlotTest::test_global_ymin [32mPASSED[0m[33m            [ 84%][0m
+tests/test_plot.py::CanToolsPlotTest::test_ignore_invalid_data [32mPASSED[0m[33m    [ 84%][0m
+tests/test_plot.py::CanToolsPlotTest::test_ignore_invalid_syntax [32mPASSED[0m[33m  [ 84%][0m
+tests/test_plot.py::CanToolsPlotTest::test_ignore_unknown_frameid [32mPASSED[0m[33m [ 85%][0m
+tests/test_plot.py::CanToolsPlotTest::test_no_decode_choices [32mPASSED[0m[33m      [ 85%][0m
+tests/test_plot.py::CanToolsPlotTest::test_output_file [32mPASSED[0m[33m            [ 85%][0m
+tests/test_plot.py::CanToolsPlotTest::test_plot_candump_ascii_and_error_frames [32mPASSED[0m[33m [ 85%][0m
+tests/test_plot.py::CanToolsPlotTest::test_plot_cantools_decode [32mPASSED[0m[33m   [ 85%][0m
+tests/test_plot.py::CanToolsPlotTest::test_plot_cantools_decode_choices [32mPASSED[0m[33m [ 85%][0m
+tests/test_plot.py::CanToolsPlotTest::test_plot_cantools_decode_l [32mPASSED[0m[33m [ 86%][0m
+tests/test_plot.py::CanToolsPlotTest::test_plot_l [32mPASSED[0m[33m                 [ 86%][0m
+tests/test_plot.py::CanToolsPlotTest::test_plot_l_fd_remote_and_error_frames [32mPASSED[0m[33m [ 86%][0m
+tests/test_plot.py::CanToolsPlotTest::test_plot_no_timestamps [32mPASSED[0m[33m     [ 86%][0m
+tests/test_plot.py::CanToolsPlotTest::test_plot_rt [32mPASSED[0m[33m                [ 86%][0m
+tests/test_plot.py::CanToolsPlotTest::test_plot_tA [32mPASSED[0m[33m                [ 86%][0m
+tests/test_plot.py::CanToolsPlotTest::test_plot_ta [32mPASSED[0m[33m                [ 86%][0m
+tests/test_plot.py::CanToolsPlotTest::test_plot_td [32mPASSED[0m[33m                [ 87%][0m
+tests/test_plot.py::CanToolsPlotTest::test_plot_tz [32mPASSED[0m[33m                [ 87%][0m
+tests/test_plot.py::CanToolsPlotTest::test_quiet [32mPASSED[0m[33m                  [ 87%][0m
+tests/test_plot.py::CanToolsPlotTest::test_show_all_errors [32mPASSED[0m[33m        [ 87%][0m
+tests/test_plot.py::CanToolsPlotTest::test_show_invalid_data [32mPASSED[0m[33m      [ 87%][0m
+tests/test_plot.py::CanToolsPlotTest::test_show_invalid_syntax [32mPASSED[0m[33m    [ 87%][0m
+tests/test_plot.py::CanToolsPlotTest::test_show_unknown_frames [32mPASSED[0m[33m    [ 88%][0m
+tests/test_plot.py::CanToolsPlotTest::test_start_absolute_seconds [32mPASSED[0m[33m [ 88%][0m
+tests/test_plot.py::CanToolsPlotTest::test_start_stop_relative [32mPASSED[0m[33m    [ 88%][0m
+tests/test_plot.py::CanToolsPlotTest::test_stop_is_based_on_start_and_xlabel_shows_start [32mPASSED[0m[33m [ 88%][0m
+tests/test_plot.py::CanToolsPlotTest::test_stop_line_numbers [32mPASSED[0m[33m      [ 88%][0m
+tests/test_plot.py::CanToolsPlotTest::test_subplots [32mPASSED[0m[33m               [ 88%][0m
+tests/test_plot.py::CanToolsPlotTest::test_title [32mPASSED[0m[33m                  [ 88%][0m
+tests/test_plot.py::CanToolsPlotTest::test_two_axes_with_auto_ylabels_and_one_legend [32mPASSED[0m[33m [ 89%][0m
+tests/test_plot.py::CanToolsPlotTest::test_wildcards_caseinsensitive [32mPASSED[0m[33m [ 89%][0m
+tests/test_plot.py::CanToolsPlotTest::test_xlabel [32mPASSED[0m[33m                 [ 89%][0m
+tests/test_plot.py::CanToolsPlotTest::test_ylabel [32mPASSED[0m[33m                 [ 89%][0m
+tests/test_plot.py::CanToolsPlotTest::test_ymax [32mPASSED[0m[33m                   [ 89%][0m
+tests/test_plot.py::CanToolsPlotTest::test_ymin [32mPASSED[0m[33m                   [ 89%][0m
+tests/test_plot_unittests.py::CanToolsPlotUnittests::test_parse_user_input_absolute_time [32mPASSED[0m[33m [ 90%][0m
+tests/test_plot_unittests.py::CanToolsPlotUnittests::test_parse_user_input_absolute_time_invalid_input [32mPASSED[0m[33m [ 90%][0m
+tests/test_plot_unittests.py::CanToolsPlotUnittests::test_parse_user_input_absolute_time_output_formats [32mPASSED[0m[33m [ 90%][0m
+tests/test_plot_unittests.py::CanToolsPlotUnittests::test_parse_user_input_relative_time [32mPASSED[0m[33m [ 90%][0m
+tests/test_plot_without_mock.py::CanToolsPlotTest::test_plot_list_styles [32mPASSED[0m[33m [ 90%][0m
+tests/test_plot_without_mock.py::CanToolsPlotTest::test_plot_style [32mPASSED[0m[33m [ 90%][0m
+tests/test_plot_without_mock.py::CanToolsPlotTest::test_plot_tz [32mPASSED[0m[33m   [ 90%][0m
+tests/test_sym_hex_numbers.py::SymHexNumbersTest::test_alpha_hex_id_range_and_color [32mPASSED[0m[33m [ 91%][0m
+tests/test_sym_hex_numbers.py::SymHexNumbersTest::test_hex_shaped_names_and_char_type [32mPASSED[0m[33m [ 91%][0m
+tests/test_sym_hex_numbers.py::SymHexNumbersTest::test_mux_value_0_a [32mPASSED[0m[33m [ 91%][0m
+tests/test_sym_hex_numbers.py::SymHexNumbersTest::test_mux_value_1_a0 [32mPASSED[0m[33m [ 91%][0m
+tests/test_sym_hex_numbers.py::SymHexNumbersTest::test_mux_value_2_c0 [32mPASSED[0m[33m [ 91%][0m
+tests/test_sym_hex_numbers.py::SymHexNumbersTest::test_mux_value_3_aaaa [32mPASSED[0m[33m [ 91%][0m
+tests/test_sym_hex_numbers.py::SymHexNumbersTest::test_mux_value_4_negative_alpha [32mPASSED[0m[33m [ 92%][0m
+tests/test_sym_hex_numbers.py::SymHexNumbersTest::test_mux_value_5_digit_hex [32mPASSED[0m[33m [ 92%][0m
+tests/test_sym_hex_numbers.py::SymHexNumbersTest::test_mux_value_6_decimal [32mPASSED[0m[33m [ 92%][0m
+tests/test_sym_hex_numbers.py::SymHexNumbersTest::test_mux_value_7_negative_digit_hex [32mPASSED[0m[33m [ 92%][0m
+tests/test_sym_hex_numbers.py::SymHexNumbersTest::test_non_hex_word_is_not_a_mux_value_0_char [32mPASSED[0m[33m [ 92%][0m
+tests/test_sym_hex_numbers.py::SymHexNumbersTest::test_non_hex_word_is_not_a_mux_value_1_A0hello [32mPASSED[0m[33m [ 92%][0m
+tests/test_sym_hex_numbers.py::SymHexNumbersTest::test_non_hex_word_is_not_a_mux_value_2_A0h_more [32mPASSED[0m[33m [ 92%][0m
+tests/test_sym_hex_numbers.py::SymHexNumbersTest::test_non_hex_word_is_not_a_mux_value_3_GGh [32mPASSED[0m[33m [ 93%][0m
+tests/test_tester.py::CanToolsTesterTest::test_bad_bus_name [32mPASSED[0m[33m       [ 93%][0m
+tests/test_tester.py::CanToolsTesterTest::test_bad_dut_name [32mPASSED[0m[33m       [ 93%][0m
+tests/test_tester.py::CanToolsTesterTest::test_bad_message_name [32mPASSED[0m[33m   [ 93%][0m
+tests/test_tester.py::CanToolsTesterTest::test_bus_name_none [32mPASSED[0m[33m      [ 93%][0m
+tests/test_tester.py::CanToolsTesterTest::test_enable_disable [32mPASSED[0m[33m     [ 93%][0m
+tests/test_tester.py::CanToolsTesterTest::test_expect [32mPASSED[0m[33m             [ 94%][0m
+tests/test_tester.py::CanToolsTesterTest::test_flush_input [32mPASSED[0m[33m        [ 94%][0m
+tests/test_tester.py::CanToolsTesterTest::test_on_message [32mPASSED[0m[33m         [ 94%][0m
+tests/test_tester.py::CanToolsTesterTest::test_periodic_message_modify_signal_before_start [32mPASSED[0m[33m [ 94%][0m
+tests/test_tester.py::CanToolsTesterTest::test_send [32mPASSED[0m[33m               [ 94%][0m
+tests/test_tester.py::CanToolsTesterTest::test_send_with_scaling [32mPASSED[0m[33m  [ 94%][0m
+tests/test_tester.py::CanToolsTesterTest::test_set_and_get_signals [32mPASSED[0m[33m [ 94%][0m
+tests/test_tester.py::CanToolsTesterTest::test_signal_init_out_range [32mPASSED[0m[33m [ 95%][0m
+tests/test_tester.py::InitialValuesTest::test_choice_initial_0 [32mPASSED[0m[33m    [ 95%][0m
+tests/test_tester.py::InitialValuesTest::test_choice_initial_1 [32mPASSED[0m[33m    [ 95%][0m
+tests/test_tester.py::InitialValuesTest::test_choice_initial_2 [32mPASSED[0m[33m    [ 95%][0m
+tests/test_tester.py::InitialValuesTest::test_choice_initial_3 [32mPASSED[0m[33m    [ 95%][0m
+tests/test_tester.py::InitialValuesTest::test_declared_initial_0_positiveFalse [32mPASSED[0m[33m [ 95%][0m
+tests/test_tester.py::InitialValuesTest::test_declared_initial_1_positiveTrue [32mPASSED[0m[33m [ 96%][0m
+tests/test_tester.py::InitialValuesTest::test_declared_initial_2_raw_zeroFalse [32mPASSED[0m[33m [ 96%][0m
+tests/test_tester.py::InitialValuesTest::test_declared_initial_3_raw_zeroTrue [32mPASSED[0m[33m [ 96%][0m
+tests/test_tester.py::InitialValuesTest::test_declared_initial_4_physical_zeroFalse [32mPASSED[0m[33m [ 96%][0m
+tests/test_tester.py::InitialValuesTest::test_declared_initial_5_physical_zeroTrue [32mPASSED[0m[33m [ 96%][0m
+tests/test_tester.py::InitialValuesTest::test_declared_initial_6_signedFalse [32mPASSED[0m[33m [ 96%][0m
+tests/test_tester.py::InitialValuesTest::test_declared_initial_7_signedTrue [32mPASSED[0m[33m [ 96%][0m
+tests/test_tester.py::InitialValuesTest::test_declared_initial_8_fractionalFalse [32mPASSED[0m[33m [ 97%][0m
+tests/test_tester.py::InitialValuesTest::test_declared_initial_9_fractionalTrue [32mPASSED[0m[33m [ 97%][0m
+tests/test_tester.py::InitialValuesTest::test_missing_initial_0 [32mPASSED[0m[33m   [ 97%][0m
+tests/test_tester.py::InitialValuesTest::test_missing_initial_1 [32mPASSED[0m[33m   [ 97%][0m
+tests/test_tester.py::InitialValuesTest::test_missing_initial_2 [32mPASSED[0m[33m   [ 97%][0m
+tests/test_tester.py::InitialValuesTest::test_missing_initial_3 [32mPASSED[0m[33m   [ 97%][0m
+tests/test_tester.py::InitialValuesTest::test_raw_float_initial [32mPASSED[0m[33m   [ 98%][0m
+tests/test_tester.py::InitialValuesTest::test_raw_initial_keeps_large_integer_precision [32mPASSED[0m[33m [ 98%][0m
+tests/test_tester_multiplexed.py::test_expect_skips_missing_multiplexed_signal[False-False-False] [32mPASSED[0m[33m [ 98%][0m
+tests/test_tester_multiplexed.py::test_expect_skips_missing_multiplexed_signal[False-False-True] [32mPASSED[0m[33m [ 98%][0m
+tests/test_tester_multiplexed.py::test_expect_skips_missing_multiplexed_signal[False-True-False] [32mPASSED[0m[33m [ 98%][0m
+tests/test_tester_multiplexed.py::test_expect_skips_missing_multiplexed_signal[False-True-True] [32mPASSED[0m[33m [ 98%][0m
+tests/test_tester_multiplexed.py::test_expect_skips_missing_multiplexed_signal[True-False-False] [32mPASSED[0m[33m [ 98%][0m
+tests/test_tester_multiplexed.py::test_expect_skips_missing_multiplexed_signal[True-False-True] [32mPASSED[0m[33m [ 99%][0m
+tests/test_tester_multiplexed.py::test_expect_skips_missing_multiplexed_signal[True-True-False] [32mPASSED[0m[33m [ 99%][0m
+tests/test_tester_multiplexed.py::test_expect_skips_missing_multiplexed_signal[True-True-True] [32mPASSED[0m[33m [ 99%][0m
+tests/test_tester_multiplexed.py::test_missing_signal_does_not_match_none[False] [32mPASSED[0m[33m [ 99%][0m
+tests/test_tester_multiplexed.py::test_missing_signal_does_not_match_none[True] [32mPASSED[0m[33m [ 99%][0m
+tests/test_tester_multiplexed.py::test_empty_signal_filter_accepts_either_branch[0] [32mPASSED[0m[33m [ 99%][0m
+tests/test_tester_multiplexed.py::test_empty_signal_filter_accepts_either_branch[1] [32mPASSED[0m[33m [100%][0m
+
+[33m=============================== warnings summary ===============================[0m
+tests/test_database.py: 567 warnings
+tests/test_diagnostics_database.py: 5 warnings
+  /home/claude/run/ws/cantools/src/src/cantools/database/__init__.py:342: DeprecationWarning: cantools.database.diagnostics.Database is deprecated and will be removed in a future version. Export your CDD data to PDX/ODX format and use odxtools (https://github.com/mercedes-benz/odxtools) instead.
+    diagnostics_db = diagnostics.Database()
+
+tests/test_database.py: 497 warnings
+tests/test_diagnostics_database.py: 364 warnings
+  /home/claude/run/ws/cantools/src/src/cantools/database/diagnostics/formats/cdd.py:193: DeprecationWarning: cantools.database.diagnostics.Data is deprecated and will be removed in a future version. Export your CDD data to PDX/ODX format and use odxtools (https://github.com/mercedes-benz/odxtools) instead.
+    return Data(name=name,
+
+tests/test_database.py: 137 warnings
+tests/test_diagnostics_database.py: 98 warnings
+  /home/claude/run/ws/cantools/src/src/cantools/database/diagnostics/formats/cdd.py:245: DeprecationWarning: cantools.database.diagnostics.Did is deprecated and will be removed in a future version. Export your CDD data to PDX/ODX format and use odxtools (https://github.com/mercedes-benz/odxtools) instead.
+    return Did(identifier=identifier,
+
+tests/test_database.py::CanToolsDatabaseTest::test_load_string_probing
+  /home/claude/run/ws/cantools/src/src/cantools/database/__init__.py:379: UserWarning: probing for dbc raised RuntimeError, which does not say whether the string is in that format. The string was reported as an unsupported database instead. Please open an issue at https://github.com/cantools/cantools/issues with the traceback below.
+  Traceback (most recent call last):
+    File "/home/claude/run/ws/cantools/src/src/cantools/database/__init__.py", line 373, in load_string
+      return load_database(fmt)
+    File "/home/claude/run/ws/cantools/src/src/cantools/database/__init__.py", line 353, in load_database
+      db.add_dbc_string(string)
+      ~~~~~~~~~~~~~~~~~^^^^^^^^
+    File "/home/claude/run/ws/cantools/src/src/cantools/database/can/database.py", line 395, in add_dbc_string
+      database = dbc.load_string(string, self._strict, sort_signals=self._sort_signals)
+    File "/usr/local/lib/python3.13/unittest/mock.py", line 1169, in __call__
+      return self._mock_call(*args, **kwargs)
+             ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+    File "/usr/local/lib/python3.13/unittest/mock.py", line 1173, in _mock_call
+      return self._execute_mock_call(*args, **kwargs)
+             ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+    File "/usr/local/lib/python3.13/unittest/mock.py", line 1234, in _execute_mock_call
+      raise effect
+    File "/home/claude/run/ws/cantools/src/src/cantools/database/__init__.py", line 373, in load_string
+      return load_database(fmt)
+    File "/home/claude/run/ws/cantools/src/src/cantools/database/__init__.py", line 353, in load_database
+      db.add_dbc_string(string)
+      ~~~~~~~~~~~~~~~~~^^^^^^^^
+    File "/home/claude/run/ws/cantools/src/src/cantools/database/can/database.py", line 395, in add_dbc_string
+      database = dbc.load_string(string, self._strict, sort_signals=self._sort_signals)
+    File "/usr/local/lib/python3.13/unittest/mock.py", line 1169, in __call__
+      return self._mock_call(*args, **kwargs)
+             ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+    File "/usr/local/lib/python3.13/unittest/mock.py", line 1173, in _mock_call
+      return self._execute_mock_call(*args, **kwargs)
+             ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+    File "/usr/local/lib/python3.13/unittest/mock.py", line 1234, in _execute_mock_call
+      raise effect
+  RuntimeError: boom
+  
+    _warn_unexpected_probe_error(fmt, e)
+
+tests/test_database.py::CanToolsDatabaseTest::test_load_string_probing
+  /home/claude/run/ws/cantools/src/src/cantools/database/__init__.py:379: UserWarning: probing for dbc raised RuntimeError, which does not say whether the string is in that format. The string was reported as an unsupported database instead. Please open an issue at https://github.com/cantools/cantools/issues with the traceback below.
+  Traceback (most recent call last):
+    File "/home/claude/run/ws/cantools/src/src/cantools/database/__init__.py", line 373, in load_string
+      return load_database(fmt)
+    File "/home/claude/run/ws/cantools/src/src/cantools/database/__init__.py", line 353, in load_database
+      db.add_dbc_string(string)
+      ~~~~~~~~~~~~~~~~~^^^^^^^^
+    File "/home/claude/run/ws/cantools/src/src/cantools/database/can/database.py", line 395, in add_dbc_string
+      database = dbc.load_string(string, self._strict, sort_signals=self._sort_signals)
+    File "/usr/local/lib/python3.13/unittest/mock.py", line 1169, in __call__
+      return self._mock_call(*args, **kwargs)
+             ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+    File "/usr/local/lib/python3.13/unittest/mock.py", line 1173, in _mock_call
+      return self._execute_mock_call(*args, **kwargs)
+             ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+    File "/usr/local/lib/python3.13/unittest/mock.py", line 1234, in _execute_mock_call
+      raise effect
+    File "/home/claude/run/ws/cantools/src/src/cantools/database/__init__.py", line 373, in load_string
+      return load_database(fmt)
+    File "/home/claude/run/ws/cantools/src/src/cantools/database/__init__.py", line 353, in load_database
+      db.add_dbc_string(string)
+      ~~~~~~~~~~~~~~~~~^^^^^^^^
+    File "/home/claude/run/ws/cantools/src/src/cantools/database/can/database.py", line 395, in add_dbc_string
+      database = dbc.load_string(string, self._strict, sort_signals=self._sort_signals)
+    File "/usr/local/lib/python3.13/unittest/mock.py", line 1169, in __call__
+      return self._mock_call(*args, **kwargs)
+             ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+    File "/usr/local/lib/python3.13/unittest/mock.py", line 1173, in _mock_call
+      return self._execute_mock_call(*args, **kwargs)
+             ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+    File "/usr/local/lib/python3.13/unittest/mock.py", line 1234, in _execute_mock_call
+      raise effect
+    File "/home/claude/run/ws/cantools/src/src/cantools/database/__init__.py", line 373, in load_string
+      return load_database(fmt)
+    File "/home/claude/run/ws/cantools/src/src/cantools/database/__init__.py", line 353, in load_database
+      db.add_dbc_string(string)
+      ~~~~~~~~~~~~~~~~~^^^^^^^^
+    File "/home/claude/run/ws/cantools/src/src/cantools/database/can/database.py", line 395, in add_dbc_string
+      database = dbc.load_string(string, self._strict, sort_signals=self._sort_signals)
+    File "/usr/local/lib/python3.13/unittest/mock.py", line 1169, in __call__
+      return self._mock_call(*args, **kwargs)
+             ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+    File "/usr/local/lib/python3.13/unittest/mock.py", line 1173, in _mock_call
+      return self._execute_mock_call(*args, **kwargs)
+             ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+    File "/usr/local/lib/python3.13/unittest/mock.py", line 1234, in _execute_mock_call
+      raise effect
+  RuntimeError: boom
+  
+    _warn_unexpected_probe_error(fmt, e)
+
+tests/test_database.py::CanToolsDatabaseTest::test_load_string_sort_signals_exception
+  /home/claude/run/ws/cantools/src/src/cantools/database/__init__.py:379: UserWarning: probing for dbc raised TypeError, which does not say whether the string is in that format. The string was reported as an unsupported database instead. Please open an issue at https://github.com/cantools/cantools/issues with the traceback below.
+  Traceback (most recent call last):
+    File "/home/claude/run/ws/cantools/src/src/cantools/database/__init__.py", line 373, in load_string
+      return load_database(fmt)
+    File "/home/claude/run/ws/cantools/src/src/cantools/database/__init__.py", line 353, in load_database
+      db.add_dbc_string(string)
+      ~~~~~~~~~~~~~~~~~^^^^^^^^
+    File "/home/claude/run/ws/cantools/src/src/cantools/database/can/database.py", line 395, in add_dbc_string
+      database = dbc.load_string(string, self._strict, sort_signals=self._sort_signals)
+    File "/home/claude/run/ws/cantools/src/tests/conftest.py", line 23, in wrapper
+      return load_string(*args, **kwargs)
+    File "/home/claude/run/ws/cantools/src/src/cantools/database/can/formats/dbc/dbc_loader.py", line 1477, in load_string
+      messages = _load_messages(tokens,
+                                comments,
+      ...<8 lines>...
+                                signal_groups,
+                                sort_signals)
+    File "/home/claude/run/ws/cantools/src/src/cantools/database/can/formats/dbc/dbc_loader.py", line 1264, in _load_messages
+      Message(frame_id=frame_id,
+      ~~~~~~~^^^^^^^^^^^^^^^^^^^
+              is_extended_frame=is_extended_frame,
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      ...<16 lines>...
+              sort_signals=sort_signals,
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+              is_fd=is_fd))
+              ^^^^^^^^^^^^
+    File "/home/claude/run/ws/cantools/src/src/cantools/database/can/message.py", line 115, in __init__
+      self._signals = sort_signals(signals)
+                      ~~~~~~~~~~~~^^^^^^^^^
+    File "/home/claude/run/ws/cantools/src/tests/test_database.py", line 3274, in sort_signals
+      raise sentinel
+  TypeError: raised by sort_signals
+  
+    _warn_unexpected_probe_error(fmt, e)
+
+tests/test_diagnostics_database.py::CanToolsDiagnosticsDatabaseTest::test_be_cdd_add
+  /home/claude/run/ws/cantools/src/tests/test_diagnostics_database.py:478: DeprecationWarning: cantools.database.diagnostics.Database is deprecated and will be removed in a future version. Export your CDD data to PDX/ODX format and use odxtools (https://github.com/mercedes-benz/odxtools) instead.
+    db = cantools.database.diagnostics.Database()
+
+tests/test_diagnostics_database.py::CanToolsDiagnosticsDatabaseTest::test_le_cdd_add
+  /home/claude/run/ws/cantools/src/tests/test_diagnostics_database.py:483: DeprecationWarning: cantools.database.diagnostics.Database is deprecated and will be removed in a future version. Export your CDD data to PDX/ODX format and use odxtools (https://github.com/mercedes-benz/odxtools) instead.
+    db = cantools.database.diagnostics.Database()
+
+tests/test_diagnostics_database.py::CanToolsDiagnosticsDatabaseTest::test_struct_data_objects
+  /home/claude/run/ws/cantools/src/tests/test_diagnostics_database.py:509: DeprecationWarning: cantools.database.diagnostics.Database is deprecated and will be removed in a future version. Export your CDD data to PDX/ODX format and use odxtools (https://github.com/mercedes-benz/odxtools) instead.
+    db = cantools.database.diagnostics.Database()
+
+tests/test_diagnostics_database.py::CanToolsDiagnosticsDatabaseTest::test_unknown_byteorder
+  /home/claude/run/ws/cantools/src/tests/test_diagnostics_database.py:488: DeprecationWarning: cantools.database.diagnostics.Database is deprecated and will be removed in a future version. Export your CDD data to PDX/ODX format and use odxtools (https://github.com/mercedes-benz/odxtools) instead.
+    db = cantools.database.diagnostics.Database()
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+- generated xml file: /home/claude/run/parts/cantools/analyze/tests/junit.xml --
+[33m===================== [32m651 passed[0m, [33m[1m1675 warnings[0m[33m in 25.66s[0m[33m ======================[0m

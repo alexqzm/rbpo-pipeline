@@ -1,0 +1,14 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0
+rootdir: /home/claude/run/ws/minimalmodbus/src
+configfile: pyproject.toml
+collected 281 items
+
+tests/test_minimalmodbus.py ............................................ [ 15%]
+........................................................................ [ 41%]
+........................................................................ [ 66%]
+........................................................................ [ 92%]
+.....................                                                    [100%]
+
+- generated xml file: /home/claude/run/parts/minimalmodbus/analyze/tests/junit.xml -
+============================= 281 passed in 3.21s ==============================

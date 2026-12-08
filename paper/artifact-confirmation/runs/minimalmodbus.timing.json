@@ -1,0 +1,8 @@
+{
+  "analyze": 48.772255056,
+  "build": 4.866194450,
+  "sast": 36.101798117,
+  "tests": 5.347828922,
+  "rebuild": 5.101276749,
+  "tag": "2.1.1", "slug": "pyhys/minimalmodbus", "commit": "785262db5f582f5262ddbe67afa9a192208558fc"
+}

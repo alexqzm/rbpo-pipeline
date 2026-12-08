@@ -1,0 +1,42 @@
+{
+  "sast": {
+    "fail_on": "error",
+    "accepted": [],
+    "false_positive": 0,
+    "blocking": [],
+    "below_threshold": {
+      "warning": 2
+    }
+  },
+  "tests": {
+    "failed": [
+      "test.client.test_client.TestClientBase::test_client_tls_connect[True]",
+      "test.client.test_client.TestClientBase::test_client_tls_connect[False]",
+      "test.client.test_client.TestClientBase::test_client_tls_connect2",
+      "test.examples.test_client_server_async.TestClientServerAsyncExamples::test_combinations[tls-tls]",
+      "test.examples.test_client_server_async.TestClientServerAsyncExamples::test_combinations[tls-tls]",
+      "test.examples.test_client_server_async.TestClientServerAsyncExamples::test_client_no_calls[tls-tls]",
+      "test.examples.test_client_server_async.TestClientServerAsyncExamples::test_client_no_calls[tls-tls]",
+      "test.examples.test_client_server_async.TestClientServerAsyncExamples::test_server_no_client[tls-tls]",
+      "test.examples.test_client_server_async.TestClientServerAsyncExamples::test_server_client_twice[tls-tls]",
+      "test.examples.test_client_server_async.TestClientServerAsyncExamples::test_server_client_twice[tls-tls]",
+      "test.examples.test_client_server_async.TestClientServerAsyncExamples::test_client_no_server[tls-tls]",
+      "test.examples.test_examples.TestAsyncExamples::test_client_async_calls[tls-tls]",
+      "test.examples.test_examples.TestAsyncExamples::test_client_async_calls[tls-tls]",
+      "test.examples.test_examples.TestAsyncExamples::test_client_async_calls_errors[tls-tls]",
+      "test.examples.test_examples.TestAsyncExamples::test_client_async_calls_errors[tls-tls]",
+      "test.examples.test_examples.TestAsyncExamples::test_client_calls_errors[tls-tls]",
+      "test.examples.test_examples.TestAsyncExamples::test_client_calls_errors[tls-tls]",
+      "test.examples.test_examples.TestAsyncExamples::test_async_simple_client[tls-tls]",
+      "test.server.test_server_asyncio.TestAsyncioServer::test_async_start_tls_server_no_loop",
+      "test.server.test_server_asyncio.TestAsyncioServer::test_async_start_tls_server",
+      "test.server.test_server_asyncio.TestAsyncioServer::test_async_tls_server_serve_forever_twice",
+      "test.server.test_startstop.TestStartStopServer::test_StartAsyncTlsServer",
+      "test.server.test_startstop.TestStartStopServer::test_StartTlsServer",
+      "test.examples.test_helper.TestHelperExamples::test_certificate[crt]",
+      "test.examples.test_helper.TestHelperExamples::test_certificate[key]"
+    ],
+    "skipped": 5
+  },
+  "expired_decisions": []
+}

@@ -1,0 +1,41 @@
+{
+  "project_dir": ".",
+  "head": "53a6c6bd39624bf21c9746cabd24f8de977ab8e0",
+  "tree": "d74d90036e7313b3783c603027a205375a0770fa",
+  "source_archive_sha256": "acd5eb8b0bdd2a79abf96df4e7c6a5b478480657ab6ab2332983b12c4aa619a9",
+  "working_tree_clean": true,
+  "working_tree_changes": [],
+  "signature_policy": "report",
+  "signatures": [
+    {
+      "sha": "53a6c6bd39624bf21c9746cabd24f8de977ab8e0",
+      "source": "git",
+      "reason": "unknown_key",
+      "class": "unverifiable"
+    },
+    {
+      "sha": "412d02df11f69a99a156bd22b4e90bc52826947e",
+      "source": "git",
+      "reason": "unsigned",
+      "class": "unsigned"
+    },
+    {
+      "sha": "e261a83fa25a5bb6de0e77be6f02c0816873f229",
+      "source": "git",
+      "reason": "unknown_key",
+      "class": "unverifiable"
+    },
+    {
+      "sha": "84df2801bfd3eabc7460407c2160f58671e119df",
+      "source": "git",
+      "reason": "unsigned",
+      "class": "unsigned"
+    }
+  ],
+  "signature_counts": {
+    "verified": 0,
+    "unsigned": 2,
+    "unverifiable": 2,
+    "bad": 0
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "range": {
+    "base": "e933484bbf56dfd8588be4420cb78961eafe550c",
+    "head": "785262db5f582f5262ddbe67afa9a192208558fc",
+    "how": "выпуск: предыдущий тег..текущий тег",
+    "shallow_clone": false
+  },
+  "project_dir": ".",
+  "commits": [
+    {
+      "sha": "785262db5f582f5262ddbe67afa9a192208558fc",
+      "author": "Jonas Berg",
+      "authored": "2023-07-17T21:29:43+02:00",
+      "committer": "Jonas Berg",
+      "committed": "2023-07-17T21:36:55+02:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "Set version number to 2.1.1"
+    },
+    {
+      "sha": "3fac79b77276169b56f30644dc5b376c1efe994e",
+      "author": "Jonas Berg",
+      "authored": "2023-07-17T21:12:23+02:00",
+      "committer": "Jonas Berg",
+      "committed": "2023-07-17T21:14:40+02:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "Update documentation dependencies"
+    },
+    {
+      "sha": "336cd6e823f35be34ba298e61251d8793c1877c4",
+      "author": "Jonas Berg",
+      "authored": "2023-07-17T21:01:48+02:00",
+      "committer": "Jonas Berg",
+      "committed": "2023-07-17T21:08:23+02:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "Add a requirements file for docs"
+    },
+    {
+      "sha": "f0a1c46e623d62eaf2a78ddb1416799249b9e906",
+      "author": "Jonas Berg",
+      "authored": "2023-07-17T20:54:03+02:00",
+      "committer": "Jonas Berg",
+      "committed": "2023-07-17T20:57:00+02:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "Specify dependencies in readthedocs.yaml"
+    },
+    {
+      "sha": "b34d970bd91015bba75c8aa5a96a0b86a7101e3f",
+      "author": "Jonas Berg",
+      "authored": "2023-07-17T20:28:17+02:00",
+      "committer": "Jonas Berg",
+      "committed": "2023-07-17T20:31:04+02:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "Add a readthedocs.yaml file"
+    }
+  ],
+  "files": [
+    {
+      "status": "A",
+      "path": ".readthedocs.yaml",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "CITATION.cff",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "HISTORY.rst",
+      "kind": "documentation",
+      "in_project": true
+    },
+    {
+      "status": "A",
+      "path": "docs/requirements.txt",
+      "kind": "documentation",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "minimalmodbus.py",
+      "kind": "software",
+      "in_project": true
+    }
+  ],
+  "counts": {
+    "commits": 5,
+    "files": 5,
+    "project_files": 5,
+    "software": 3,
+    "documentation": 2
+  }
+}

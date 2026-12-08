@@ -1,0 +1,84 @@
+{
+  "range": {
+    "base": "465c1af2bc438616c1fd99fc2a55c54f07421ec5",
+    "head": "53a6c6bd39624bf21c9746cabd24f8de977ab8e0",
+    "how": "выпуск: предыдущий тег..текущий тег",
+    "shallow_clone": false
+  },
+  "project_dir": ".",
+  "commits": [
+    {
+      "sha": "53a6c6bd39624bf21c9746cabd24f8de977ab8e0",
+      "author": "Andreas Lauser",
+      "authored": "2026-12-04T09:38:21+01:00",
+      "committer": "GitHub",
+      "committed": "2026-12-04T09:38:21+01:00",
+      "local_signature": "E",
+      "merge": true,
+      "subject": "Merge pull request #903 from kevincommits/fix/container-header-byte-order"
+    },
+    {
+      "sha": "412d02df11f69a99a156bd22b4e90bc52826947e",
+      "author": "Kevin Flores",
+      "authored": "2026-12-03T17:00:15-05:00",
+      "committer": "Kevin Flores",
+      "committed": "2026-12-03T17:00:15-05:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "Read container message headers in their configured byte order"
+    },
+    {
+      "sha": "e261a83fa25a5bb6de0e77be6f02c0816873f229",
+      "author": "Andreas Lauser",
+      "authored": "2026-12-03T21:59:21+01:00",
+      "committer": "GitHub",
+      "committed": "2026-12-03T21:59:21+01:00",
+      "local_signature": "E",
+      "merge": true,
+      "subject": "Merge pull request #902 from thomas0829/fix-sym-fd"
+    },
+    {
+      "sha": "84df2801bfd3eabc7460407c2160f58671e119df",
+      "author": "Ying-Chun Lee",
+      "authored": "2026-12-03T00:50:53-08:00",
+      "committer": "Ying-Chun Lee",
+      "committed": "2026-12-03T00:50:53-08:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "sym: load and dump the CAN FD message types"
+    }
+  ],
+  "files": [
+    {
+      "status": "M",
+      "path": "src/cantools/database/can/formats/sym.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "src/cantools/database/can/message.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "A",
+      "path": "tests/files/sym/fd-types.sym",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "tests/test_database.py",
+      "kind": "software",
+      "in_project": true
+    }
+  ],
+  "counts": {
+    "commits": 4,
+    "files": 4,
+    "project_files": 4,
+    "software": 4,
+    "documentation": 0
+  }
+}

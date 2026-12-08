@@ -1,0 +1,23 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-8.4.2, pluggy-1.7.0
+rootdir: /home/claude/run/ws/canopen/src
+configfile: pyproject.toml
+testpaths: test
+plugins: cov-5.0.0
+collected 172 items
+
+test/test_eds.py ...........................                             [ 15%]
+test/test_emcy.py ........                                               [ 20%]
+test/test_local.py ...................                                   [ 31%]
+test/test_network.py ................                                    [ 40%]
+test/test_nmt.py .............                                           [ 48%]
+test/test_node.py ..                                                     [ 49%]
+test/test_od.py ................................                         [ 68%]
+test/test_pdo.py s.....                                                  [ 71%]
+test/test_sdo.py ..........................................              [ 95%]
+test/test_sync.py ....                                                   [ 98%]
+test/test_time.py ..                                                     [ 99%]
+test/test_utils.py .                                                     [100%]
+
+-- generated xml file: /home/claude/run/parts/canopen/analyze/tests/junit.xml --
+======================== 171 passed, 1 skipped in 4.26s ========================

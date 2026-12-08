@@ -1,0 +1,32 @@
+# rbpo-pipeline build-run (rebuild) 2026-12-07T20:11:28Z
+# command: python -m pip install build==1.6.1 && python -m build --outdir dist .
+# SOURCE_DATE_EPOCH=1796569913
+Collecting build==1.6.1
+  Using cached build-1.6.1-py3-none-any.whl.metadata (5.6 kB)
+Collecting packaging>=24.0 (from build==1.6.1)
+  Using cached packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Collecting pyproject_hooks (from build==1.6.1)
+  Using cached pyproject_hooks-1.3.3-py3-none-any.whl.metadata (1.3 kB)
+Using cached build-1.6.1-py3-none-any.whl (31 kB)
+Using cached packaging-26.4-py3-none-any.whl (140 kB)
+Using cached pyproject_hooks-1.3.3-py3-none-any.whl (10 kB)
+Installing collected packages: pyproject_hooks, packaging, build
+
+Successfully installed build-1.6.1 packaging-26.4 pyproject_hooks-1.3.3
+* Creating isolated environment: venv+pip...
+* Installing packages in isolated environment:
+  - hatchling
+* Getting build dependencies for sdist...
+* Installed build dependency versions:
+  - hatchling==1.33.0
+* Building sdist...
+* Building wheel from sdist
+* Creating isolated environment: venv+pip...
+* Installing packages in isolated environment:
+  - hatchling
+* Getting build dependencies for wheel...
+* Installed build dependency versions:
+  - hatchling==1.33.0
+* Building wheel...
+Successfully built asyncua-2.2.0.tar.gz and asyncua-2.2.0-py3-none-any.whl
+# exit code: 0

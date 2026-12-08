@@ -1,0 +1,16 @@
+{
+  "artifact": "5.12.3.2",
+  "state": "P",
+  "files": [
+    "env/environment.json"
+  ],
+  "summary": {
+    "mismatched": [],
+    "absent": [
+      "clamav",
+      "grype"
+    ]
+  },
+  "note": "Ubuntu 24.04.5 LTS, Python 3.13.18; версии инструментов совпадают с закреплёнными; не запускались: clamav, grype",
+  "producer": "rbpo-pipeline"
+}

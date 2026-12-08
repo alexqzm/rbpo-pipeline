@@ -1,0 +1,25 @@
+{
+  "fail_on": "error",
+  "items": [
+    {
+      "rule": "semgrep-rules.python.lang.security.audit.non-literal-import",
+      "level": "warning",
+      "path": "pymodbus/server/simulator/http_server.py",
+      "line": 140,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": false
+    },
+    {
+      "rule": "semgrep-rules.python.django.security.injection.raw-html-format",
+      "level": "warning",
+      "path": "pymodbus/server/simulator/http_server.py",
+      "line": 282,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": false
+    }
+  ]
+}

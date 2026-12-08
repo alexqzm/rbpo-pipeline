@@ -1,0 +1,498 @@
+{
+  "range": {
+    "base": "21842b1eb2d3d2790d55bfbb8862b1003697488a",
+    "head": "bf97423c1188bf854ae5dc680f8810f161aa37e3",
+    "how": "выпуск: предыдущий тег..текущий тег",
+    "shallow_clone": false
+  },
+  "project_dir": ".",
+  "commits": [
+    {
+      "sha": "bf97423c1188bf854ae5dc680f8810f161aa37e3",
+      "author": "jan iversen",
+      "authored": "2026-12-04T22:19:05+01:00",
+      "committer": "jan iversen",
+      "committed": "2026-12-04T22:19:05+01:00",
+      "local_signature": "N",
+      "merge": true,
+      "subject": "Merge branch 'prepare'"
+    },
+    {
+      "sha": "57226d5d8ac2dd02ad5fa22749740e3030589ab7",
+      "author": "jan iversen",
+      "authored": "2026-12-04T22:08:11+01:00",
+      "committer": "jan iversen",
+      "committed": "2026-12-04T22:18:21+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "Prepare v3.16.3."
+    },
+    {
+      "sha": "fe85d9d2c70cea5ed5c0b712071500a685ad1a8f",
+      "author": "Ali Assar",
+      "authored": "2026-12-04T17:13:33+01:00",
+      "committer": "jan iversen",
+      "committed": "2026-12-04T22:05:24+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "Keep the RTU frame after a skipped frame for another device. (#3112)"
+    },
+    {
+      "sha": "fd9d3f22c30e70f100f6e6e628ba1e42c769206d",
+      "author": "Szewcson",
+      "authored": "2026-12-02T12:05:40+01:00",
+      "committer": "jan iversen",
+      "committed": "2026-12-04T22:05:24+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "Add ModbusFrameGenerator class to generate and parse Modbus frames without actual communication. (#3111)"
+    },
+    {
+      "sha": "9541bcf511a12fd6660db68515c6f7c5460a021e",
+      "author": "jan iversen",
+      "authored": "2026-11-30T11:35:04+01:00",
+      "committer": "jan iversen",
+      "committed": "2026-12-04T22:05:24+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "Speedup pytest. (#3108)"
+    },
+    {
+      "sha": "fc3694ac8b9d74cfa103f7d76dacefe1669d9fee",
+      "author": "Anirudh Sahu",
+      "authored": "2026-11-28T17:05:08+05:30",
+      "committer": "jan iversen",
+      "committed": "2026-12-04T22:05:24+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "Limit Write Multiple Coils to 1968 coils and answer ILLEGAL_VALUE (#3106)"
+    },
+    {
+      "sha": "e7c5cc043f4ca95b37f9532935b352f850f11eeb",
+      "author": "Dave Harsh",
+      "authored": "2026-11-25T15:24:50-04:00",
+      "committer": "jan iversen",
+      "committed": "2026-12-04T22:05:24+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "Let the framer decide the next transaction id. (#3101)"
+    },
+    {
+      "sha": "cd70e065f1e6ecd567d6d56691b3595a6b739dbb",
+      "author": "jan iversen",
+      "authored": "2026-11-25T11:01:55+01:00",
+      "committer": "jan iversen",
+      "committed": "2026-12-04T22:05:24+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "Cleanup TLS framer. (#3102)"
+    },
+    {
+      "sha": "413b85ea2ade3b3b48d512b89d7e880147ab8cf5",
+      "author": "Dave Harsh",
+      "authored": "2026-11-25T05:54:55-04:00",
+      "committer": "jan iversen",
+      "committed": "2026-12-04T22:05:24+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "Move build_flags from SimDevice to SimData. (#3100)"
+    },
+    {
+      "sha": "23eaf5830c929ddd5aae4edecab5467c067a00fe",
+      "author": "Dave Harsh",
+      "authored": "2026-11-25T05:49:06-04:00",
+      "committer": "jan iversen",
+      "committed": "2026-12-04T22:05:24+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "Pull up the exception constructors into ModbusException. (#3099)"
+    },
+    {
+      "sha": "176f8153c5757693d5572dbdcf41860593594276",
+      "author": "Dave Harsh",
+      "authored": "2026-11-25T05:40:52-04:00",
+      "committer": "jan iversen",
+      "committed": "2026-12-04T22:05:24+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "Simplify convert_from/to_registers (remove noqa: C901). (#3098)"
+    },
+    {
+      "sha": "9c9fc278800ee750aba73d765f6d1a2d00713e3a",
+      "author": "DanShinde",
+      "authored": "2026-11-25T15:01:24+05:30",
+      "committer": "jan iversen",
+      "committed": "2026-12-04T22:05:24+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "Restart Basic device identification at object 0 for unknown object id (#3097)"
+    },
+    {
+      "sha": "747e9e2835519a6aa54ff951360d5906d2b7678c",
+      "author": "DanShinde",
+      "authored": "2026-11-24T16:44:45+05:30",
+      "committer": "jan iversen",
+      "committed": "2026-12-04T22:05:24+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "Answer ILLEGAL_VALUE for Read Device Identification code 0 (#3095)"
+    },
+    {
+      "sha": "fe7d25cb564233d466ab4b85189d75a0e6e14674",
+      "author": "DanShinde",
+      "authored": "2026-11-23T23:32:47+05:30",
+      "committer": "jan iversen",
+      "committed": "2026-12-04T22:05:24+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "Keep the next ASCII frame after a corrupt one (#3094)"
+    },
+    {
+      "sha": "8309a7101b5bf4dde24cdd33aab3e7a60575f866",
+      "author": "Anubhav Lal",
+      "authored": "2026-11-23T15:32:45+05:30",
+      "committer": "jan iversen",
+      "committed": "2026-12-04T22:05:24+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "Fix ReadFifoQueueResponse RTU frame size (#3093)"
+    },
+    {
+      "sha": "0cdb29456c33774ea0269dd4f5c8cd70bb61b70e",
+      "author": "Anubhav Lal",
+      "authored": "2026-11-22T15:22:48+05:30",
+      "committer": "jan iversen",
+      "committed": "2026-12-04T22:05:24+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "Fix ReadFileRecordRequest decoded record length (#3092)"
+    },
+    {
+      "sha": "d46d96ac4b932646e18610bf947beda19653b15c",
+      "author": "Jaafer Rahmani",
+      "authored": "2026-11-19T11:49:22+01:00",
+      "committer": "jan iversen",
+      "committed": "2026-12-04T22:05:24+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "Answer each UDP request at its sender's address (#3091)"
+    },
+    {
+      "sha": "7509a6b204e5c8a1cf9f67f4acf5e1c8db400017",
+      "author": "Fernanda Alice",
+      "authored": "2026-11-11T15:52:56-04:00",
+      "committer": "GitHub",
+      "committed": "2026-11-11T20:52:56+01:00",
+      "local_signature": "E",
+      "merge": false,
+      "subject": "Fix IndexError in Log.build_msg on empty string argument (#3087)"
+    },
+    {
+      "sha": "b6d6c460f4762b403f50a919fc074b8dea73a854",
+      "author": "restlessronin",
+      "authored": "2026-11-12T00:42:03+05:00",
+      "committer": "GitHub",
+      "committed": "2026-11-11T20:42:03+01:00",
+      "local_signature": "E",
+      "merge": false,
+      "subject": "Raise NoSuchIdException for unknown device id in SimCore. (#3086)"
+    },
+    {
+      "sha": "c50599b80752255517c2370cf3b62b0cb8c61f32",
+      "author": "Sankalp Thakur",
+      "authored": "2026-11-08T23:02:49+04:00",
+      "committer": "GitHub",
+      "committed": "2026-11-08T20:02:49+01:00",
+      "local_signature": "E",
+      "merge": false,
+      "subject": "Decode frames arriving together before buffer cap (#3084)"
+    },
+    {
+      "sha": "0ccfdb4b160c6d1f8de078f7a3e2dfedcbe91498",
+      "author": "Sankalp Thakur",
+      "authored": "2026-11-04T22:40:35+04:00",
+      "committer": "GitHub",
+      "committed": "2026-11-04T19:40:35+01:00",
+      "local_signature": "E",
+      "merge": false,
+      "subject": "Split execute so nova no longer needed: C901 (#3082)"
+    },
+    {
+      "sha": "a24350d9377d4e9b40924e5eeefa7d3db8ee97de",
+      "author": "jan iversen",
+      "authored": "2026-11-03T13:06:06+01:00",
+      "committer": "jan iversen",
+      "committed": "2026-11-03T13:06:06+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "prepare dev."
+    }
+  ],
+  "files": [
+    {
+      "status": "M",
+      "path": "AUTHORS.rst",
+      "kind": "documentation",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "CHANGELOG.rst",
+      "kind": "documentation",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "MAKE_RELEASE.rst",
+      "kind": "documentation",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "README.rst",
+      "kind": "documentation",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "doc/source/_static/examples.tgz",
+      "kind": "documentation",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "doc/source/_static/examples.zip",
+      "kind": "documentation",
+      "in_project": true
+    },
+    {
+      "status": "A",
+      "path": "examples/frame_generator.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "pymodbus/__init__.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "pymodbus/client/__init__.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "pymodbus/client/mixin.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "pymodbus/client/serial.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "pymodbus/exceptions.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "pymodbus/framer/__init__.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "pymodbus/framer/ascii.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "pymodbus/framer/base.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "pymodbus/framer/rtu.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "pymodbus/framer/socket.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "D",
+      "path": "pymodbus/framer/tls.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "pymodbus/logging.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "pymodbus/pdu/bit_message.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "pymodbus/pdu/device.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "pymodbus/pdu/file_message.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "pymodbus/pdu/mei_message.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "pymodbus/server/requesthandler.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "pymodbus/simulator/simcore.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "pymodbus/simulator/simdata.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "pymodbus/simulator/simdevice.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "pymodbus/transaction/transaction.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "pymodbus/transport/transport.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "pyproject.toml",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "A",
+      "path": "test/client/test_frame_generator.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "test/framer/test_extras.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "test/framer/test_framer.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "test/global/test_exceptions.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "test/global/test_logging.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "test/pdu/test_bit.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "test/pdu/test_device.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "test/pdu/test_file_message.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "test/pdu/test_mei_messages.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "test/server/test_requesthandler.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "test/simulator/test_simcore.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "test/simulator/test_simdata.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "test/transport/test_protocol.py",
+      "kind": "software",
+      "in_project": true
+    }
+  ],
+  "counts": {
+    "commits": 22,
+    "files": 43,
+    "project_files": 43,
+    "software": 37,
+    "documentation": 6
+  }
+}

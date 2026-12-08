@@ -1,0 +1,447 @@
+# rbpo-pipeline build-run (rebuild) 2026-12-07T19:52:03Z
+# command: python -m pip install build==1.6.1 && python -m build --outdir dist .
+# SOURCE_DATE_EPOCH=1754391972
+Collecting build==1.6.1
+  Using cached build-1.6.1-py3-none-any.whl.metadata (5.6 kB)
+Collecting packaging>=24.0 (from build==1.6.1)
+  Using cached packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Collecting pyproject_hooks (from build==1.6.1)
+  Using cached pyproject_hooks-1.3.3-py3-none-any.whl.metadata (1.3 kB)
+Using cached build-1.6.1-py3-none-any.whl (31 kB)
+Using cached packaging-26.4-py3-none-any.whl (140 kB)
+Using cached pyproject_hooks-1.3.3-py3-none-any.whl (10 kB)
+Installing collected packages: pyproject_hooks, packaging, build
+
+Successfully installed build-1.6.1 packaging-26.4 pyproject_hooks-1.3.3
+* Creating isolated environment: venv+pip...
+* Installing packages in isolated environment:
+  - setuptools>=69
+  - setuptools_scm>=8
+  - wheel
+* Getting build dependencies for sdist...
+running egg_info
+creating canopen.egg-info
+writing canopen.egg-info/PKG-INFO
+writing dependency_links to canopen.egg-info/dependency_links.txt
+writing requirements to canopen.egg-info/requires.txt
+writing top-level names to canopen.egg-info/top_level.txt
+writing manifest file 'canopen.egg-info/SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+adding license file 'LICENSE.txt'
+writing manifest file 'canopen.egg-info/SOURCES.txt'
+WARNING `project.license` as a TOML table is deprecated
+!!
+
+        ********************************************************************************
+        Please use a simple string containing a SPDX expression for `project.license`. You can also use `project.license-files`. (Both options available on setuptools>=77.0.0).
+
+        By 2027-Feb-18, you need to update your project and remove deprecated calls
+        or your builds will no longer be supported.
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+WARNING License classifiers are deprecated.
+!!
+
+        ********************************************************************************
+        Please consider removing the following classifiers in favor of a SPDX license expression:
+
+        License :: OSI Approved :: MIT License
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+WARNING License classifiers are deprecated.
+!!
+
+        ********************************************************************************
+        Please consider removing the following classifiers in favor of a SPDX license expression:
+
+        License :: OSI Approved :: MIT License
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+* Installed build dependency versions:
+  - setuptools==84.2.1
+  - setuptools-scm==10.3.4
+  - wheel==0.48.0
+* Building sdist...
+running sdist
+running egg_info
+writing canopen.egg-info/PKG-INFO
+writing dependency_links to canopen.egg-info/dependency_links.txt
+writing requirements to canopen.egg-info/requires.txt
+writing top-level names to canopen.egg-info/top_level.txt
+reading manifest template 'MANIFEST.in'
+adding license file 'LICENSE.txt'
+writing manifest file 'canopen.egg-info/SOURCES.txt'
+running check
+creating canopen-2.4.1
+creating canopen-2.4.1/.github/workflows
+creating canopen-2.4.1/canopen
+creating canopen-2.4.1/canopen.egg-info
+creating canopen-2.4.1/canopen/node
+creating canopen-2.4.1/canopen/objectdictionary
+creating canopen-2.4.1/canopen/pdo
+creating canopen-2.4.1/canopen/profiles
+creating canopen-2.4.1/canopen/profiles/tools
+creating canopen-2.4.1/canopen/sdo
+creating canopen-2.4.1/doc
+creating canopen-2.4.1/examples
+creating canopen-2.4.1/examples/eds
+creating canopen-2.4.1/test
+copying files to canopen-2.4.1...
+copying .gitignore -> canopen-2.4.1
+copying .readthedocs.yaml -> canopen-2.4.1
+copying LICENSE.txt -> canopen-2.4.1
+copying MANIFEST.in -> canopen-2.4.1
+copying README.rst -> canopen-2.4.1
+copying codecov.yml -> canopen-2.4.1
+copying makedeb -> canopen-2.4.1
+copying pyproject.toml -> canopen-2.4.1
+copying requirements-dev.txt -> canopen-2.4.1
+copying setup.py -> canopen-2.4.1
+copying .github/workflows/pr-linters.yaml -> canopen-2.4.1/.github/workflows
+copying .github/workflows/pythonpackage.yml -> canopen-2.4.1/.github/workflows
+copying .github/workflows/pythonpublish.yml -> canopen-2.4.1/.github/workflows
+copying canopen/__init__.py -> canopen-2.4.1/canopen
+copying canopen/_version.py -> canopen-2.4.1/canopen
+copying canopen/emcy.py -> canopen-2.4.1/canopen
+copying canopen/lss.py -> canopen-2.4.1/canopen
+copying canopen/network.py -> canopen-2.4.1/canopen
+copying canopen/nmt.py -> canopen-2.4.1/canopen
+copying canopen/py.typed -> canopen-2.4.1/canopen
+copying canopen/sync.py -> canopen-2.4.1/canopen
+copying canopen/timestamp.py -> canopen-2.4.1/canopen
+copying canopen/utils.py -> canopen-2.4.1/canopen
+copying canopen/variable.py -> canopen-2.4.1/canopen
+copying canopen.egg-info/PKG-INFO -> canopen-2.4.1/canopen.egg-info
+copying canopen.egg-info/SOURCES.txt -> canopen-2.4.1/canopen.egg-info
+copying canopen.egg-info/dependency_links.txt -> canopen-2.4.1/canopen.egg-info
+copying canopen.egg-info/requires.txt -> canopen-2.4.1/canopen.egg-info
+copying canopen.egg-info/scm_file_list.json -> canopen-2.4.1/canopen.egg-info
+copying canopen.egg-info/scm_version.json -> canopen-2.4.1/canopen.egg-info
+copying canopen.egg-info/top_level.txt -> canopen-2.4.1/canopen.egg-info
+copying canopen/node/__init__.py -> canopen-2.4.1/canopen/node
+copying canopen/node/base.py -> canopen-2.4.1/canopen/node
+copying canopen/node/local.py -> canopen-2.4.1/canopen/node
+copying canopen/node/remote.py -> canopen-2.4.1/canopen/node
+copying canopen/objectdictionary/__init__.py -> canopen-2.4.1/canopen/objectdictionary
+copying canopen/objectdictionary/datatypes.py -> canopen-2.4.1/canopen/objectdictionary
+copying canopen/objectdictionary/eds.py -> canopen-2.4.1/canopen/objectdictionary
+copying canopen/objectdictionary/epf.py -> canopen-2.4.1/canopen/objectdictionary
+copying canopen/pdo/__init__.py -> canopen-2.4.1/canopen/pdo
+copying canopen/pdo/base.py -> canopen-2.4.1/canopen/pdo
+copying canopen/profiles/__init__.py -> canopen-2.4.1/canopen/profiles
+copying canopen/profiles/p402.py -> canopen-2.4.1/canopen/profiles
+copying canopen/profiles/tools/test_p402_states.py -> canopen-2.4.1/canopen/profiles/tools
+copying canopen/sdo/__init__.py -> canopen-2.4.1/canopen/sdo
+copying canopen/sdo/base.py -> canopen-2.4.1/canopen/sdo
+copying canopen/sdo/client.py -> canopen-2.4.1/canopen/sdo
+copying canopen/sdo/constants.py -> canopen-2.4.1/canopen/sdo
+copying canopen/sdo/exceptions.py -> canopen-2.4.1/canopen/sdo
+copying canopen/sdo/server.py -> canopen-2.4.1/canopen/sdo
+copying doc/Makefile -> canopen-2.4.1/doc
+copying doc/conf.py -> canopen-2.4.1/doc
+copying doc/emcy.rst -> canopen-2.4.1/doc
+copying doc/index.rst -> canopen-2.4.1/doc
+copying doc/integration.rst -> canopen-2.4.1/doc
+copying doc/lss.rst -> canopen-2.4.1/doc
+copying doc/network.rst -> canopen-2.4.1/doc
+copying doc/nmt.rst -> canopen-2.4.1/doc
+copying doc/od.rst -> canopen-2.4.1/doc
+copying doc/pdo.rst -> canopen-2.4.1/doc
+copying doc/profiles.rst -> canopen-2.4.1/doc
+copying doc/requirements.txt -> canopen-2.4.1/doc
+copying doc/sdo.rst -> canopen-2.4.1/doc
+copying doc/sync.rst -> canopen-2.4.1/doc
+copying doc/timestamp.rst -> canopen-2.4.1/doc
+copying examples/simple_ds402_node.py -> canopen-2.4.1/examples
+copying examples/eds/e35.eds -> canopen-2.4.1/examples/eds
+copying test/__init__.py -> canopen-2.4.1/test
+copying test/datatypes.eds -> canopen-2.4.1/test
+copying test/sample.eds -> canopen-2.4.1/test
+copying test/test_eds.py -> canopen-2.4.1/test
+copying test/test_emcy.py -> canopen-2.4.1/test
+copying test/test_local.py -> canopen-2.4.1/test
+copying test/test_network.py -> canopen-2.4.1/test
+copying test/test_nmt.py -> canopen-2.4.1/test
+copying test/test_node.py -> canopen-2.4.1/test
+copying test/test_od.py -> canopen-2.4.1/test
+copying test/test_pdo.py -> canopen-2.4.1/test
+copying test/test_sdo.py -> canopen-2.4.1/test
+copying test/test_sync.py -> canopen-2.4.1/test
+copying test/test_time.py -> canopen-2.4.1/test
+copying test/test_utils.py -> canopen-2.4.1/test
+copying test/util.py -> canopen-2.4.1/test
+Writing canopen-2.4.1/setup.cfg
+Creating tar archive
+removing 'canopen-2.4.1' (and everything under it)
+WARNING `project.license` as a TOML table is deprecated
+!!
+
+        ********************************************************************************
+        Please use a simple string containing a SPDX expression for `project.license`. You can also use `project.license-files`. (Both options available on setuptools>=77.0.0).
+
+        By 2027-Feb-18, you need to update your project and remove deprecated calls
+        or your builds will no longer be supported.
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+WARNING License classifiers are deprecated.
+!!
+
+        ********************************************************************************
+        Please consider removing the following classifiers in favor of a SPDX license expression:
+
+        License :: OSI Approved :: MIT License
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+WARNING License classifiers are deprecated.
+!!
+
+        ********************************************************************************
+        Please consider removing the following classifiers in favor of a SPDX license expression:
+
+        License :: OSI Approved :: MIT License
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+* Building wheel from sdist
+* Creating isolated environment: venv+pip...
+* Installing packages in isolated environment:
+  - setuptools>=69
+  - setuptools_scm>=8
+  - wheel
+* Getting build dependencies for wheel...
+running egg_info
+writing canopen.egg-info/PKG-INFO
+writing dependency_links to canopen.egg-info/dependency_links.txt
+writing requirements to canopen.egg-info/requires.txt
+writing top-level names to canopen.egg-info/top_level.txt
+reading manifest template 'MANIFEST.in'
+adding license file 'LICENSE.txt'
+writing manifest file 'canopen.egg-info/SOURCES.txt'
+WARNING `project.license` as a TOML table is deprecated
+!!
+
+        ********************************************************************************
+        Please use a simple string containing a SPDX expression for `project.license`. You can also use `project.license-files`. (Both options available on setuptools>=77.0.0).
+
+        By 2027-Feb-18, you need to update your project and remove deprecated calls
+        or your builds will no longer be supported.
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+WARNING License classifiers are deprecated.
+!!
+
+        ********************************************************************************
+        Please consider removing the following classifiers in favor of a SPDX license expression:
+
+        License :: OSI Approved :: MIT License
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+WARNING License classifiers are deprecated.
+!!
+
+        ********************************************************************************
+        Please consider removing the following classifiers in favor of a SPDX license expression:
+
+        License :: OSI Approved :: MIT License
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+* Installed build dependency versions:
+  - setuptools==84.2.1
+  - setuptools-scm==10.3.4
+  - wheel==0.48.0
+* Building wheel...
+running bdist_wheel
+running build
+running build_py
+creating build/lib/canopen
+copying canopen/sync.py -> build/lib/canopen
+copying canopen/variable.py -> build/lib/canopen
+copying canopen/lss.py -> build/lib/canopen
+copying canopen/__init__.py -> build/lib/canopen
+copying canopen/nmt.py -> build/lib/canopen
+copying canopen/emcy.py -> build/lib/canopen
+copying canopen/_version.py -> build/lib/canopen
+copying canopen/network.py -> build/lib/canopen
+copying canopen/timestamp.py -> build/lib/canopen
+copying canopen/utils.py -> build/lib/canopen
+creating build/lib/canopen/node
+copying canopen/node/base.py -> build/lib/canopen/node
+copying canopen/node/__init__.py -> build/lib/canopen/node
+copying canopen/node/remote.py -> build/lib/canopen/node
+copying canopen/node/local.py -> build/lib/canopen/node
+creating build/lib/canopen/sdo
+copying canopen/sdo/client.py -> build/lib/canopen/sdo
+copying canopen/sdo/base.py -> build/lib/canopen/sdo
+copying canopen/sdo/__init__.py -> build/lib/canopen/sdo
+copying canopen/sdo/constants.py -> build/lib/canopen/sdo
+copying canopen/sdo/exceptions.py -> build/lib/canopen/sdo
+copying canopen/sdo/server.py -> build/lib/canopen/sdo
+creating build/lib/canopen/pdo
+copying canopen/pdo/base.py -> build/lib/canopen/pdo
+copying canopen/pdo/__init__.py -> build/lib/canopen/pdo
+creating build/lib/canopen/profiles
+copying canopen/profiles/__init__.py -> build/lib/canopen/profiles
+copying canopen/profiles/p402.py -> build/lib/canopen/profiles
+creating build/lib/canopen/objectdictionary
+copying canopen/objectdictionary/epf.py -> build/lib/canopen/objectdictionary
+copying canopen/objectdictionary/eds.py -> build/lib/canopen/objectdictionary
+copying canopen/objectdictionary/__init__.py -> build/lib/canopen/objectdictionary
+copying canopen/objectdictionary/datatypes.py -> build/lib/canopen/objectdictionary
+creating build/lib/canopen/profiles/tools
+copying canopen/profiles/tools/test_p402_states.py -> build/lib/canopen/profiles/tools
+running egg_info
+writing canopen.egg-info/PKG-INFO
+writing dependency_links to canopen.egg-info/dependency_links.txt
+writing requirements to canopen.egg-info/requires.txt
+writing top-level names to canopen.egg-info/top_level.txt
+reading manifest template 'MANIFEST.in'
+adding license file 'LICENSE.txt'
+writing manifest file 'canopen.egg-info/SOURCES.txt'
+copying canopen/py.typed -> build/lib/canopen
+installing to build/bdist.linux-x86_64/wheel
+running install
+running install_lib
+creating build/bdist.linux-x86_64/wheel
+creating build/bdist.linux-x86_64/wheel/canopen
+creating build/bdist.linux-x86_64/wheel/canopen/node
+copying build/lib/canopen/node/base.py -> build/bdist.linux-x86_64/wheel/./canopen/node
+copying build/lib/canopen/node/__init__.py -> build/bdist.linux-x86_64/wheel/./canopen/node
+copying build/lib/canopen/node/remote.py -> build/bdist.linux-x86_64/wheel/./canopen/node
+copying build/lib/canopen/node/local.py -> build/bdist.linux-x86_64/wheel/./canopen/node
+copying build/lib/canopen/sync.py -> build/bdist.linux-x86_64/wheel/./canopen
+creating build/bdist.linux-x86_64/wheel/canopen/sdo
+copying build/lib/canopen/sdo/client.py -> build/bdist.linux-x86_64/wheel/./canopen/sdo
+copying build/lib/canopen/sdo/base.py -> build/bdist.linux-x86_64/wheel/./canopen/sdo
+copying build/lib/canopen/sdo/__init__.py -> build/bdist.linux-x86_64/wheel/./canopen/sdo
+copying build/lib/canopen/sdo/constants.py -> build/bdist.linux-x86_64/wheel/./canopen/sdo
+copying build/lib/canopen/sdo/exceptions.py -> build/bdist.linux-x86_64/wheel/./canopen/sdo
+copying build/lib/canopen/sdo/server.py -> build/bdist.linux-x86_64/wheel/./canopen/sdo
+copying build/lib/canopen/variable.py -> build/bdist.linux-x86_64/wheel/./canopen
+copying build/lib/canopen/lss.py -> build/bdist.linux-x86_64/wheel/./canopen
+creating build/bdist.linux-x86_64/wheel/canopen/pdo
+copying build/lib/canopen/pdo/base.py -> build/bdist.linux-x86_64/wheel/./canopen/pdo
+copying build/lib/canopen/pdo/__init__.py -> build/bdist.linux-x86_64/wheel/./canopen/pdo
+creating build/bdist.linux-x86_64/wheel/canopen/profiles
+copying build/lib/canopen/profiles/__init__.py -> build/bdist.linux-x86_64/wheel/./canopen/profiles
+copying build/lib/canopen/profiles/p402.py -> build/bdist.linux-x86_64/wheel/./canopen/profiles
+creating build/bdist.linux-x86_64/wheel/canopen/profiles/tools
+copying build/lib/canopen/profiles/tools/test_p402_states.py -> build/bdist.linux-x86_64/wheel/./canopen/profiles/tools
+copying build/lib/canopen/__init__.py -> build/bdist.linux-x86_64/wheel/./canopen
+copying build/lib/canopen/nmt.py -> build/bdist.linux-x86_64/wheel/./canopen
+creating build/bdist.linux-x86_64/wheel/canopen/objectdictionary
+copying build/lib/canopen/objectdictionary/epf.py -> build/bdist.linux-x86_64/wheel/./canopen/objectdictionary
+copying build/lib/canopen/objectdictionary/eds.py -> build/bdist.linux-x86_64/wheel/./canopen/objectdictionary
+copying build/lib/canopen/objectdictionary/__init__.py -> build/bdist.linux-x86_64/wheel/./canopen/objectdictionary
+copying build/lib/canopen/objectdictionary/datatypes.py -> build/bdist.linux-x86_64/wheel/./canopen/objectdictionary
+copying build/lib/canopen/emcy.py -> build/bdist.linux-x86_64/wheel/./canopen
+copying build/lib/canopen/_version.py -> build/bdist.linux-x86_64/wheel/./canopen
+copying build/lib/canopen/network.py -> build/bdist.linux-x86_64/wheel/./canopen
+copying build/lib/canopen/py.typed -> build/bdist.linux-x86_64/wheel/./canopen
+copying build/lib/canopen/timestamp.py -> build/bdist.linux-x86_64/wheel/./canopen
+copying build/lib/canopen/utils.py -> build/bdist.linux-x86_64/wheel/./canopen
+running install_egg_info
+Copying canopen.egg-info to build/bdist.linux-x86_64/wheel/./canopen-2.4.1-py3.13.egg-info
+running install_scripts
+creating build/bdist.linux-x86_64/wheel/canopen-2.4.1.dist-info/WHEEL
+creating '/home/claude/run/ws/canopen/src/dist/.tmp-nbv8dofs/canopen-2.4.1-py3-none-any.whl' and adding 'build/bdist.linux-x86_64/wheel' to it
+adding 'canopen/__init__.py'
+adding 'canopen/_version.py'
+adding 'canopen/emcy.py'
+adding 'canopen/lss.py'
+adding 'canopen/network.py'
+adding 'canopen/nmt.py'
+adding 'canopen/py.typed'
+adding 'canopen/sync.py'
+adding 'canopen/timestamp.py'
+adding 'canopen/utils.py'
+adding 'canopen/variable.py'
+adding 'canopen/node/__init__.py'
+adding 'canopen/node/base.py'
+adding 'canopen/node/local.py'
+adding 'canopen/node/remote.py'
+adding 'canopen/objectdictionary/__init__.py'
+adding 'canopen/objectdictionary/datatypes.py'
+adding 'canopen/objectdictionary/eds.py'
+adding 'canopen/objectdictionary/epf.py'
+adding 'canopen/pdo/__init__.py'
+adding 'canopen/pdo/base.py'
+adding 'canopen/profiles/__init__.py'
+adding 'canopen/profiles/p402.py'
+adding 'canopen/profiles/tools/test_p402_states.py'
+adding 'canopen/sdo/__init__.py'
+adding 'canopen/sdo/base.py'
+adding 'canopen/sdo/client.py'
+adding 'canopen/sdo/constants.py'
+adding 'canopen/sdo/exceptions.py'
+adding 'canopen/sdo/server.py'
+adding 'canopen-2.4.1.dist-info/licenses/LICENSE.txt'
+adding 'canopen-2.4.1.dist-info/METADATA'
+adding 'canopen-2.4.1.dist-info/WHEEL'
+adding 'canopen-2.4.1.dist-info/top_level.txt'
+adding 'canopen-2.4.1.dist-info/RECORD'
+removing build/bdist.linux-x86_64/wheel
+WARNING `project.license` as a TOML table is deprecated
+!!
+
+        ********************************************************************************
+        Please use a simple string containing a SPDX expression for `project.license`. You can also use `project.license-files`. (Both options available on setuptools>=77.0.0).
+
+        By 2027-Feb-18, you need to update your project and remove deprecated calls
+        or your builds will no longer be supported.
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+WARNING License classifiers are deprecated.
+!!
+
+        ********************************************************************************
+        Please consider removing the following classifiers in favor of a SPDX license expression:
+
+        License :: OSI Approved :: MIT License
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+WARNING License classifiers are deprecated.
+!!
+
+        ********************************************************************************
+        Please consider removing the following classifiers in favor of a SPDX license expression:
+
+        License :: OSI Approved :: MIT License
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+Successfully built canopen-2.4.1.tar.gz and canopen-2.4.1-py3-none-any.whl
+# exit code: 0

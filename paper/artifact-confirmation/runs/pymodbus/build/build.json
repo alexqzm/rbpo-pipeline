@@ -1,0 +1,45 @@
+{
+  "role": "build",
+  "command": "python -m pip install build==1.6.1 && python -m build --outdir dist .",
+  "project_dir": "/home/claude/run/ws/pymodbus/src",
+  "dist": "dist",
+  "head": "bf97423c1188bf854ae5dc680f8810f161aa37e3",
+  "source_date_epoch": "1796419145",
+  "started": "2026-12-07T20:00:06Z",
+  "finished": "2026-12-07T20:00:10Z",
+  "duration_s": 3.9,
+  "exit_code": 0,
+  "log_sha256": "8538c1b47fd394fdded514441938a39941410914d7cd8c85cdc6dd4415bfa3df",
+  "outputs": [
+    {
+      "path": "pymodbus-3.16.3-py3-none-any.whl",
+      "sha256": "43b83d04d49306174dd54641f73bf8a40b496accc8765c6fae06d2f1e14bd9e2",
+      "size": 169759
+    },
+    {
+      "path": "pymodbus-3.16.3.tar.gz",
+      "sha256": "ed57d295d5a8c7f01ef9c4d77a822d98ab8687f2fb43e8e7bbb9632dfebceccc",
+      "size": 171071
+    }
+  ],
+  "runner": {
+    "RUNNER_NAME": "",
+    "RUNNER_OS": "",
+    "RUNNER_ARCH": "",
+    "RUNNER_ENVIRONMENT": "",
+    "ImageOS": "",
+    "ImageVersion": ""
+  },
+  "run": {
+    "GITHUB_REPOSITORY": "pymodbus-dev/pymodbus",
+    "GITHUB_SHA": "",
+    "GITHUB_REF": "refs/tags/v3.16.3",
+    "GITHUB_RUN_ID": "",
+    "GITHUB_RUN_ATTEMPT": "",
+    "GITHUB_WORKFLOW_REF": "",
+    "GITHUB_JOB": "",
+    "GITHUB_EVENT_NAME": "push",
+    "GITHUB_ACTOR": "",
+    "GITHUB_SERVER_URL": ""
+  }
+}

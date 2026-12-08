@@ -1,0 +1,47 @@
+{
+  "artifact": "5.18.3.2",
+  "state": "F",
+  "files": [
+    "tests/junit.xml",
+    "tests/test.log"
+  ],
+  "summary": {
+    "tests": 2054,
+    "failures": 17,
+    "errors": 8,
+    "skipped": 5,
+    "failed": [
+      "test.client.test_client.TestClientBase::test_client_tls_connect[True]",
+      "test.client.test_client.TestClientBase::test_client_tls_connect[False]",
+      "test.client.test_client.TestClientBase::test_client_tls_connect2",
+      "test.examples.test_client_server_async.TestClientServerAsyncExamples::test_combinations[tls-tls]",
+      "test.examples.test_client_server_async.TestClientServerAsyncExamples::test_combinations[tls-tls]",
+      "test.examples.test_client_server_async.TestClientServerAsyncExamples::test_client_no_calls[tls-tls]",
+      "test.examples.test_client_server_async.TestClientServerAsyncExamples::test_client_no_calls[tls-tls]",
+      "test.examples.test_client_server_async.TestClientServerAsyncExamples::test_server_no_client[tls-tls]",
+      "test.examples.test_client_server_async.TestClientServerAsyncExamples::test_server_client_twice[tls-tls]",
+      "test.examples.test_client_server_async.TestClientServerAsyncExamples::test_server_client_twice[tls-tls]",
+      "test.examples.test_client_server_async.TestClientServerAsyncExamples::test_client_no_server[tls-tls]",
+      "test.examples.test_examples.TestAsyncExamples::test_client_async_calls[tls-tls]",
+      "test.examples.test_examples.TestAsyncExamples::test_client_async_calls[tls-tls]",
+      "test.examples.test_examples.TestAsyncExamples::test_client_async_calls_errors[tls-tls]",
+      "test.examples.test_examples.TestAsyncExamples::test_client_async_calls_errors[tls-tls]",
+      "test.examples.test_examples.TestAsyncExamples::test_client_calls_errors[tls-tls]",
+      "test.examples.test_examples.TestAsyncExamples::test_client_calls_errors[tls-tls]",
+      "test.examples.test_examples.TestAsyncExamples::test_async_simple_client[tls-tls]",
+      "test.server.test_server_asyncio.TestAsyncioServer::test_async_start_tls_server_no_loop",
+      "test.server.test_server_asyncio.TestAsyncioServer::test_async_start_tls_server",
+      "test.server.test_server_asyncio.TestAsyncioServer::test_async_tls_server_serve_forever_twice",
+      "test.server.test_startstop.TestStartStopServer::test_StartAsyncTlsServer",
+      "test.server.test_startstop.TestStartStopServer::test_StartTlsServer",
+      "test.examples.test_helper.TestHelperExamples::test_certificate[crt]",
+      "test.examples.test_helper.TestHelperExamples::test_certificate[key]"
+    ],
+    "timestamps": [
+      "2026-12-07T22:57:15.060848+03:00"
+    ],
+    "exit_code": 1
+  },
+  "note": "тестов 2054, не прошли 25: test.client.test_client.TestClientBase::test_client_tls_connect[True], test.client.test_client.TestClientBase::test_client_tls_connect[False], test.client.test_client.TestClientBase::test_client_tls_connect2, test.examples.test_client_server_async.TestClientServerAsyncExamples::test_combinations[tls-tls], test.examples.test_client_server_async.TestClientServerAsyncExamples::test_combinations[tls-tls]",
+  "producer": "junit"
+}

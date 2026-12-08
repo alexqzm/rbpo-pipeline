@@ -1,0 +1,505 @@
+{
+  "fail_on": "error",
+  "items": [
+    {
+      "rule": "semgrep-rules.dockerfile.security.missing-user",
+      "level": "error",
+      "path": "Dockerfile",
+      "line": 5,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": true
+    },
+    {
+      "rule": "semgrep-rules.python.lang.security.insecure-hash-algorithm-md5",
+      "level": "warning",
+      "path": "asyncua/client/ha/common.py",
+      "line": 24,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": false
+    },
+    {
+      "rule": "semgrep-rules.python.lang.security.deserialization.avoid-pickle",
+      "level": "warning",
+      "path": "asyncua/client/ha/common.py",
+      "line": 24,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": false
+    },
+    {
+      "rule": "semgrep-rules.python.lang.security.insecure-hash-algorithm-sha1",
+      "level": "warning",
+      "path": "asyncua/common/connection.py",
+      "line": 213,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": false
+    },
+    {
+      "rule": "semgrep-rules.python.lang.security.use-defused-xml",
+      "level": "error",
+      "path": "asyncua/common/structures.py",
+      "line": 15,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": true
+    },
+    {
+      "rule": "semgrep-rules.python.lang.security.use-defused-xml-parse",
+      "level": "error",
+      "path": "asyncua/common/structures.py",
+      "line": 200,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": true
+    },
+    {
+      "rule": "semgrep-rules.python.lang.security.use-defused-xml",
+      "level": "error",
+      "path": "asyncua/common/type_dictionary_builder.py",
+      "line": 5,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": true
+    },
+    {
+      "rule": "semgrep-rules.python.lang.security.use-defused-xml",
+      "level": "error",
+      "path": "asyncua/common/xmlexporter.py",
+      "line": 12,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": true
+    },
+    {
+      "rule": "semgrep-rules.python.lang.security.use-defused-xml",
+      "level": "error",
+      "path": "asyncua/common/xmlparser.py",
+      "line": 9,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": true
+    },
+    {
+      "rule": "semgrep-rules.python.lang.security.use-defused-xml-parse",
+      "level": "error",
+      "path": "asyncua/common/xmlparser.py",
+      "line": 141,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": true
+    },
+    {
+      "rule": "semgrep-rules.python.lang.security.use-defused-xml-parse",
+      "level": "error",
+      "path": "asyncua/common/xmlparser.py",
+      "line": 443,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": true
+    },
+    {
+      "rule": "semgrep-rules.python.cryptography.security.insufficient-rsa-key-size",
+      "level": "warning",
+      "path": "asyncua/crypto/cert_gen.py",
+      "line": 46,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": false
+    },
+    {
+      "rule": "semgrep-rules.python.cryptography.security.insecure-hash-algorithm-sha1",
+      "level": "warning",
+      "path": "asyncua/crypto/uacrypto.py",
+      "line": 150,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": false
+    },
+    {
+      "rule": "semgrep-rules.python.cryptography.security.insecure-hash-algorithm-sha1",
+      "level": "warning",
+      "path": "asyncua/crypto/uacrypto.py",
+      "line": 166,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": false
+    },
+    {
+      "rule": "semgrep-rules.python.cryptography.security.insecure-hash-algorithm-sha1",
+      "level": "warning",
+      "path": "asyncua/crypto/uacrypto.py",
+      "line": 191,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": false
+    },
+    {
+      "rule": "semgrep-rules.python.cryptography.security.insecure-hash-algorithm-sha1",
+      "level": "warning",
+      "path": "asyncua/crypto/uacrypto.py",
+      "line": 191,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": false
+    },
+    {
+      "rule": "semgrep-rules.python.cryptography.security.insecure-hash-algorithm-sha1",
+      "level": "warning",
+      "path": "asyncua/crypto/uacrypto.py",
+      "line": 211,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": false
+    },
+    {
+      "rule": "semgrep-rules.python.cryptography.security.insecure-hash-algorithm-sha1",
+      "level": "warning",
+      "path": "asyncua/crypto/uacrypto.py",
+      "line": 211,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": false
+    },
+    {
+      "rule": "semgrep-rules.python.cryptography.security.crypto-mode-without-authentication",
+      "level": "error",
+      "path": "asyncua/crypto/uacrypto.py",
+      "line": 231,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": true
+    },
+    {
+      "rule": "semgrep-rules.python.cryptography.security.insecure-hash-algorithm-sha1",
+      "level": "warning",
+      "path": "asyncua/crypto/uacrypto.py",
+      "line": 245,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": false
+    },
+    {
+      "rule": "semgrep-rules.python.lang.security.deserialization.avoid-pickle",
+      "level": "warning",
+      "path": "asyncua/server/address_space.py",
+      "line": 961,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": false
+    },
+    {
+      "rule": "semgrep-rules.python.lang.security.deserialization.avoid-pickle",
+      "level": "warning",
+      "path": "asyncua/server/address_space.py",
+      "line": 978,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": false
+    },
+    {
+      "rule": "semgrep-rules.python.lang.security.deserialization.avoid-shelve",
+      "level": "warning",
+      "path": "asyncua/server/address_space.py",
+      "line": 990,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": false
+    },
+    {
+      "rule": "semgrep-rules.python.lang.security.deserialization.avoid-shelve",
+      "level": "warning",
+      "path": "asyncua/server/address_space.py",
+      "line": 1035,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": false
+    },
+    {
+      "rule": "semgrep-rules.python.sqlalchemy.security.sqlalchemy-execute-raw-query",
+      "level": "error",
+      "path": "asyncua/server/history_sql.py",
+      "line": 73,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": true
+    },
+    {
+      "rule": "semgrep-rules.python.sqlalchemy.security.sqlalchemy-execute-raw-query",
+      "level": "error",
+      "path": "asyncua/server/history_sql.py",
+      "line": 83,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": true
+    },
+    {
+      "rule": "semgrep-rules.python.sqlalchemy.security.sqlalchemy-execute-raw-query",
+      "level": "error",
+      "path": "asyncua/server/history_sql.py",
+      "line": 125,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": true
+    },
+    {
+      "rule": "semgrep-rules.python.lang.security.audit.formatted-sql-query",
+      "level": "warning",
+      "path": "asyncua/server/history_sql.py",
+      "line": 168,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": false
+    },
+    {
+      "rule": "semgrep-rules.python.sqlalchemy.security.sqlalchemy-execute-raw-query",
+      "level": "error",
+      "path": "asyncua/server/history_sql.py",
+      "line": 168,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": true
+    },
+    {
+      "rule": "semgrep-rules.python.lang.security.audit.formatted-sql-query",
+      "level": "warning",
+      "path": "asyncua/server/history_sql.py",
+      "line": 172,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": false
+    },
+    {
+      "rule": "semgrep-rules.python.sqlalchemy.security.sqlalchemy-execute-raw-query",
+      "level": "error",
+      "path": "asyncua/server/history_sql.py",
+      "line": 172,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": true
+    },
+    {
+      "rule": "semgrep-rules.python.sqlalchemy.security.sqlalchemy-execute-raw-query",
+      "level": "error",
+      "path": "asyncua/server/history_sql.py",
+      "line": 199,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": true
+    },
+    {
+      "rule": "semgrep-rules.python.lang.security.audit.logging.python-logger-credential-disclosure",
+      "level": "warning",
+      "path": "asyncua/server/internal_server.py",
+      "line": 467,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": false
+    },
+    {
+      "rule": "semgrep-rules.python.django.security.audit.unvalidated-password",
+      "level": "warning",
+      "path": "asyncua/sync.py",
+      "line": 332,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": false
+    },
+    {
+      "rule": "semgrep-rules.python.django.security.audit.unvalidated-password",
+      "level": "warning",
+      "path": "asyncua/tools.py",
+      "line": 254,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": false
+    },
+    {
+      "rule": "semgrep-rules.python.lang.security.audit.eval-detected",
+      "level": "warning",
+      "path": "asyncua/ua/ua_binary.py",
+      "line": 320,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": false
+    },
+    {
+      "rule": "semgrep-rules.python.lang.security.audit.eval-detected",
+      "level": "warning",
+      "path": "asyncua/ua/ua_binary.py",
+      "line": 362,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": false
+    },
+    {
+      "rule": "semgrep-rules.python.lang.security.audit.exec-detected",
+      "level": "warning",
+      "path": "asyncua/ua/ua_binary.py",
+      "line": 425,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": false
+    },
+    {
+      "rule": "semgrep-rules.python.django.security.audit.unvalidated-password",
+      "level": "warning",
+      "path": "examples/client-minimal-auth.py",
+      "line": 42,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": false
+    },
+    {
+      "rule": "semgrep-rules.python.lang.security.audit.regex_dos",
+      "level": "warning",
+      "path": "release.py",
+      "line": 19,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": false
+    },
+    {
+      "rule": "semgrep-rules.python.lang.security.audit.dangerous-subprocess-use-audit",
+      "level": "error",
+      "path": "release.py",
+      "line": 23,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": true
+    },
+    {
+      "rule": "semgrep-rules.python.lang.security.use-defused-xml",
+      "level": "error",
+      "path": "schemas/generate_event_objects.py",
+      "line": 5,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": true
+    },
+    {
+      "rule": "semgrep-rules.python.lang.security.use-defused-xml-parse",
+      "level": "error",
+      "path": "schemas/generate_event_objects.py",
+      "line": 24,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": true
+    },
+    {
+      "rule": "semgrep-rules.python.lang.security.use-defused-xml-parse",
+      "level": "error",
+      "path": "schemas/generate_event_objects.py",
+      "line": 43,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": true
+    },
+    {
+      "rule": "semgrep-rules.python.lang.security.use-defused-xml-parse",
+      "level": "error",
+      "path": "schemas/generate_event_objects.py",
+      "line": 55,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": true
+    },
+    {
+      "rule": "semgrep-rules.python.lang.security.use-defused-xml",
+      "level": "error",
+      "path": "schemas/generate_model_event.py",
+      "line": 4,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": true
+    },
+    {
+      "rule": "semgrep-rules.python.lang.security.use-defused-xml-parse",
+      "level": "error",
+      "path": "schemas/generate_model_event.py",
+      "line": 144,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": true
+    },
+    {
+      "rule": "semgrep-rules.python.lang.security.use-defused-xml",
+      "level": "error",
+      "path": "schemas/generate_model_from_nodeset.py",
+      "line": 6,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": true
+    },
+    {
+      "rule": "semgrep-rules.python.lang.security.use-defused-xml-parse",
+      "level": "error",
+      "path": "schemas/generate_model_from_nodeset.py",
+      "line": 335,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": true
+    },
+    {
+      "rule": "semgrep-rules.python.lang.security.audit.dangerous-subprocess-use-audit",
+      "level": "error",
+      "path": "schemas/update_ua_nodeset.py",
+      "line": 41,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": true
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "artifact": "5.10.3.4",
+  "state": "P",
+  "files": [
+    "sast/semgrep.triaged.sarif",
+    "sast/semgrep.sarif"
+  ],
+  "summary": {
+    "results": 0,
+    "by_level": {},
+    "by_verdict": {},
+    "blocking": 0,
+    "fail_on": "error"
+  },
+  "note": "срабатываний нет",
+  "producer": "semgrep"
+}

@@ -1,0 +1,10 @@
+{
+  "decision": "fail",
+  "reasons": [
+    "5.10.3.2: языки без статического анализа: Bash",
+    "5.10.3.4: срабатываний не ниже уровня «error» без решения или подтверждённых: 6; нужна разметка в файле решений или исправление",
+    "5.13.3.6: повторная сборка дала другие результаты: python_can-4.6.1.tar.gz",
+    "5.18.3.2: тестов 603, не прошли 14: test.back2back_test.BasicTestUdpMulticastBusIPv6::test_dlc_less_than_eight, test.back2back_test.BasicTestUdpMulticastBusIPv6::test_extended_message, test.back2back_test.BasicTestUdpMulticastBusIPv6::test_fd_message, test.back2back_test.BasicTestUdpMulticastBusIPv6::test_fd_message_with_brs, test.back2back_test.BasicTestUdpMulticastBusIPv6::test_fileno",
+    "5.20.3.2: неустранённых ошибок без решения о влиянии на безопасность: 20"
+  ]
+}

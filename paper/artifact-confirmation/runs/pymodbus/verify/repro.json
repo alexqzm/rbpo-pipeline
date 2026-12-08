@@ -1,0 +1,13 @@
+{
+  "build": {
+    "pymodbus-3.16.3-py3-none-any.whl": "43b83d04d49306174dd54641f73bf8a40b496accc8765c6fae06d2f1e14bd9e2",
+    "pymodbus-3.16.3.tar.gz": "ed57d295d5a8c7f01ef9c4d77a822d98ab8687f2fb43e8e7bbb9632dfebceccc"
+  },
+  "rebuild": {
+    "pymodbus-3.16.3-py3-none-any.whl": "43b83d04d49306174dd54641f73bf8a40b496accc8765c6fae06d2f1e14bd9e2",
+    "pymodbus-3.16.3.tar.gz": "cd1c2b53956c39e22274405b3d42cbb8c3602eb18670e076c49e028ae28ab3b3"
+  },
+  "differ": [
+    "pymodbus-3.16.3.tar.gz"
+  ]
+}

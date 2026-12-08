@@ -1,0 +1,13 @@
+{
+  "build": {
+    "python_can-4.6.1-py3-none-any.whl": "998807f384f456ae455a7636552cdeb2e5e57dcac0ea4782e531e41d92500070",
+    "python_can-4.6.1.tar.gz": "4354fba6233ccb6c749555ebf9c501ef8cdcd35d1f79c612e846b8c212763d53"
+  },
+  "rebuild": {
+    "python_can-4.6.1-py3-none-any.whl": "998807f384f456ae455a7636552cdeb2e5e57dcac0ea4782e531e41d92500070",
+    "python_can-4.6.1.tar.gz": "cab06e2fe5fbe4146046460de8078c4833f5ece15609b364e22d99f0682e0eda"
+  },
+  "differ": [
+    "python_can-4.6.1.tar.gz"
+  ]
+}

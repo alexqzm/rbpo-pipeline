@@ -1,0 +1,9 @@
+{
+  "decision": "fail",
+  "reasons": [
+    "5.13.3.6: повторная сборка дала другие результаты: pymodbus-3.16.3.tar.gz",
+    "5.18.3.2: тестов 2054, не прошли 25: test.client.test_client.TestClientBase::test_client_tls_connect[True], test.client.test_client.TestClientBase::test_client_tls_connect[False], test.client.test_client.TestClientBase::test_client_tls_connect2, test.examples.test_client_server_async.TestClientServerAsyncExamples::test_combinations[tls-tls], test.examples.test_client_server_async.TestClientServerAsyncExamples::test_combinations[tls-tls]",
+    "5.20.3.2: неустранённых ошибок без решения о влиянии на безопасность: 25",
+    "найдены секреты: 2"
+  ]
+}

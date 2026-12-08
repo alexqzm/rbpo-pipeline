@@ -1,0 +1,201 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0
+rootdir: /home/claude/run/ws/asyncua/src
+configfile: pyproject.toml
+plugins: asyncio-1.5.0, mock-3.17.0, repeat-0.9.4, anyio-4.16.0, cov-7.1.0
+asyncio: mode=Mode.AUTO, debug=False, asyncio_default_fixture_loop_scope=module, asyncio_default_test_loop_scope=module
+collected 1241 items
+
+tests/test_auto_reconnect.py .................                           [  1%]
+tests/test_browse_next.py .......                                        [  1%]
+tests/test_callback_service.py .                                         [  2%]
+tests/test_cert_chain.py ...                                             [  2%]
+tests/test_client.py .....................                               [  3%]
+tests/test_client_cert_chain.py ..                                       [  4%]
+tests/test_common.py ................................................... [  8%]
+........................................................................ [ 14%]
+........................................................................ [ 19%]
+................................................                         [ 23%]
+tests/test_connections.py ........                                       [ 24%]
+tests/test_crypto_connect.py .............ss........................     [ 27%]
+tests/test_custom_structures.py .....s...............s...                [ 29%]
+tests/test_datatype_loading.py .........                                 [ 30%]
+tests/test_gen_certificates.py ..........                                [ 31%]
+tests/test_ha_client.py ..................                               [ 32%]
+tests/test_history.py .............................                      [ 34%]
+tests/test_history_events.py ..........................                  [ 36%]
+tests/test_history_limits.py ......                                      [ 37%]
+tests/test_history_sql_event_fields.py .......                           [ 37%]
+tests/test_history_sql_event_retention.py .                              [ 38%]
+tests/test_history_update.py ....                                        [ 38%]
+tests/test_index_range.py .....................                          [ 40%]
+tests/test_node_deletion_callbacks.py ............                       [ 41%]
+tests/test_observer.py ....................                              [ 42%]
+tests/test_password.py ........                                          [ 43%]
+tests/test_permissions.py .......                                        [ 43%]
+tests/test_publish_notification_limit.py ...........                     [ 44%]
+tests/test_pubsub.py ..............                                      [ 45%]
+tests/test_read_timestamps.py ....                                       [ 46%]
+tests/test_relative_path.py ...                                          [ 46%]
+tests/test_request_limiter.py ..                                         [ 46%]
+tests/test_reverse_connect.py ......                                     [ 47%]
+tests/test_reverse_connect_client.py ...............                     [ 48%]
+tests/test_server.py ................................................... [ 52%]
+.......s........................                                         [ 54%]
+tests/test_server_limits.py .....                                        [ 55%]
+tests/test_server_status.py .........                                    [ 56%]
+tests/test_session_authentication.py ...........                         [ 56%]
+tests/test_session_management.py ..............ss                        [ 58%]
+tests/test_standard_address_space.py s.                                  [ 58%]
+tests/test_subscription_iterator.py ....                                 [ 58%]
+tests/test_subscriptions.py ............................................ [ 62%]
+..........................................................               [ 66%]
+tests/test_sync.py ...................................                   [ 69%]
+tests/test_tools.py ..                                                   [ 69%]
+tests/test_truststore.py .........                                       [ 70%]
+tests/test_uaerrors.py ...                                               [ 70%]
+tests/test_uautils.py .                                                  [ 70%]
+tests/test_unit.py ..................................................... [ 75%]
+........................................................................ [ 81%]
+........................................................................ [ 86%]
+................                                                         [ 88%]
+tests/test_xml.py .F.................................................... [ 92%]
+...................F.................................................... [ 98%]
+.....................                                                    [100%]
+
+=================================== FAILURES ===================================
+_______________ test_xml_import_companion_specifications[client] _______________
+
+opc = Opc(opc=Client(opc.tcp://127.0.0.1:39865), server=OPC UA Server(opc.tcp://127.0.0.1:39865))
+
+    async def test_xml_import_companion_specifications(opc):
+        # if not already shift the new namespaces
+        await opc.server.register_namespace("http://placeholder.toincrease.nsindex")
+        nodesets = [NODESET_DI, NODESET_IA, NODESET_MACHINERY, NODESET_PACK, NODESET_SCALES]
+        if opc.opc == opc.server:
+            # Only load in server testcase takes to long if the networklayer is involved
+            nodesets += [NODESET_PLASTIC_RUBBER, NODESET_VISION]
+>       imported = [await opc.opc.import_xml(nodeset) for nodeset in nodesets]
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_xml.py:78: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+asyncua/client/client.py:1389: in import_xml
+    return await importer.import_xml(path, xmlstring)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+asyncua/common/xmlimporter.py:170: in import_xml
+    await self._check_required_models(xmlpath, xmlstring)
+asyncua/common/xmlimporter.py:114: in _check_required_models
+    req_models = self.parser.list_required_models(xmlpath, xmlstring)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+asyncua/common/xmlparser.py:443: in list_required_models
+    tree = ET.parse(xmlpath)
+           ^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.13/xml/etree/ElementTree.py:1219: in parse
+    tree.parse(source, parser)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <xml.etree.ElementTree.ElementTree object at 0x7fb1e4c6b160>
+source = PosixPath('/home/claude/run/ws/asyncua/src/nodeset/DI/Opc.Ua.Di.NodeSet2.xml')
+parser = None
+
+    def parse(self, source, parser=None):
+        """Load external XML document into element tree.
+    
+        *source* is a file name or file object, *parser* is an optional
+        parser instance that defaults to XMLParser.
+    
+        ParseError is raised if the parser fails to parse the document.
+    
+        Returns the root element of the given source document.
+    
+        """
+        close_source = False
+        if not hasattr(source, "read"):
+>           source = open(source, "rb")
+                     ^^^^^^^^^^^^^^^^^^
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/claude/run/ws/asyncua/src/nodeset/DI/Opc.Ua.Di.NodeSet2.xml'
+
+/usr/local/lib/python3.13/xml/etree/ElementTree.py:562: FileNotFoundError
+------------------------------ Captured log call -------------------------------
+INFO     asyncua.common.xmlimporter:xmlimporter.py:168 Importing XML file /home/claude/run/ws/asyncua/src/nodeset/DI/Opc.Ua.Di.NodeSet2.xml
+_______________ test_xml_import_companion_specifications[server] _______________
+
+opc = Opc(opc=OPC UA Server(opc.tcp://127.0.0.1:53087), server=OPC UA Server(opc.tcp://127.0.0.1:53087))
+
+    async def test_xml_import_companion_specifications(opc):
+        # if not already shift the new namespaces
+        await opc.server.register_namespace("http://placeholder.toincrease.nsindex")
+        nodesets = [NODESET_DI, NODESET_IA, NODESET_MACHINERY, NODESET_PACK, NODESET_SCALES]
+        if opc.opc == opc.server:
+            # Only load in server testcase takes to long if the networklayer is involved
+            nodesets += [NODESET_PLASTIC_RUBBER, NODESET_VISION]
+>       imported = [await opc.opc.import_xml(nodeset) for nodeset in nodesets]
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_xml.py:78: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+asyncua/server/server.py:788: in import_xml
+    return await importer.import_xml(path, xmlstring)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+asyncua/common/xmlimporter.py:170: in import_xml
+    await self._check_required_models(xmlpath, xmlstring)
+asyncua/common/xmlimporter.py:114: in _check_required_models
+    req_models = self.parser.list_required_models(xmlpath, xmlstring)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+asyncua/common/xmlparser.py:443: in list_required_models
+    tree = ET.parse(xmlpath)
+           ^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.13/xml/etree/ElementTree.py:1219: in parse
+    tree.parse(source, parser)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <xml.etree.ElementTree.ElementTree object at 0x7fb1ddac2df0>
+source = PosixPath('/home/claude/run/ws/asyncua/src/nodeset/DI/Opc.Ua.Di.NodeSet2.xml')
+parser = None
+
+    def parse(self, source, parser=None):
+        """Load external XML document into element tree.
+    
+        *source* is a file name or file object, *parser* is an optional
+        parser instance that defaults to XMLParser.
+    
+        ParseError is raised if the parser fails to parse the document.
+    
+        Returns the root element of the given source document.
+    
+        """
+        close_source = False
+        if not hasattr(source, "read"):
+>           source = open(source, "rb")
+                     ^^^^^^^^^^^^^^^^^^
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/claude/run/ws/asyncua/src/nodeset/DI/Opc.Ua.Di.NodeSet2.xml'
+
+/usr/local/lib/python3.13/xml/etree/ElementTree.py:562: FileNotFoundError
+------------------------------ Captured log call -------------------------------
+INFO     asyncua.common.xmlimporter:xmlimporter.py:168 Importing XML file /home/claude/run/ws/asyncua/src/nodeset/DI/Opc.Ua.Di.NodeSet2.xml
+=============================== warnings summary ===============================
+tests/test_history.py: 40 warnings
+tests/test_history_events.py: 40 warnings
+tests/test_history_limits.py: 25 warnings
+  /home/claude/run/ws/asyncua/venv-analyze/lib/python3.13/site-packages/aiosqlite/core.py:63: DeprecationWarning: The default datetime adapter is deprecated as of Python 3.12; see the sqlite3 documentation for suggested replacement recipes
+    result = function()
+
+tests/test_history.py: 250 warnings
+tests/test_history_events.py: 172 warnings
+tests/test_history_limits.py: 23 warnings
+tests/test_history_sql_event_fields.py: 6 warnings
+tests/test_history_sql_event_retention.py: 1 warning
+  /home/claude/run/ws/asyncua/venv-analyze/lib/python3.13/site-packages/aiosqlite/core.py:63: DeprecationWarning: The default timestamp converter is deprecated as of Python 3.12; see the sqlite3 documentation for suggested replacement recipes
+    result = function()
+
+tests/test_server.py::test_import_asyncua_does_not_import_generated_standard_address_space_services
+  tests/test_server.py:1015: PytestWarning: The test <Function test_import_asyncua_does_not_import_generated_standard_address_space_services> is marked with '@pytest.mark.asyncio' but it is not an async function. Please remove the asyncio mark. If the test is not marked explicitly, check for global marks applied via 'pytestmark'.
+    def test_import_asyncua_does_not_import_generated_standard_address_space_services():
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+-- generated xml file: /home/claude/run/parts/asyncua/analyze/tests/junit.xml --
+=========================== short test summary info ============================
+FAILED tests/test_xml.py::test_xml_import_companion_specifications[client] - ...
+FAILED tests/test_xml.py::test_xml_import_companion_specifications[server] - ...
+===== 2 failed, 1231 passed, 8 skipped, 558 warnings in 499.65s (0:08:19) ======

@@ -1,0 +1,93 @@
+{
+  "sast": {
+    "fail_on": "error",
+    "accepted": [],
+    "false_positive": 0,
+    "blocking": [
+      {
+        "rule": "semgrep-rules.python.lang.security.audit.dangerous-subprocess-use-audit",
+        "level": "error",
+        "path": "can/interfaces/socketcan/utils.py",
+        "line": 54,
+        "verdict": "untriaged",
+        "reason": "",
+        "expired_decisions": [],
+        "blocking": true
+      },
+      {
+        "rule": "semgrep-rules.python.lang.security.use-defused-xml",
+        "level": "error",
+        "path": "can/interfaces/socketcand/socketcand.py",
+        "line": 18,
+        "verdict": "untriaged",
+        "reason": "",
+        "expired_decisions": [],
+        "blocking": true
+      },
+      {
+        "rule": "semgrep-rules.python.sqlalchemy.security.sqlalchemy-execute-raw-query",
+        "level": "error",
+        "path": "can/io/sqlite.py",
+        "line": 61,
+        "verdict": "untriaged",
+        "reason": "",
+        "expired_decisions": [],
+        "blocking": true
+      },
+      {
+        "rule": "semgrep-rules.python.sqlalchemy.security.sqlalchemy-execute-raw-query",
+        "level": "error",
+        "path": "can/io/sqlite.py",
+        "line": 79,
+        "verdict": "untriaged",
+        "reason": "",
+        "expired_decisions": [],
+        "blocking": true
+      },
+      {
+        "rule": "semgrep-rules.python.sqlalchemy.security.sqlalchemy-execute-raw-query",
+        "level": "error",
+        "path": "can/io/sqlite.py",
+        "line": 87,
+        "verdict": "untriaged",
+        "reason": "",
+        "expired_decisions": [],
+        "blocking": true
+      },
+      {
+        "rule": "semgrep-rules.python.sqlalchemy.security.sqlalchemy-execute-raw-query",
+        "level": "error",
+        "path": "can/io/sqlite.py",
+        "line": 183,
+        "verdict": "untriaged",
+        "reason": "",
+        "expired_decisions": [],
+        "blocking": true
+      }
+    ],
+    "below_threshold": {
+      "warning": 7,
+      "note": 1
+    }
+  },
+  "tests": {
+    "failed": [
+      "test.back2back_test.BasicTestUdpMulticastBusIPv6::test_dlc_less_than_eight",
+      "test.back2back_test.BasicTestUdpMulticastBusIPv6::test_extended_message",
+      "test.back2back_test.BasicTestUdpMulticastBusIPv6::test_fd_message",
+      "test.back2back_test.BasicTestUdpMulticastBusIPv6::test_fd_message_with_brs",
+      "test.back2back_test.BasicTestUdpMulticastBusIPv6::test_fileno",
+      "test.back2back_test.BasicTestUdpMulticastBusIPv6::test_multiple_shutdown",
+      "test.back2back_test.BasicTestUdpMulticastBusIPv6::test_no_message",
+      "test.back2back_test.BasicTestUdpMulticastBusIPv6::test_remote_message",
+      "test.back2back_test.BasicTestUdpMulticastBusIPv6::test_send_periodic_duration",
+      "test.back2back_test.BasicTestUdpMulticastBusIPv6::test_standard_message",
+      "test.back2back_test.BasicTestUdpMulticastBusIPv6::test_sub_second_timestamp_resolution",
+      "test.back2back_test.BasicTestUdpMulticastBusIPv6::test_timestamp",
+      "test.back2back_test.BasicTestUdpMulticastBusIPv6::test_timestamp_is_absolute",
+      "test.back2back_test.BasicTestUdpMulticastBusIPv6::test_unique_message_instances"
+    ],
+    "skipped": 99
+  },
+  "expired_decisions": []
+}

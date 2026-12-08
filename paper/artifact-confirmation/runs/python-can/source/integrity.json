@@ -1,0 +1,29 @@
+{
+  "project_dir": ".",
+  "head": "702ec3eb79530b9242a1167c049cfe2cfec235e5",
+  "tree": "81207d8f2845cb58643bfde2ebe0275917e33200",
+  "source_archive_sha256": "0e9251afbdfb9a049fc94f3b30f6a2a1c3aa4addd10280b76c1a906fe865cdd1",
+  "working_tree_clean": true,
+  "working_tree_changes": [],
+  "signature_policy": "report",
+  "signatures": [
+    {
+      "sha": "702ec3eb79530b9242a1167c049cfe2cfec235e5",
+      "source": "git",
+      "reason": "unknown_key",
+      "class": "unverifiable"
+    },
+    {
+      "sha": "c0e5a8ed9f92eff10415d8c4d59d8d38fb2a0b99",
+      "source": "git",
+      "reason": "unknown_key",
+      "class": "unverifiable"
+    }
+  ],
+  "signature_counts": {
+    "verified": 0,
+    "unsigned": 0,
+    "unverifiable": 2,
+    "bad": 0
+  }
+}

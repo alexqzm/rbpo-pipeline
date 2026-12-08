@@ -1,0 +1,16 @@
+{
+  "artifact": "5.14.3.3",
+  "state": "P",
+  "files": [
+    "source/integrity.json"
+  ],
+  "summary": {
+    "working_tree_clean": true,
+    "verified": 0,
+    "unsigned": 18,
+    "unverifiable": 4,
+    "bad": 0
+  },
+  "note": "коммит bf97423c1188, дерево fbb2400f3721; подписи: проверено 0, без подписи 18, не проверяется 4, недействительно 0 (политика report)",
+  "producer": "git"
+}

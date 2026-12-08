@@ -1,0 +1,14 @@
+{
+  "artifact": "5.10.3.3",
+  "state": "P",
+  "files": [
+    "sast/config.json"
+  ],
+  "summary": {
+    "config": "semgrep-rules 8eb1ac1, правила */security/ (python, c, bash, javascript, typescript, dockerfile)",
+    "rules": 464,
+    "rules_sha256": "15b6b4112772159e6d67ea3e777bbf5c063820c1b70a5c36718ba207422c39c7"
+  },
+  "note": "набор правил «semgrep-rules 8eb1ac1, правила */security/ (python, c, bash, javascript, typescript, dockerfile)», правил 464, порог «error»",
+  "producer": "semgrep"
+}

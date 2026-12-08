@@ -1,0 +1,64 @@
+{
+  "range": {
+    "base": "9c7115146c60b2ae3dc9d23674f61c0802e18f7c",
+    "head": "702ec3eb79530b9242a1167c049cfe2cfec235e5",
+    "how": "выпуск: предыдущий тег..текущий тег",
+    "shallow_clone": false
+  },
+  "project_dir": ".",
+  "commits": [
+    {
+      "sha": "702ec3eb79530b9242a1167c049cfe2cfec235e5",
+      "author": "zariiii9003",
+      "authored": "2025-08-12T09:32:01+02:00",
+      "committer": "GitHub",
+      "committed": "2025-08-12T09:32:01+02:00",
+      "local_signature": "E",
+      "merge": false,
+      "subject": "prepare CHANGELOG.md for v4.6.1 (#1979)"
+    },
+    {
+      "sha": "c0e5a8ed9f92eff10415d8c4d59d8d38fb2a0b99",
+      "author": "David Charles Ambler Snowdon",
+      "authored": "2025-08-12T16:52:28+10:00",
+      "committer": "GitHub",
+      "committed": "2025-08-12T08:52:28+02:00",
+      "local_signature": "E",
+      "merge": false,
+      "subject": "Resolve an unset data_bitrate to no operation in slcan. (#1978)"
+    }
+  ],
+  "files": [
+    {
+      "status": "M",
+      "path": "CHANGELOG.md",
+      "kind": "documentation",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "README.rst",
+      "kind": "documentation",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "can/interfaces/slcan.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "test/test_slcan.py",
+      "kind": "software",
+      "in_project": true
+    }
+  ],
+  "counts": {
+    "commits": 2,
+    "files": 4,
+    "project_files": 4,
+    "software": 2,
+    "documentation": 2
+  }
+}

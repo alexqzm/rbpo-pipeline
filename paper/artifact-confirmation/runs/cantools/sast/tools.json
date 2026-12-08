@@ -1,0 +1,24 @@
+{
+  "tools": [
+    {
+      "name": "Semgrep OSS",
+      "version": "1.182.1"
+    }
+  ],
+  "languages": {
+    "project": {
+      "C": 64,
+      "Python": 90
+    },
+    "scanned": {
+      "Python": 69
+    },
+    "covered": [
+      "Python"
+    ],
+    "excluded": {},
+    "uncovered": [
+      "C"
+    ]
+  }
+}

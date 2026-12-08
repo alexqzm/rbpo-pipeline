@@ -1,0 +1,14 @@
+{
+  "sast": {
+    "fail_on": "error",
+    "accepted": [],
+    "false_positive": 0,
+    "blocking": [],
+    "below_threshold": {}
+  },
+  "tests": {
+    "failed": [],
+    "skipped": 0
+  },
+  "expired_decisions": []
+}

@@ -1,0 +1,8 @@
+{
+  "analyze": 661.924935253,
+  "build": 5.843330986,
+  "sast": 125.742698819,
+  "tests": 508.156599445,
+  "rebuild": 5.853975912,
+  "tag": "v2.2.0", "slug": "FreeOpcUa/opcua-asyncio", "commit": "7717f5d97e9f70f3022bbab8c87691e3dab843b0"
+}

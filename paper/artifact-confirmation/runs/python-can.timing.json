@@ -1,0 +1,8 @@
+{
+  "analyze": 137.003836445,
+  "build": 7.397929851,
+  "sast": 37.927568680,
+  "tests": 89.939507385,
+  "rebuild": 7.402015411,
+  "tag": "v4.6.1", "slug": "hardbyte/python-can", "commit": "702ec3eb79530b9242a1167c049cfe2cfec235e5"
+}

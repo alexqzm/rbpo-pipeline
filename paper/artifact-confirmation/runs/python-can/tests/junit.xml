@@ -1,0 +1,897 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="14" skipped="99" tests="603" time="78.501" timestamp="2026-12-07T22:54:42.144419+03:00" hostname="vm"><properties><property name="hypothesis-statistics-test/test_message_class.py::TestMessageClass::test_methods" value="dGVzdC90ZXN0X21lc3NhZ2VfY2xhc3MucHk6OlRlc3RNZXNzYWdlQ2xhc3M6OnRlc3RfbWV0aG9kczoKCiAgLSBkdXJpbmcgZ2VuZXJhdGUgcGhhc2UgKDYuNDcgc2Vjb25kcyk6CiAgICAtIFR5cGljYWwgcnVudGltZXM6IH4gMS0zIG1zLCBvZiB3aGljaCB+IDAtMSBtcyBpbiBkYXRhIGdlbmVyYXRpb24KICAgIC0gMjAwMCBwYXNzaW5nIGV4YW1wbGVzLCAwIGZhaWxpbmcgZXhhbXBsZXMsIDAgaW52YWxpZCBleGFtcGxlcwoKICAtIFN0b3BwZWQgYmVjYXVzZSBzZXR0aW5ncy5tYXhfZXhhbXBsZXM9MjAwMA==" /></properties><testcase classname="test.back2back_test.Back2BackTestCase" name="test_dlc_less_than_eight" time="0.005" /><testcase classname="test.back2back_test.Back2BackTestCase" name="test_extended_message" time="0.002" /><testcase classname="test.back2back_test.Back2BackTestCase" name="test_fd_message" time="0.002" /><testcase classname="test.back2back_test.Back2BackTestCase" name="test_fd_message_with_brs" time="0.002" /><testcase classname="test.back2back_test.Back2BackTestCase" name="test_fileno" time="0.002" /><testcase classname="test.back2back_test.Back2BackTestCase" name="test_message_is_rx" time="0.001"><skipped type="pytest.skip" message="TODO: how shall this be treated if sending messages locally? should be done uniformly">/home/claude/run/ws/python-can/src/test/back2back_test.py:145: TODO: how shall this be treated if sending messages locally? should be done uniformly</skipped></testcase><testcase classname="test.back2back_test.Back2BackTestCase" name="test_message_is_rx_receive_own_messages" time="0.001"><skipped type="pytest.skip" message="TODO: how shall this be treated if sending messages locally? should be done uniformly">/home/claude/run/ws/python-can/src/test/back2back_test.py:162: TODO: how shall this be treated if sending messages locally? should be done uniformly</skipped></testcase><testcase classname="test.back2back_test.Back2BackTestCase" name="test_multiple_shutdown" time="0.002" /><testcase classname="test.back2back_test.Back2BackTestCase" name="test_no_message" time="0.103" /><testcase classname="test.back2back_test.Back2BackTestCase" name="test_remote_message" time="0.003" /><testcase classname="test.back2back_test.Back2BackTestCase" name="test_send_periodic_duration" time="1.628" /><testcase classname="test.back2back_test.Back2BackTestCase" name="test_standard_message" time="0.002" /><testcase classname="test.back2back_test.Back2BackTestCase" name="test_sub_second_timestamp_resolution" time="0.012" /><testcase classname="test.back2back_test.Back2BackTestCase" name="test_timestamp" time="2.002" /><testcase classname="test.back2back_test.Back2BackTestCase" name="test_timestamp_is_absolute" time="0.002" /><testcase classname="test.back2back_test.Back2BackTestCase" name="test_unique_message_instances" time="0.003" /><testcase classname="test.back2back_test.BasicTestSocketCan" name="test_dlc_less_than_eight" time="0.001"><skipped type="pytest.skip" message="skip testing of socketcan">/home/claude/run/ws/python-can/src/test/back2back_test.py:141: skip testing of socketcan</skipped></testcase><testcase classname="test.back2back_test.BasicTestSocketCan" name="test_extended_message" time="0.001"><skipped type="pytest.skip" message="skip testing of socketcan">/home/claude/run/ws/python-can/src/test/back2back_test.py:127: skip testing of socketcan</skipped></testcase><testcase classname="test.back2back_test.BasicTestSocketCan" name="test_fd_message" time="0.001"><skipped type="pytest.skip" message="skip testing of socketcan">/home/claude/run/ws/python-can/src/test/back2back_test.py:215: skip testing of socketcan</skipped></testcase><testcase classname="test.back2back_test.BasicTestSocketCan" name="test_fd_message_with_brs" time="0.001"><skipped type="pytest.skip" message="skip testing of socketcan">/home/claude/run/ws/python-can/src/test/back2back_test.py:221: skip testing of socketcan</skipped></testcase><testcase classname="test.back2back_test.BasicTestSocketCan" name="test_fileno" time="0.001"><skipped type="pytest.skip" message="skip testing of socketcan">/home/claude/run/ws/python-can/src/test/back2back_test.py:231: skip testing of socketcan</skipped></testcase><testcase classname="test.back2back_test.BasicTestSocketCan" name="test_message_is_rx" time="0.001"><skipped type="pytest.skip" message="skip testing of socketcan">/home/claude/run/ws/python-can/src/test/back2back_test.py:145: skip testing of socketcan</skipped></testcase><testcase classname="test.back2back_test.BasicTestSocketCan" name="test_message_is_rx_receive_own_messages" time="0.001"><skipped type="pytest.skip" message="skip testing of socketcan">/home/claude/run/ws/python-can/src/test/back2back_test.py:162: skip testing of socketcan</skipped></testcase><testcase classname="test.back2back_test.BasicTestSocketCan" name="test_multiple_shutdown" time="0.001"><skipped type="pytest.skip" message="skip testing of socketcan">/home/claude/run/ws/python-can/src/test/back2back_test.py:100: skip testing of socketcan</skipped></testcase><testcase classname="test.back2back_test.BasicTestSocketCan" name="test_no_message" time="0.001"><skipped type="pytest.skip" message="skip testing of socketcan">/home/claude/run/ws/python-can/src/test/back2back_test.py:96: skip testing of socketcan</skipped></testcase><testcase classname="test.back2back_test.BasicTestSocketCan" name="test_remote_message" time="0.001"><skipped type="pytest.skip" message="skip testing of socketcan">/home/claude/run/ws/python-can/src/test/back2back_test.py:135: skip testing of socketcan</skipped></testcase><testcase classname="test.back2back_test.BasicTestSocketCan" name="test_send_periodic_duration" time="0.001"><skipped type="pytest.skip" message="skip testing of socketcan">/home/claude/run/ws/python-can/src/test/back2back_test.py:275: skip testing of socketcan</skipped></testcase><testcase classname="test.back2back_test.BasicTestSocketCan" name="test_standard_message" time="0.001"><skipped type="pytest.skip" message="skip testing of socketcan">/home/claude/run/ws/python-can/src/test/back2back_test.py:121: skip testing of socketcan</skipped></testcase><testcase classname="test.back2back_test.BasicTestSocketCan" name="test_sub_second_timestamp_resolution" time="0.001"><skipped type="pytest.skip" message="skip testing of socketcan">/home/claude/run/ws/python-can/src/test/back2back_test.py:250: skip testing of socketcan</skipped></testcase><testcase classname="test.back2back_test.BasicTestSocketCan" name="test_timestamp" time="0.001"><skipped type="pytest.skip" message="skip testing of socketcan">/home/claude/run/ws/python-can/src/test/back2back_test.py:104: skip testing of socketcan</skipped></testcase><testcase classname="test.back2back_test.BasicTestSocketCan" name="test_timestamp_is_absolute" time="0.001"><skipped type="pytest.skip" message="skip testing of socketcan">/home/claude/run/ws/python-can/src/test/back2back_test.py:241: skip testing of socketcan</skipped></testcase><testcase classname="test.back2back_test.BasicTestSocketCan" name="test_unique_message_instances" time="0.001"><skipped type="pytest.skip" message="skip testing of socketcan">/home/claude/run/ws/python-can/src/test/back2back_test.py:185: skip testing of socketcan</skipped></testcase><testcase classname="test.back2back_test.BasicTestUdpMulticastBusIPv4" name="test_dlc_less_than_eight" time="0.006" /><testcase classname="test.back2back_test.BasicTestUdpMulticastBusIPv4" name="test_extended_message" time="0.002" /><testcase classname="test.back2back_test.BasicTestUdpMulticastBusIPv4" name="test_fd_message" time="0.002" /><testcase classname="test.back2back_test.BasicTestUdpMulticastBusIPv4" name="test_fd_message_with_brs" time="0.003" /><testcase classname="test.back2back_test.BasicTestUdpMulticastBusIPv4" name="test_fileno" time="0.001" /><testcase classname="test.back2back_test.BasicTestUdpMulticastBusIPv4" name="test_message_is_rx" time="0.001"><skipped type="pytest.skip" message="TODO: how shall this be treated if sending messages locally? should be done uniformly">/home/claude/run/ws/python-can/src/test/back2back_test.py:145: TODO: how shall this be treated if sending messages locally? should be done uniformly</skipped></testcase><testcase classname="test.back2back_test.BasicTestUdpMulticastBusIPv4" name="test_message_is_rx_receive_own_messages" time="0.001"><skipped type="pytest.skip" message="TODO: how shall this be treated if sending messages locally? should be done uniformly">/home/claude/run/ws/python-can/src/test/back2back_test.py:162: TODO: how shall this be treated if sending messages locally? should be done uniformly</skipped></testcase><testcase classname="test.back2back_test.BasicTestUdpMulticastBusIPv4" name="test_multiple_shutdown" time="0.002" /><testcase classname="test.back2back_test.BasicTestUdpMulticastBusIPv4" name="test_no_message" time="0.102" /><testcase classname="test.back2back_test.BasicTestUdpMulticastBusIPv4" name="test_remote_message" time="0.002" /><testcase classname="test.back2back_test.BasicTestUdpMulticastBusIPv4" name="test_send_periodic_duration" time="1.628" /><testcase classname="test.back2back_test.BasicTestUdpMulticastBusIPv4" name="test_standard_message" time="0.003" /><testcase classname="test.back2back_test.BasicTestUdpMulticastBusIPv4" name="test_sub_second_timestamp_resolution" time="0.013" /><testcase classname="test.back2back_test.BasicTestUdpMulticastBusIPv4" name="test_timestamp" time="2.003" /><testcase classname="test.back2back_test.BasicTestUdpMulticastBusIPv4" name="test_timestamp_is_absolute" time="0.003" /><testcase classname="test.back2back_test.BasicTestUdpMulticastBusIPv4" name="test_unique_message_instances" time="0.003" /><testcase classname="test.back2back_test.BasicTestUdpMulticastBusIPv6" name="test_dlc_less_than_eight" time="0.002"><failure message="can.exceptions.CanInitializationError: could not connect to a multicast IP network">self = &lt;test.back2back_test.BasicTestUdpMulticastBusIPv6 testMethod=test_dlc_less_than_eight&gt;
+
+    def setUp(self):
+&gt;       self.bus1 = can.Bus(
+            channel=self.CHANNEL_1,
+            interface=self.INTERFACE_1,
+            bitrate=self.BITRATE,
+            fd=TEST_CAN_FD,
+            single_handle=True,
+        )
+
+test/back2back_test.py:44: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+can/util.py:392: in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+can/interface.py:137: in Bus
+    bus = cls(channel, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^
+can/interfaces/udp_multicast/bus.py:115: in __init__
+    self._multicast = GeneralPurposeUdpMulticastBus(channel, port, hop_limit)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;can.interfaces.udp_multicast.bus.GeneralPurposeUdpMulticastBus object at 0x7f3484deee60&gt;
+group = 'ff11:7079:7468:6f6e:6465:6d6f:6d63:6173', port = 43113, hop_limit = 1
+max_buffer = 4096
+
+    def __init__(
+        self, group: str, port: int, hop_limit: int, max_buffer: int = 4096
+    ) -&gt; None:
+        self.group = group
+        self.port = port
+        self.hop_limit = hop_limit
+        self.max_buffer = max_buffer
+    
+        # `False` will always work, no matter the setup. This might be changed by _create_socket().
+        self.timestamp_nanosecond = False
+    
+        # Look up multicast group address in name server and find out IP version of the first suitable target
+        # and then get the address family of it (socket.AF_INET or socket.AF_INET6)
+        connection_candidates = socket.getaddrinfo(
+            group, self.port, type=socket.SOCK_DGRAM
+        )
+        sock = None
+        for connection_candidate in connection_candidates:
+            address_family: socket.AddressFamily = connection_candidate[0]
+            self.ip_version = 4 if address_family == socket.AF_INET else 6
+            try:
+                sock = self._create_socket(address_family)
+            except OSError as error:
+                log.info(
+                    "could not connect to the multicast IP network of candidate %s; reason: %s",
+                    connection_candidates,
+                    error,
+                )
+        if sock is not None:
+            self._socket = sock
+        else:
+&gt;           raise can.CanInitializationError(
+                "could not connect to a multicast IP network"
+            )
+E           can.exceptions.CanInitializationError: could not connect to a multicast IP network
+
+can/interfaces/udp_multicast/bus.py:227: CanInitializationError</failure></testcase><testcase classname="test.back2back_test.BasicTestUdpMulticastBusIPv6" name="test_extended_message" time="0.001"><failure message="can.exceptions.CanInitializationError: could not connect to a multicast IP network">self = &lt;test.back2back_test.BasicTestUdpMulticastBusIPv6 testMethod=test_extended_message&gt;
+
+    def setUp(self):
+&gt;       self.bus1 = can.Bus(
+            channel=self.CHANNEL_1,
+            interface=self.INTERFACE_1,
+            bitrate=self.BITRATE,
+            fd=TEST_CAN_FD,
+            single_handle=True,
+        )
+
+test/back2back_test.py:44: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+can/util.py:392: in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+can/interface.py:137: in Bus
+    bus = cls(channel, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^
+can/interfaces/udp_multicast/bus.py:115: in __init__
+    self._multicast = GeneralPurposeUdpMulticastBus(channel, port, hop_limit)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;can.interfaces.udp_multicast.bus.GeneralPurposeUdpMulticastBus object at 0x7f348495b070&gt;
+group = 'ff11:7079:7468:6f6e:6465:6d6f:6d63:6173', port = 43113, hop_limit = 1
+max_buffer = 4096
+
+    def __init__(
+        self, group: str, port: int, hop_limit: int, max_buffer: int = 4096
+    ) -&gt; None:
+        self.group = group
+        self.port = port
+        self.hop_limit = hop_limit
+        self.max_buffer = max_buffer
+    
+        # `False` will always work, no matter the setup. This might be changed by _create_socket().
+        self.timestamp_nanosecond = False
+    
+        # Look up multicast group address in name server and find out IP version of the first suitable target
+        # and then get the address family of it (socket.AF_INET or socket.AF_INET6)
+        connection_candidates = socket.getaddrinfo(
+            group, self.port, type=socket.SOCK_DGRAM
+        )
+        sock = None
+        for connection_candidate in connection_candidates:
+            address_family: socket.AddressFamily = connection_candidate[0]
+            self.ip_version = 4 if address_family == socket.AF_INET else 6
+            try:
+                sock = self._create_socket(address_family)
+            except OSError as error:
+                log.info(
+                    "could not connect to the multicast IP network of candidate %s; reason: %s",
+                    connection_candidates,
+                    error,
+                )
+        if sock is not None:
+            self._socket = sock
+        else:
+&gt;           raise can.CanInitializationError(
+                "could not connect to a multicast IP network"
+            )
+E           can.exceptions.CanInitializationError: could not connect to a multicast IP network
+
+can/interfaces/udp_multicast/bus.py:227: CanInitializationError</failure></testcase><testcase classname="test.back2back_test.BasicTestUdpMulticastBusIPv6" name="test_fd_message" time="0.001"><failure message="can.exceptions.CanInitializationError: could not connect to a multicast IP network">self = &lt;test.back2back_test.BasicTestUdpMulticastBusIPv6 testMethod=test_fd_message&gt;
+
+    def setUp(self):
+&gt;       self.bus1 = can.Bus(
+            channel=self.CHANNEL_1,
+            interface=self.INTERFACE_1,
+            bitrate=self.BITRATE,
+            fd=TEST_CAN_FD,
+            single_handle=True,
+        )
+
+test/back2back_test.py:44: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+can/util.py:392: in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+can/interface.py:137: in Bus
+    bus = cls(channel, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^
+can/interfaces/udp_multicast/bus.py:115: in __init__
+    self._multicast = GeneralPurposeUdpMulticastBus(channel, port, hop_limit)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;can.interfaces.udp_multicast.bus.GeneralPurposeUdpMulticastBus object at 0x7f3484deee60&gt;
+group = 'ff11:7079:7468:6f6e:6465:6d6f:6d63:6173', port = 43113, hop_limit = 1
+max_buffer = 4096
+
+    def __init__(
+        self, group: str, port: int, hop_limit: int, max_buffer: int = 4096
+    ) -&gt; None:
+        self.group = group
+        self.port = port
+        self.hop_limit = hop_limit
+        self.max_buffer = max_buffer
+    
+        # `False` will always work, no matter the setup. This might be changed by _create_socket().
+        self.timestamp_nanosecond = False
+    
+        # Look up multicast group address in name server and find out IP version of the first suitable target
+        # and then get the address family of it (socket.AF_INET or socket.AF_INET6)
+        connection_candidates = socket.getaddrinfo(
+            group, self.port, type=socket.SOCK_DGRAM
+        )
+        sock = None
+        for connection_candidate in connection_candidates:
+            address_family: socket.AddressFamily = connection_candidate[0]
+            self.ip_version = 4 if address_family == socket.AF_INET else 6
+            try:
+                sock = self._create_socket(address_family)
+            except OSError as error:
+                log.info(
+                    "could not connect to the multicast IP network of candidate %s; reason: %s",
+                    connection_candidates,
+                    error,
+                )
+        if sock is not None:
+            self._socket = sock
+        else:
+&gt;           raise can.CanInitializationError(
+                "could not connect to a multicast IP network"
+            )
+E           can.exceptions.CanInitializationError: could not connect to a multicast IP network
+
+can/interfaces/udp_multicast/bus.py:227: CanInitializationError</failure></testcase><testcase classname="test.back2back_test.BasicTestUdpMulticastBusIPv6" name="test_fd_message_with_brs" time="0.001"><failure message="can.exceptions.CanInitializationError: could not connect to a multicast IP network">self = &lt;test.back2back_test.BasicTestUdpMulticastBusIPv6 testMethod=test_fd_message_with_brs&gt;
+
+    def setUp(self):
+&gt;       self.bus1 = can.Bus(
+            channel=self.CHANNEL_1,
+            interface=self.INTERFACE_1,
+            bitrate=self.BITRATE,
+            fd=TEST_CAN_FD,
+            single_handle=True,
+        )
+
+test/back2back_test.py:44: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+can/util.py:392: in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+can/interface.py:137: in Bus
+    bus = cls(channel, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^
+can/interfaces/udp_multicast/bus.py:115: in __init__
+    self._multicast = GeneralPurposeUdpMulticastBus(channel, port, hop_limit)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;can.interfaces.udp_multicast.bus.GeneralPurposeUdpMulticastBus object at 0x7f348495b540&gt;
+group = 'ff11:7079:7468:6f6e:6465:6d6f:6d63:6173', port = 43113, hop_limit = 1
+max_buffer = 4096
+
+    def __init__(
+        self, group: str, port: int, hop_limit: int, max_buffer: int = 4096
+    ) -&gt; None:
+        self.group = group
+        self.port = port
+        self.hop_limit = hop_limit
+        self.max_buffer = max_buffer
+    
+        # `False` will always work, no matter the setup. This might be changed by _create_socket().
+        self.timestamp_nanosecond = False
+    
+        # Look up multicast group address in name server and find out IP version of the first suitable target
+        # and then get the address family of it (socket.AF_INET or socket.AF_INET6)
+        connection_candidates = socket.getaddrinfo(
+            group, self.port, type=socket.SOCK_DGRAM
+        )
+        sock = None
+        for connection_candidate in connection_candidates:
+            address_family: socket.AddressFamily = connection_candidate[0]
+            self.ip_version = 4 if address_family == socket.AF_INET else 6
+            try:
+                sock = self._create_socket(address_family)
+            except OSError as error:
+                log.info(
+                    "could not connect to the multicast IP network of candidate %s; reason: %s",
+                    connection_candidates,
+                    error,
+                )
+        if sock is not None:
+            self._socket = sock
+        else:
+&gt;           raise can.CanInitializationError(
+                "could not connect to a multicast IP network"
+            )
+E           can.exceptions.CanInitializationError: could not connect to a multicast IP network
+
+can/interfaces/udp_multicast/bus.py:227: CanInitializationError</failure></testcase><testcase classname="test.back2back_test.BasicTestUdpMulticastBusIPv6" name="test_fileno" time="0.002"><failure message="can.exceptions.CanInitializationError: could not connect to a multicast IP network">self = &lt;test.back2back_test.BasicTestUdpMulticastBusIPv6 testMethod=test_fileno&gt;
+
+    def setUp(self):
+&gt;       self.bus1 = can.Bus(
+            channel=self.CHANNEL_1,
+            interface=self.INTERFACE_1,
+            bitrate=self.BITRATE,
+            fd=TEST_CAN_FD,
+            single_handle=True,
+        )
+
+test/back2back_test.py:44: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+can/util.py:392: in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+can/interface.py:137: in Bus
+    bus = cls(channel, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^
+can/interfaces/udp_multicast/bus.py:115: in __init__
+    self._multicast = GeneralPurposeUdpMulticastBus(channel, port, hop_limit)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;can.interfaces.udp_multicast.bus.GeneralPurposeUdpMulticastBus object at 0x7f348495b750&gt;
+group = 'ff11:7079:7468:6f6e:6465:6d6f:6d63:6173', port = 43113, hop_limit = 1
+max_buffer = 4096
+
+    def __init__(
+        self, group: str, port: int, hop_limit: int, max_buffer: int = 4096
+    ) -&gt; None:
+        self.group = group
+        self.port = port
+        self.hop_limit = hop_limit
+        self.max_buffer = max_buffer
+    
+        # `False` will always work, no matter the setup. This might be changed by _create_socket().
+        self.timestamp_nanosecond = False
+    
+        # Look up multicast group address in name server and find out IP version of the first suitable target
+        # and then get the address family of it (socket.AF_INET or socket.AF_INET6)
+        connection_candidates = socket.getaddrinfo(
+            group, self.port, type=socket.SOCK_DGRAM
+        )
+        sock = None
+        for connection_candidate in connection_candidates:
+            address_family: socket.AddressFamily = connection_candidate[0]
+            self.ip_version = 4 if address_family == socket.AF_INET else 6
+            try:
+                sock = self._create_socket(address_family)
+            except OSError as error:
+                log.info(
+                    "could not connect to the multicast IP network of candidate %s; reason: %s",
+                    connection_candidates,
+                    error,
+                )
+        if sock is not None:
+            self._socket = sock
+        else:
+&gt;           raise can.CanInitializationError(
+                "could not connect to a multicast IP network"
+            )
+E           can.exceptions.CanInitializationError: could not connect to a multicast IP network
+
+can/interfaces/udp_multicast/bus.py:227: CanInitializationError</failure></testcase><testcase classname="test.back2back_test.BasicTestUdpMulticastBusIPv6" name="test_message_is_rx" time="0.001"><skipped type="pytest.skip" message="TODO: how shall this be treated if sending messages locally? should be done uniformly">/home/claude/run/ws/python-can/src/test/back2back_test.py:145: TODO: how shall this be treated if sending messages locally? should be done uniformly</skipped></testcase><testcase classname="test.back2back_test.BasicTestUdpMulticastBusIPv6" name="test_message_is_rx_receive_own_messages" time="0.001"><skipped type="pytest.skip" message="TODO: how shall this be treated if sending messages locally? should be done uniformly">/home/claude/run/ws/python-can/src/test/back2back_test.py:162: TODO: how shall this be treated if sending messages locally? should be done uniformly</skipped></testcase><testcase classname="test.back2back_test.BasicTestUdpMulticastBusIPv6" name="test_multiple_shutdown" time="0.002"><failure message="can.exceptions.CanInitializationError: could not connect to a multicast IP network">self = &lt;test.back2back_test.BasicTestUdpMulticastBusIPv6 testMethod=test_multiple_shutdown&gt;
+
+    def setUp(self):
+&gt;       self.bus1 = can.Bus(
+            channel=self.CHANNEL_1,
+            interface=self.INTERFACE_1,
+            bitrate=self.BITRATE,
+            fd=TEST_CAN_FD,
+            single_handle=True,
+        )
+
+test/back2back_test.py:44: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+can/util.py:392: in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+can/interface.py:137: in Bus
+    bus = cls(channel, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^
+can/interfaces/udp_multicast/bus.py:115: in __init__
+    self._multicast = GeneralPurposeUdpMulticastBus(channel, port, hop_limit)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;can.interfaces.udp_multicast.bus.GeneralPurposeUdpMulticastBus object at 0x7f348495bd80&gt;
+group = 'ff11:7079:7468:6f6e:6465:6d6f:6d63:6173', port = 43113, hop_limit = 1
+max_buffer = 4096
+
+    def __init__(
+        self, group: str, port: int, hop_limit: int, max_buffer: int = 4096
+    ) -&gt; None:
+        self.group = group
+        self.port = port
+        self.hop_limit = hop_limit
+        self.max_buffer = max_buffer
+    
+        # `False` will always work, no matter the setup. This might be changed by _create_socket().
+        self.timestamp_nanosecond = False
+    
+        # Look up multicast group address in name server and find out IP version of the first suitable target
+        # and then get the address family of it (socket.AF_INET or socket.AF_INET6)
+        connection_candidates = socket.getaddrinfo(
+            group, self.port, type=socket.SOCK_DGRAM
+        )
+        sock = None
+        for connection_candidate in connection_candidates:
+            address_family: socket.AddressFamily = connection_candidate[0]
+            self.ip_version = 4 if address_family == socket.AF_INET else 6
+            try:
+                sock = self._create_socket(address_family)
+            except OSError as error:
+                log.info(
+                    "could not connect to the multicast IP network of candidate %s; reason: %s",
+                    connection_candidates,
+                    error,
+                )
+        if sock is not None:
+            self._socket = sock
+        else:
+&gt;           raise can.CanInitializationError(
+                "could not connect to a multicast IP network"
+            )
+E           can.exceptions.CanInitializationError: could not connect to a multicast IP network
+
+can/interfaces/udp_multicast/bus.py:227: CanInitializationError</failure></testcase><testcase classname="test.back2back_test.BasicTestUdpMulticastBusIPv6" name="test_no_message" time="0.001"><failure message="can.exceptions.CanInitializationError: could not connect to a multicast IP network">self = &lt;test.back2back_test.BasicTestUdpMulticastBusIPv6 testMethod=test_no_message&gt;
+
+    def setUp(self):
+&gt;       self.bus1 = can.Bus(
+            channel=self.CHANNEL_1,
+            interface=self.INTERFACE_1,
+            bitrate=self.BITRATE,
+            fd=TEST_CAN_FD,
+            single_handle=True,
+        )
+
+test/back2back_test.py:44: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+can/util.py:392: in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+can/interface.py:137: in Bus
+    bus = cls(channel, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^
+can/interfaces/udp_multicast/bus.py:115: in __init__
+    self._multicast = GeneralPurposeUdpMulticastBus(channel, port, hop_limit)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;can.interfaces.udp_multicast.bus.GeneralPurposeUdpMulticastBus object at 0x7f3484950050&gt;
+group = 'ff11:7079:7468:6f6e:6465:6d6f:6d63:6173', port = 43113, hop_limit = 1
+max_buffer = 4096
+
+    def __init__(
+        self, group: str, port: int, hop_limit: int, max_buffer: int = 4096
+    ) -&gt; None:
+        self.group = group
+        self.port = port
+        self.hop_limit = hop_limit
+        self.max_buffer = max_buffer
+    
+        # `False` will always work, no matter the setup. This might be changed by _create_socket().
+        self.timestamp_nanosecond = False
+    
+        # Look up multicast group address in name server and find out IP version of the first suitable target
+        # and then get the address family of it (socket.AF_INET or socket.AF_INET6)
+        connection_candidates = socket.getaddrinfo(
+            group, self.port, type=socket.SOCK_DGRAM
+        )
+        sock = None
+        for connection_candidate in connection_candidates:
+            address_family: socket.AddressFamily = connection_candidate[0]
+            self.ip_version = 4 if address_family == socket.AF_INET else 6
+            try:
+                sock = self._create_socket(address_family)
+            except OSError as error:
+                log.info(
+                    "could not connect to the multicast IP network of candidate %s; reason: %s",
+                    connection_candidates,
+                    error,
+                )
+        if sock is not None:
+            self._socket = sock
+        else:
+&gt;           raise can.CanInitializationError(
+                "could not connect to a multicast IP network"
+            )
+E           can.exceptions.CanInitializationError: could not connect to a multicast IP network
+
+can/interfaces/udp_multicast/bus.py:227: CanInitializationError</failure></testcase><testcase classname="test.back2back_test.BasicTestUdpMulticastBusIPv6" name="test_remote_message" time="0.002"><failure message="can.exceptions.CanInitializationError: could not connect to a multicast IP network">self = &lt;test.back2back_test.BasicTestUdpMulticastBusIPv6 testMethod=test_remote_message&gt;
+
+    def setUp(self):
+&gt;       self.bus1 = can.Bus(
+            channel=self.CHANNEL_1,
+            interface=self.INTERFACE_1,
+            bitrate=self.BITRATE,
+            fd=TEST_CAN_FD,
+            single_handle=True,
+        )
+
+test/back2back_test.py:44: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+can/util.py:392: in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+can/interface.py:137: in Bus
+    bus = cls(channel, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^
+can/interfaces/udp_multicast/bus.py:115: in __init__
+    self._multicast = GeneralPurposeUdpMulticastBus(channel, port, hop_limit)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;can.interfaces.udp_multicast.bus.GeneralPurposeUdpMulticastBus object at 0x7f34849505d0&gt;
+group = 'ff11:7079:7468:6f6e:6465:6d6f:6d63:6173', port = 43113, hop_limit = 1
+max_buffer = 4096
+
+    def __init__(
+        self, group: str, port: int, hop_limit: int, max_buffer: int = 4096
+    ) -&gt; None:
+        self.group = group
+        self.port = port
+        self.hop_limit = hop_limit
+        self.max_buffer = max_buffer
+    
+        # `False` will always work, no matter the setup. This might be changed by _create_socket().
+        self.timestamp_nanosecond = False
+    
+        # Look up multicast group address in name server and find out IP version of the first suitable target
+        # and then get the address family of it (socket.AF_INET or socket.AF_INET6)
+        connection_candidates = socket.getaddrinfo(
+            group, self.port, type=socket.SOCK_DGRAM
+        )
+        sock = None
+        for connection_candidate in connection_candidates:
+            address_family: socket.AddressFamily = connection_candidate[0]
+            self.ip_version = 4 if address_family == socket.AF_INET else 6
+            try:
+                sock = self._create_socket(address_family)
+            except OSError as error:
+                log.info(
+                    "could not connect to the multicast IP network of candidate %s; reason: %s",
+                    connection_candidates,
+                    error,
+                )
+        if sock is not None:
+            self._socket = sock
+        else:
+&gt;           raise can.CanInitializationError(
+                "could not connect to a multicast IP network"
+            )
+E           can.exceptions.CanInitializationError: could not connect to a multicast IP network
+
+can/interfaces/udp_multicast/bus.py:227: CanInitializationError</failure></testcase><testcase classname="test.back2back_test.BasicTestUdpMulticastBusIPv6" name="test_send_periodic_duration" time="0.001"><failure message="can.exceptions.CanInitializationError: could not connect to a multicast IP network">self = &lt;test.back2back_test.BasicTestUdpMulticastBusIPv6 testMethod=test_send_periodic_duration&gt;
+
+    def setUp(self):
+&gt;       self.bus1 = can.Bus(
+            channel=self.CHANNEL_1,
+            interface=self.INTERFACE_1,
+            bitrate=self.BITRATE,
+            fd=TEST_CAN_FD,
+            single_handle=True,
+        )
+
+test/back2back_test.py:44: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+can/util.py:392: in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+can/interface.py:137: in Bus
+    bus = cls(channel, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^
+can/interfaces/udp_multicast/bus.py:115: in __init__
+    self._multicast = GeneralPurposeUdpMulticastBus(channel, port, hop_limit)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;can.interfaces.udp_multicast.bus.GeneralPurposeUdpMulticastBus object at 0x7f3484950730&gt;
+group = 'ff11:7079:7468:6f6e:6465:6d6f:6d63:6173', port = 43113, hop_limit = 1
+max_buffer = 4096
+
+    def __init__(
+        self, group: str, port: int, hop_limit: int, max_buffer: int = 4096
+    ) -&gt; None:
+        self.group = group
+        self.port = port
+        self.hop_limit = hop_limit
+        self.max_buffer = max_buffer
+    
+        # `False` will always work, no matter the setup. This might be changed by _create_socket().
+        self.timestamp_nanosecond = False
+    
+        # Look up multicast group address in name server and find out IP version of the first suitable target
+        # and then get the address family of it (socket.AF_INET or socket.AF_INET6)
+        connection_candidates = socket.getaddrinfo(
+            group, self.port, type=socket.SOCK_DGRAM
+        )
+        sock = None
+        for connection_candidate in connection_candidates:
+            address_family: socket.AddressFamily = connection_candidate[0]
+            self.ip_version = 4 if address_family == socket.AF_INET else 6
+            try:
+                sock = self._create_socket(address_family)
+            except OSError as error:
+                log.info(
+                    "could not connect to the multicast IP network of candidate %s; reason: %s",
+                    connection_candidates,
+                    error,
+                )
+        if sock is not None:
+            self._socket = sock
+        else:
+&gt;           raise can.CanInitializationError(
+                "could not connect to a multicast IP network"
+            )
+E           can.exceptions.CanInitializationError: could not connect to a multicast IP network
+
+can/interfaces/udp_multicast/bus.py:227: CanInitializationError</failure></testcase><testcase classname="test.back2back_test.BasicTestUdpMulticastBusIPv6" name="test_standard_message" time="0.001"><failure message="can.exceptions.CanInitializationError: could not connect to a multicast IP network">self = &lt;test.back2back_test.BasicTestUdpMulticastBusIPv6 testMethod=test_standard_message&gt;
+
+    def setUp(self):
+&gt;       self.bus1 = can.Bus(
+            channel=self.CHANNEL_1,
+            interface=self.INTERFACE_1,
+            bitrate=self.BITRATE,
+            fd=TEST_CAN_FD,
+            single_handle=True,
+        )
+
+test/back2back_test.py:44: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+can/util.py:392: in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+can/interface.py:137: in Bus
+    bus = cls(channel, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^
+can/interfaces/udp_multicast/bus.py:115: in __init__
+    self._multicast = GeneralPurposeUdpMulticastBus(channel, port, hop_limit)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;can.interfaces.udp_multicast.bus.GeneralPurposeUdpMulticastBus object at 0x7f3484950520&gt;
+group = 'ff11:7079:7468:6f6e:6465:6d6f:6d63:6173', port = 43113, hop_limit = 1
+max_buffer = 4096
+
+    def __init__(
+        self, group: str, port: int, hop_limit: int, max_buffer: int = 4096
+    ) -&gt; None:
+        self.group = group
+        self.port = port
+        self.hop_limit = hop_limit
+        self.max_buffer = max_buffer
+    
+        # `False` will always work, no matter the setup. This might be changed by _create_socket().
+        self.timestamp_nanosecond = False
+    
+        # Look up multicast group address in name server and find out IP version of the first suitable target
+        # and then get the address family of it (socket.AF_INET or socket.AF_INET6)
+        connection_candidates = socket.getaddrinfo(
+            group, self.port, type=socket.SOCK_DGRAM
+        )
+        sock = None
+        for connection_candidate in connection_candidates:
+            address_family: socket.AddressFamily = connection_candidate[0]
+            self.ip_version = 4 if address_family == socket.AF_INET else 6
+            try:
+                sock = self._create_socket(address_family)
+            except OSError as error:
+                log.info(
+                    "could not connect to the multicast IP network of candidate %s; reason: %s",
+                    connection_candidates,
+                    error,
+                )
+        if sock is not None:
+            self._socket = sock
+        else:
+&gt;           raise can.CanInitializationError(
+                "could not connect to a multicast IP network"
+            )
+E           can.exceptions.CanInitializationError: could not connect to a multicast IP network
+
+can/interfaces/udp_multicast/bus.py:227: CanInitializationError</failure></testcase><testcase classname="test.back2back_test.BasicTestUdpMulticastBusIPv6" name="test_sub_second_timestamp_resolution" time="0.001"><failure message="can.exceptions.CanInitializationError: could not connect to a multicast IP network">self = &lt;test.back2back_test.BasicTestUdpMulticastBusIPv6 testMethod=test_sub_second_timestamp_resolution&gt;
+
+    def setUp(self):
+&gt;       self.bus1 = can.Bus(
+            channel=self.CHANNEL_1,
+            interface=self.INTERFACE_1,
+            bitrate=self.BITRATE,
+            fd=TEST_CAN_FD,
+            single_handle=True,
+        )
+
+test/back2back_test.py:44: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+can/util.py:392: in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+can/interface.py:137: in Bus
+    bus = cls(channel, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^
+can/interfaces/udp_multicast/bus.py:115: in __init__
+    self._multicast = GeneralPurposeUdpMulticastBus(channel, port, hop_limit)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;can.interfaces.udp_multicast.bus.GeneralPurposeUdpMulticastBus object at 0x7f3484950b50&gt;
+group = 'ff11:7079:7468:6f6e:6465:6d6f:6d63:6173', port = 43113, hop_limit = 1
+max_buffer = 4096
+
+    def __init__(
+        self, group: str, port: int, hop_limit: int, max_buffer: int = 4096
+    ) -&gt; None:
+        self.group = group
+        self.port = port
+        self.hop_limit = hop_limit
+        self.max_buffer = max_buffer
+    
+        # `False` will always work, no matter the setup. This might be changed by _create_socket().
+        self.timestamp_nanosecond = False
+    
+        # Look up multicast group address in name server and find out IP version of the first suitable target
+        # and then get the address family of it (socket.AF_INET or socket.AF_INET6)
+        connection_candidates = socket.getaddrinfo(
+            group, self.port, type=socket.SOCK_DGRAM
+        )
+        sock = None
+        for connection_candidate in connection_candidates:
+            address_family: socket.AddressFamily = connection_candidate[0]
+            self.ip_version = 4 if address_family == socket.AF_INET else 6
+            try:
+                sock = self._create_socket(address_family)
+            except OSError as error:
+                log.info(
+                    "could not connect to the multicast IP network of candidate %s; reason: %s",
+                    connection_candidates,
+                    error,
+                )
+        if sock is not None:
+            self._socket = sock
+        else:
+&gt;           raise can.CanInitializationError(
+                "could not connect to a multicast IP network"
+            )
+E           can.exceptions.CanInitializationError: could not connect to a multicast IP network
+
+can/interfaces/udp_multicast/bus.py:227: CanInitializationError</failure></testcase><testcase classname="test.back2back_test.BasicTestUdpMulticastBusIPv6" name="test_timestamp" time="0.001"><failure message="can.exceptions.CanInitializationError: could not connect to a multicast IP network">self = &lt;test.back2back_test.BasicTestUdpMulticastBusIPv6 testMethod=test_timestamp&gt;
+
+    def setUp(self):
+&gt;       self.bus1 = can.Bus(
+            channel=self.CHANNEL_1,
+            interface=self.INTERFACE_1,
+            bitrate=self.BITRATE,
+            fd=TEST_CAN_FD,
+            single_handle=True,
+        )
+
+test/back2back_test.py:44: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+can/util.py:392: in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+can/interface.py:137: in Bus
+    bus = cls(channel, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^
+can/interfaces/udp_multicast/bus.py:115: in __init__
+    self._multicast = GeneralPurposeUdpMulticastBus(channel, port, hop_limit)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;can.interfaces.udp_multicast.bus.GeneralPurposeUdpMulticastBus object at 0x7f34849512e0&gt;
+group = 'ff11:7079:7468:6f6e:6465:6d6f:6d63:6173', port = 43113, hop_limit = 1
+max_buffer = 4096
+
+    def __init__(
+        self, group: str, port: int, hop_limit: int, max_buffer: int = 4096
+    ) -&gt; None:
+        self.group = group
+        self.port = port
+        self.hop_limit = hop_limit
+        self.max_buffer = max_buffer
+    
+        # `False` will always work, no matter the setup. This might be changed by _create_socket().
+        self.timestamp_nanosecond = False
+    
+        # Look up multicast group address in name server and find out IP version of the first suitable target
+        # and then get the address family of it (socket.AF_INET or socket.AF_INET6)
+        connection_candidates = socket.getaddrinfo(
+            group, self.port, type=socket.SOCK_DGRAM
+        )
+        sock = None
+        for connection_candidate in connection_candidates:
+            address_family: socket.AddressFamily = connection_candidate[0]
+            self.ip_version = 4 if address_family == socket.AF_INET else 6
+            try:
+                sock = self._create_socket(address_family)
+            except OSError as error:
+                log.info(
+                    "could not connect to the multicast IP network of candidate %s; reason: %s",
+                    connection_candidates,
+                    error,
+                )
+        if sock is not None:
+            self._socket = sock
+        else:
+&gt;           raise can.CanInitializationError(
+                "could not connect to a multicast IP network"
+            )
+E           can.exceptions.CanInitializationError: could not connect to a multicast IP network
+
+can/interfaces/udp_multicast/bus.py:227: CanInitializationError</failure></testcase><testcase classname="test.back2back_test.BasicTestUdpMulticastBusIPv6" name="test_timestamp_is_absolute" time="0.001"><failure message="can.exceptions.CanInitializationError: could not connect to a multicast IP network">self = &lt;test.back2back_test.BasicTestUdpMulticastBusIPv6 testMethod=test_timestamp_is_absolute&gt;
+
+    def setUp(self):
+&gt;       self.bus1 = can.Bus(
+            channel=self.CHANNEL_1,
+            interface=self.INTERFACE_1,
+            bitrate=self.BITRATE,
+            fd=TEST_CAN_FD,
+            single_handle=True,
+        )
+
+test/back2back_test.py:44: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+can/util.py:392: in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+can/interface.py:137: in Bus
+    bus = cls(channel, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^
+can/interfaces/udp_multicast/bus.py:115: in __init__
+    self._multicast = GeneralPurposeUdpMulticastBus(channel, port, hop_limit)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;can.interfaces.udp_multicast.bus.GeneralPurposeUdpMulticastBus object at 0x7f3484951650&gt;
+group = 'ff11:7079:7468:6f6e:6465:6d6f:6d63:6173', port = 43113, hop_limit = 1
+max_buffer = 4096
+
+    def __init__(
+        self, group: str, port: int, hop_limit: int, max_buffer: int = 4096
+    ) -&gt; None:
+        self.group = group
+        self.port = port
+        self.hop_limit = hop_limit
+        self.max_buffer = max_buffer
+    
+        # `False` will always work, no matter the setup. This might be changed by _create_socket().
+        self.timestamp_nanosecond = False
+    
+        # Look up multicast group address in name server and find out IP version of the first suitable target
+        # and then get the address family of it (socket.AF_INET or socket.AF_INET6)
+        connection_candidates = socket.getaddrinfo(
+            group, self.port, type=socket.SOCK_DGRAM
+        )
+        sock = None
+        for connection_candidate in connection_candidates:
+            address_family: socket.AddressFamily = connection_candidate[0]
+            self.ip_version = 4 if address_family == socket.AF_INET else 6
+            try:
+                sock = self._create_socket(address_family)
+            except OSError as error:
+                log.info(
+                    "could not connect to the multicast IP network of candidate %s; reason: %s",
+                    connection_candidates,
+                    error,
+                )
+        if sock is not None:
+            self._socket = sock
+        else:
+&gt;           raise can.CanInitializationError(
+                "could not connect to a multicast IP network"
+            )
+E           can.exceptions.CanInitializationError: could not connect to a multicast IP network
+
+can/interfaces/udp_multicast/bus.py:227: CanInitializationError</failure></testcase><testcase classname="test.back2back_test.BasicTestUdpMulticastBusIPv6" name="test_unique_message_instances" time="0.002"><failure message="can.exceptions.CanInitializationError: could not connect to a multicast IP network">self = &lt;test.back2back_test.BasicTestUdpMulticastBusIPv6 testMethod=test_unique_message_instances&gt;
+
+    def setUp(self):
+&gt;       self.bus1 = can.Bus(
+            channel=self.CHANNEL_1,
+            interface=self.INTERFACE_1,
+            bitrate=self.BITRATE,
+            fd=TEST_CAN_FD,
+            single_handle=True,
+        )
+
+test/back2back_test.py:44: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+can/util.py:392: in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+can/interface.py:137: in Bus
+    bus = cls(channel, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^
+can/interfaces/udp_multicast/bus.py:115: in __init__
+    self._multicast = GeneralPurposeUdpMulticastBus(channel, port, hop_limit)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;can.interfaces.udp_multicast.bus.GeneralPurposeUdpMulticastBus object at 0x7f34849517b0&gt;
+group = 'ff11:7079:7468:6f6e:6465:6d6f:6d63:6173', port = 43113, hop_limit = 1
+max_buffer = 4096
+
+    def __init__(
+        self, group: str, port: int, hop_limit: int, max_buffer: int = 4096
+    ) -&gt; None:
+        self.group = group
+        self.port = port
+        self.hop_limit = hop_limit
+        self.max_buffer = max_buffer
+    
+        # `False` will always work, no matter the setup. This might be changed by _create_socket().
+        self.timestamp_nanosecond = False
+    
+        # Look up multicast group address in name server and find out IP version of the first suitable target
+        # and then get the address family of it (socket.AF_INET or socket.AF_INET6)
+        connection_candidates = socket.getaddrinfo(
+            group, self.port, type=socket.SOCK_DGRAM
+        )
+        sock = None
+        for connection_candidate in connection_candidates:
+            address_family: socket.AddressFamily = connection_candidate[0]
+            self.ip_version = 4 if address_family == socket.AF_INET else 6
+            try:
+                sock = self._create_socket(address_family)
+            except OSError as error:
+                log.info(
+                    "could not connect to the multicast IP network of candidate %s; reason: %s",
+                    connection_candidates,
+                    error,
+                )
+        if sock is not None:
+            self._socket = sock
+        else:
+&gt;           raise can.CanInitializationError(
+                "could not connect to a multicast IP network"
+            )
+E           can.exceptions.CanInitializationError: could not connect to a multicast IP network
+
+can/interfaces/udp_multicast/bus.py:227: CanInitializationError</failure></testcase><testcase classname="test.back2back_test.BasicTestEtas" name="test_dlc_less_than_eight" time="0.001"><skipped type="pytest.skip" message="skip testing of etas interface">/home/claude/run/ws/python-can/src/test/back2back_test.py:141: skip testing of etas interface</skipped></testcase><testcase classname="test.back2back_test.BasicTestEtas" name="test_extended_message" time="0.001"><skipped type="pytest.skip" message="skip testing of etas interface">/home/claude/run/ws/python-can/src/test/back2back_test.py:127: skip testing of etas interface</skipped></testcase><testcase classname="test.back2back_test.BasicTestEtas" name="test_fd_message" time="0.001"><skipped type="pytest.skip" message="skip testing of etas interface">/home/claude/run/ws/python-can/src/test/back2back_test.py:215: skip testing of etas interface</skipped></testcase><testcase classname="test.back2back_test.BasicTestEtas" name="test_fd_message_with_brs" time="0.001"><skipped type="pytest.skip" message="skip testing of etas interface">/home/claude/run/ws/python-can/src/test/back2back_test.py:221: skip testing of etas interface</skipped></testcase><testcase classname="test.back2back_test.BasicTestEtas" name="test_fileno" time="0.001"><skipped type="pytest.skip" message="skip testing of etas interface">/home/claude/run/ws/python-can/src/test/back2back_test.py:231: skip testing of etas interface</skipped></testcase><testcase classname="test.back2back_test.BasicTestEtas" name="test_message_is_rx" time="0.001"><skipped type="pytest.skip" message="skip testing of etas interface">/home/claude/run/ws/python-can/src/test/back2back_test.py:145: skip testing of etas interface</skipped></testcase><testcase classname="test.back2back_test.BasicTestEtas" name="test_message_is_rx_receive_own_messages" time="0.000"><skipped type="pytest.skip" message="skip testing of etas interface">/home/claude/run/ws/python-can/src/test/back2back_test.py:162: skip testing of etas interface</skipped></testcase><testcase classname="test.back2back_test.BasicTestEtas" name="test_multiple_shutdown" time="0.001"><skipped type="pytest.skip" message="skip testing of etas interface">/home/claude/run/ws/python-can/src/test/back2back_test.py:100: skip testing of etas interface</skipped></testcase><testcase classname="test.back2back_test.BasicTestEtas" name="test_no_message" time="0.001"><skipped type="pytest.skip" message="skip testing of etas interface">/home/claude/run/ws/python-can/src/test/back2back_test.py:96: skip testing of etas interface</skipped></testcase><testcase classname="test.back2back_test.BasicTestEtas" name="test_remote_message" time="0.000"><skipped type="pytest.skip" message="skip testing of etas interface">/home/claude/run/ws/python-can/src/test/back2back_test.py:135: skip testing of etas interface</skipped></testcase><testcase classname="test.back2back_test.BasicTestEtas" name="test_send_periodic_duration" time="0.001"><skipped type="pytest.skip" message="skip testing of etas interface">/home/claude/run/ws/python-can/src/test/back2back_test.py:275: skip testing of etas interface</skipped></testcase><testcase classname="test.back2back_test.BasicTestEtas" name="test_standard_message" time="0.001"><skipped type="pytest.skip" message="skip testing of etas interface">/home/claude/run/ws/python-can/src/test/back2back_test.py:121: skip testing of etas interface</skipped></testcase><testcase classname="test.back2back_test.BasicTestEtas" name="test_sub_second_timestamp_resolution" time="0.001"><skipped type="pytest.skip" message="skip testing of etas interface">/home/claude/run/ws/python-can/src/test/back2back_test.py:250: skip testing of etas interface</skipped></testcase><testcase classname="test.back2back_test.BasicTestEtas" name="test_timestamp" time="0.001"><skipped type="pytest.skip" message="skip testing of etas interface">/home/claude/run/ws/python-can/src/test/back2back_test.py:104: skip testing of etas interface</skipped></testcase><testcase classname="test.back2back_test.BasicTestEtas" name="test_timestamp_is_absolute" time="0.001"><skipped type="pytest.skip" message="skip testing of etas interface">/home/claude/run/ws/python-can/src/test/back2back_test.py:241: skip testing of etas interface</skipped></testcase><testcase classname="test.back2back_test.BasicTestEtas" name="test_unique_message_instances" time="0.001"><skipped type="pytest.skip" message="skip testing of etas interface">/home/claude/run/ws/python-can/src/test/back2back_test.py:362: skip testing of etas interface</skipped></testcase><testcase classname="test.back2back_test.SocketCanBroadcastChannel" name="test_broadcast_channel" time="0.001"><skipped type="pytest.skip" message="skip testing of socketcan">/home/claude/run/ws/python-can/src/test/back2back_test.py:378: skip testing of socketcan</skipped></testcase><testcase classname="test.back2back_test.TestThreadSafeBus" name="test_concurrent_writes" time="0.184" /><testcase classname="test.back2back_test.TestThreadSafeBus" name="test_dlc_less_than_eight" time="0.002" /><testcase classname="test.back2back_test.TestThreadSafeBus" name="test_extended_message" time="0.002" /><testcase classname="test.back2back_test.TestThreadSafeBus" name="test_fd_message" time="0.003" /><testcase classname="test.back2back_test.TestThreadSafeBus" name="test_fd_message_with_brs" time="0.002" /><testcase classname="test.back2back_test.TestThreadSafeBus" name="test_fileno" time="0.002" /><testcase classname="test.back2back_test.TestThreadSafeBus" name="test_filtered_bus" time="0.144" /><testcase classname="test.back2back_test.TestThreadSafeBus" name="test_message_is_rx" time="0.001"><skipped type="pytest.skip" message="TODO: how shall this be treated if sending messages locally? should be done uniformly">/home/claude/run/ws/python-can/src/test/back2back_test.py:145: TODO: how shall this be treated if sending messages locally? should be done uniformly</skipped></testcase><testcase classname="test.back2back_test.TestThreadSafeBus" name="test_message_is_rx_receive_own_messages" time="0.001"><skipped type="pytest.skip" message="TODO: how shall this be treated if sending messages locally? should be done uniformly">/home/claude/run/ws/python-can/src/test/back2back_test.py:162: TODO: how shall this be treated if sending messages locally? should be done uniformly</skipped></testcase><testcase classname="test.back2back_test.TestThreadSafeBus" name="test_multiple_shutdown" time="0.001" /><testcase classname="test.back2back_test.TestThreadSafeBus" name="test_no_message" time="0.102" /><testcase classname="test.back2back_test.TestThreadSafeBus" name="test_remote_message" time="0.002" /><testcase classname="test.back2back_test.TestThreadSafeBus" name="test_send_periodic_duration" time="1.627" /><testcase classname="test.back2back_test.TestThreadSafeBus" name="test_standard_message" time="0.002" /><testcase classname="test.back2back_test.TestThreadSafeBus" name="test_sub_second_timestamp_resolution" time="0.012" /><testcase classname="test.back2back_test.TestThreadSafeBus" name="test_timestamp" time="2.003" /><testcase classname="test.back2back_test.TestThreadSafeBus" name="test_timestamp_is_absolute" time="0.002" /><testcase classname="test.back2back_test.TestThreadSafeBus" name="test_unique_message_instances" time="0.002" /><testcase classname="test.contextmanager_test.ContextManagerTest" name="test_open_buses" time="0.001" /><testcase classname="test.contextmanager_test.ContextManagerTest" name="test_use_closed_bus" time="0.001" /><testcase classname="test.listener_test.ListenerImportTest" name="testClassesImportable" time="0.001" /><testcase classname="test.listener_test.ListenerTest" name="testAddListenerToNotifier" time="0.102" /><testcase classname="test.listener_test.ListenerTest" name="testBasicListenerCanBeAddedToNotifier" time="0.104" /><testcase classname="test.listener_test.ListenerTest" name="testBufferedListenerReceives" time="0.001" /><testcase classname="test.listener_test.ListenerTest" name="testLoggerTypeResolution" time="0.045" /><testcase classname="test.listener_test.ListenerTest" name="testLoggerTypeResolutionUnsupportedFileTypes" time="0.013" /><testcase classname="test.listener_test.ListenerTest" name="testPlayerTypeResolution" time="0.023" /><testcase classname="test.listener_test.ListenerTest" name="testPlayerTypeResolutionUnsupportedFileTypes" time="0.014" /><testcase classname="test.listener_test.ListenerTest" name="testRemoveListenerFromNotifier" time="0.102" /><testcase classname="test.listener_test" name="test_deprecated_loop_arg" time="0.001" /><testcase classname="test.logformats_test.ReaderWriterExtensionTest" name="test_extension_matching_asc" time="0.045" /><testcase classname="test.logformats_test.ReaderWriterExtensionTest" name="test_extension_matching_blf" time="0.036" /><testcase classname="test.logformats_test.ReaderWriterExtensionTest" name="test_extension_matching_csv" time="0.033" /><testcase classname="test.logformats_test.ReaderWriterExtensionTest" name="test_extension_matching_db" time="0.046" /><testcase classname="test.logformats_test.ReaderWriterExtensionTest" name="test_extension_matching_log" time="0.034" /><testcase classname="test.logformats_test.ReaderWriterExtensionTest" name="test_extension_matching_mf4" time="0.063" /><testcase classname="test.logformats_test.ReaderWriterExtensionTest" name="test_extension_matching_txt" time="0.017" /><testcase classname="test.logformats_test.TestAscFileFormat" name="test_append_mode" time="0.001"><skipped type="pytest.skip" message="do not test append mode">/home/claude/run/ws/python-can/src/test/logformats_test.py:334: do not test append mode</skipped></testcase><testcase classname="test.logformats_test.TestAscFileFormat" name="test_file_like_context_manager" time="0.005" /><testcase classname="test.logformats_test.TestAscFileFormat" name="test_file_like_explicit_stop" time="0.005" /><testcase classname="test.logformats_test.TestAscFileFormat" name="test_path_like_context_manager" time="0.003" /><testcase classname="test.logformats_test.TestAscFileFormat" name="test_path_like_explicit_stop" time="0.004" /><testcase classname="test.logformats_test.TestAscFileFormat" name="test_read_absolute_time" time="0.007" /><testcase classname="test.logformats_test.TestAscFileFormat" name="test_read_can_and_canfd_error_frames" time="0.002" /><testcase classname="test.logformats_test.TestAscFileFormat" name="test_read_can_dlc_greater_than_8" time="0.001" /><testcase classname="test.logformats_test.TestAscFileFormat" name="test_read_can_fd_message" time="0.002" /><testcase classname="test.logformats_test.TestAscFileFormat" name="test_read_can_fd_message_64" time="0.002" /><testcase classname="test.logformats_test.TestAscFileFormat" name="test_read_can_fd_remote_message" time="0.001" /><testcase classname="test.logformats_test.TestAscFileFormat" name="test_read_can_message" time="0.002" /><testcase classname="test.logformats_test.TestAscFileFormat" name="test_read_can_remote_message" time="0.002" /><testcase classname="test.logformats_test.TestAscFileFormat" name="test_read_error_frame_channel" time="0.002" /><testcase classname="test.logformats_test.TestAscFileFormat" name="test_read_ignore_comments" time="0.002" /><testcase classname="test.logformats_test.TestAscFileFormat" name="test_read_no_triggerblock" time="0.031" /><testcase classname="test.logformats_test.TestAscFileFormat" name="test_write" time="0.004" /><testcase classname="test.logformats_test.TestAscFileFormat" name="test_write_millisecond_handling" time="0.003" /><testcase classname="test.logformats_test.TestBlfFileFormat" name="test_append_mode" time="0.005" /><testcase classname="test.logformats_test.TestBlfFileFormat" name="test_can_error_frame_ext" time="0.001" /><testcase classname="test.logformats_test.TestBlfFileFormat" name="test_can_fd_message" time="0.001" /><testcase classname="test.logformats_test.TestBlfFileFormat" name="test_can_fd_message_64" time="0.001" /><testcase classname="test.logformats_test.TestBlfFileFormat" name="test_can_message" time="0.001" /><testcase classname="test.logformats_test.TestBlfFileFormat" name="test_can_message_2" time="0.001" /><testcase classname="test.logformats_test.TestBlfFileFormat" name="test_file_like_context_manager" time="0.004" /><testcase classname="test.logformats_test.TestBlfFileFormat" name="test_file_like_explicit_stop" time="0.004" /><testcase classname="test.logformats_test.TestBlfFileFormat" name="test_issue_1905" time="0.002" /><testcase classname="test.logformats_test.TestBlfFileFormat" name="test_path_like_context_manager" time="0.003" /><testcase classname="test.logformats_test.TestBlfFileFormat" name="test_path_like_explicit_stop" time="0.003" /><testcase classname="test.logformats_test.TestBlfFileFormat" name="test_timestamp_to_systemtime" time="0.001" /><testcase classname="test.logformats_test.TestCanutilsFileFormat" name="test_append_mode" time="0.003" /><testcase classname="test.logformats_test.TestCanutilsFileFormat" name="test_file_like_context_manager" time="0.003" /><testcase classname="test.logformats_test.TestCanutilsFileFormat" name="test_file_like_explicit_stop" time="0.003" /><testcase classname="test.logformats_test.TestCanutilsFileFormat" name="test_path_like_context_manager" time="0.003" /><testcase classname="test.logformats_test.TestCanutilsFileFormat" name="test_path_like_explicit_stop" time="0.003" /><testcase classname="test.logformats_test.TestCsvFileFormat" name="test_append_mode" time="0.003" /><testcase classname="test.logformats_test.TestCsvFileFormat" name="test_file_like_context_manager" time="0.002" /><testcase classname="test.logformats_test.TestCsvFileFormat" name="test_file_like_explicit_stop" time="0.002" /><testcase classname="test.logformats_test.TestCsvFileFormat" name="test_path_like_context_manager" time="0.003" /><testcase classname="test.logformats_test.TestCsvFileFormat" name="test_path_like_explicit_stop" time="0.002" /><testcase classname="test.logformats_test.TestMF4FileFormat" name="test_append_mode" time="0.001"><skipped type="pytest.skip" message="do not test append mode">/home/claude/run/ws/python-can/src/test/logformats_test.py:334: do not test append mode</skipped></testcase><testcase classname="test.logformats_test.TestMF4FileFormat" name="test_file_like_context_manager" time="0.011" /><testcase classname="test.logformats_test.TestMF4FileFormat" name="test_file_like_explicit_stop" time="0.012" /><testcase classname="test.logformats_test.TestMF4FileFormat" name="test_path_like_context_manager" time="0.011" /><testcase classname="test.logformats_test.TestMF4FileFormat" name="test_path_like_explicit_stop" time="0.010" /><testcase classname="test.logformats_test.TestSqliteDatabaseFormat" name="test_append_mode" time="0.008" /><testcase classname="test.logformats_test.TestSqliteDatabaseFormat" name="test_file_like_context_manager" time="0.001"><skipped type="pytest.skip" message="not implemented">/home/claude/run/ws/python-can/src/test/logformats_test.py:883: not implemented</skipped></testcase><testcase classname="test.logformats_test.TestSqliteDatabaseFormat" name="test_file_like_explicit_stop" time="0.001"><skipped type="pytest.skip" message="not implemented">/home/claude/run/ws/python-can/src/test/logformats_test.py:879: not implemented</skipped></testcase><testcase classname="test.logformats_test.TestSqliteDatabaseFormat" name="test_path_like_context_manager" time="0.006" /><testcase classname="test.logformats_test.TestSqliteDatabaseFormat" name="test_path_like_explicit_stop" time="0.005" /><testcase classname="test.logformats_test.TestSqliteDatabaseFormat" name="test_read_all" time="0.005" /><testcase classname="test.logformats_test.TestPrinter" name="test_not_crashes_with_file" time="0.001" /><testcase classname="test.logformats_test.TestPrinter" name="test_not_crashes_with_stdout" time="0.001" /><testcase classname="test.logformats_test.TestTrcFileFormatGen" name="test_append_mode" time="0.001"><skipped type="pytest.skip" message="do not test append mode">/home/claude/run/ws/python-can/src/test/logformats_test.py:334: do not test append mode</skipped></testcase><testcase classname="test.logformats_test.TestTrcFileFormatGen" name="test_can_message" time="0.001" /><testcase classname="test.logformats_test.TestTrcFileFormatGen" name="test_can_message_versions_0_V1_0" time="0.001" /><testcase classname="test.logformats_test.TestTrcFileFormatGen" name="test_can_message_versions_1_V1_1" time="0.001" /><testcase classname="test.logformats_test.TestTrcFileFormatGen" name="test_can_message_versions_2_V1_3" time="0.001" /><testcase classname="test.logformats_test.TestTrcFileFormatGen" name="test_can_message_versions_3_V2_0" time="0.001" /><testcase classname="test.logformats_test.TestTrcFileFormatGen" name="test_can_message_versions_4_V2_1" time="0.001" /><testcase classname="test.logformats_test.TestTrcFileFormatGen" name="test_file_like_context_manager" time="0.003" /><testcase classname="test.logformats_test.TestTrcFileFormatGen" name="test_file_like_explicit_stop" time="0.003" /><testcase classname="test.logformats_test.TestTrcFileFormatGen" name="test_not_supported_version" time="0.001" /><testcase classname="test.logformats_test.TestTrcFileFormatGen" name="test_path_like_context_manager" time="0.004" /><testcase classname="test.logformats_test.TestTrcFileFormatGen" name="test_path_like_explicit_stop" time="0.003" /><testcase classname="test.logformats_test.TestTrcFileFormatV1_0" name="test_append_mode" time="0.001"><skipped type="pytest.skip" message="do not test append mode">/home/claude/run/ws/python-can/src/test/logformats_test.py:334: do not test append mode</skipped></testcase><testcase classname="test.logformats_test.TestTrcFileFormatV1_0" name="test_file_like_context_manager" time="0.003" /><testcase classname="test.logformats_test.TestTrcFileFormatV1_0" name="test_file_like_explicit_stop" time="0.003" /><testcase classname="test.logformats_test.TestTrcFileFormatV1_0" name="test_path_like_context_manager" time="0.003" /><testcase classname="test.logformats_test.TestTrcFileFormatV1_0" name="test_path_like_explicit_stop" time="0.003" /><testcase classname="test.network_test.ControllerAreaNetworkTestCase" name="testProducer" time="0.003" /><testcase classname="test.network_test.ControllerAreaNetworkTestCase" name="testProducerConsumer" time="0.021" /><testcase classname="test.notifier_test.NotifierTest" name="test_context_manager" time="0.104" /><testcase classname="test.notifier_test.NotifierTest" name="test_multiple_bus" time="0.204" /><testcase classname="test.notifier_test.NotifierTest" name="test_registry" time="0.204" /><testcase classname="test.notifier_test.NotifierTest" name="test_single_bus" time="0.104" /><testcase classname="test.notifier_test.AsyncNotifierTest" name="test_asyncio_notifier" time="0.105" /><testcase classname="test.serial_test.SimpleSerialTest" name="test_can_protocol" time="0.002" /><testcase classname="test.serial_test.SimpleSerialTest" name="test_rx_tx_data_none" time="0.003" /><testcase classname="test.serial_test.SimpleSerialTest" name="test_rx_tx_err_frame" time="0.002" /><testcase classname="test.serial_test.SimpleSerialTest" name="test_rx_tx_max_ext_id" time="0.002" /><testcase classname="test.serial_test.SimpleSerialTest" name="test_rx_tx_max_std_id" time="0.002" /><testcase classname="test.serial_test.SimpleSerialTest" name="test_rx_tx_max_timestamp" time="0.002" /><testcase classname="test.serial_test.SimpleSerialTest" name="test_rx_tx_max_timestamp_error" time="0.002" /><testcase classname="test.serial_test.SimpleSerialTest" name="test_rx_tx_min_ext_id" time="0.002" /><testcase classname="test.serial_test.SimpleSerialTest" name="test_rx_tx_min_max_data" time="0.007" /><testcase classname="test.serial_test.SimpleSerialTest" name="test_rx_tx_min_max_dlc" time="0.002" /><testcase classname="test.serial_test.SimpleSerialTest" name="test_rx_tx_min_std_id" time="0.002" /><testcase classname="test.serial_test.SimpleSerialTest" name="test_rx_tx_min_timestamp" time="0.002" /><testcase classname="test.serial_test.SimpleSerialTest" name="test_rx_tx_min_timestamp_error" time="0.002" /><testcase classname="test.serial_test.SimpleSerialTest" name="test_rx_tx_rtr_frame" time="0.002" /><testcase classname="test.serial_test.SimpleSerialTest" name="test_when_no_fileno" time="0.003" /><testcase classname="test.serial_test.SimpleSerialLoopTest" name="test_can_protocol" time="0.005" /><testcase classname="test.serial_test.SimpleSerialLoopTest" name="test_rx_tx_data_none" time="0.001" /><testcase classname="test.serial_test.SimpleSerialLoopTest" name="test_rx_tx_err_frame" time="0.001" /><testcase classname="test.serial_test.SimpleSerialLoopTest" name="test_rx_tx_max_ext_id" time="0.001" /><testcase classname="test.serial_test.SimpleSerialLoopTest" name="test_rx_tx_max_std_id" time="0.001" /><testcase classname="test.serial_test.SimpleSerialLoopTest" name="test_rx_tx_max_timestamp" time="0.001" /><testcase classname="test.serial_test.SimpleSerialLoopTest" name="test_rx_tx_max_timestamp_error" time="0.001" /><testcase classname="test.serial_test.SimpleSerialLoopTest" name="test_rx_tx_min_ext_id" time="0.001" /><testcase classname="test.serial_test.SimpleSerialLoopTest" name="test_rx_tx_min_max_data" time="0.027" /><testcase classname="test.serial_test.SimpleSerialLoopTest" name="test_rx_tx_min_max_dlc" time="0.002" /><testcase classname="test.serial_test.SimpleSerialLoopTest" name="test_rx_tx_min_std_id" time="0.001" /><testcase classname="test.serial_test.SimpleSerialLoopTest" name="test_rx_tx_min_timestamp" time="0.001" /><testcase classname="test.serial_test.SimpleSerialLoopTest" name="test_rx_tx_min_timestamp_error" time="0.001" /><testcase classname="test.serial_test.SimpleSerialLoopTest" name="test_rx_tx_rtr_frame" time="0.001" /><testcase classname="test.serial_test.SimpleSerialLoopTest" name="test_when_no_fileno" time="0.001" /><testcase classname="test.simplecyclic_test.SimpleCyclicSendTaskTest" name="test_cycle_time" time="2.003" /><testcase classname="test.simplecyclic_test.SimpleCyclicSendTaskTest" name="test_managed_tasks" time="1.703" /><testcase classname="test.simplecyclic_test.SimpleCyclicSendTaskTest" name="test_modifier_callback" time="1.204" /><testcase classname="test.simplecyclic_test.SimpleCyclicSendTaskTest" name="test_removing_bus_tasks" time="0.111" /><testcase classname="test.simplecyclic_test.SimpleCyclicSendTaskTest" name="test_restart_perodic_tasks" time="1.057" /><testcase classname="test.simplecyclic_test.SimpleCyclicSendTaskTest" name="test_stopping_perodic_tasks" time="0.105" /><testcase classname="test.simplecyclic_test.SimpleCyclicSendTaskTest" name="test_thread_based_cyclic_send_task" time="3.007" /><testcase classname="test.test_bit_timing" name="test_sja1000" time="0.001" /><testcase classname="test.test_bit_timing" name="test_from_bitrate_and_segments" time="0.001" /><testcase classname="test.test_bit_timing" name="test_can_fd" time="0.001" /><testcase classname="test.test_bit_timing" name="test_from_btr" time="0.001" /><testcase classname="test.test_bit_timing" name="test_btr_persistence" time="0.001" /><testcase classname="test.test_bit_timing" name="test_from_sample_point" time="5.521" /><testcase classname="test.test_bit_timing" name="test_iterate_from_sample_point" time="5.131" /><testcase classname="test.test_bit_timing" name="test_equality" time="0.001" /><testcase classname="test.test_bit_timing" name="test_string_representation" time="0.001" /><testcase classname="test.test_bit_timing" name="test_repr" time="0.001" /><testcase classname="test.test_bit_timing" name="test_hash" time="0.001" /><testcase classname="test.test_bit_timing" name="test_mapping" time="0.001" /><testcase classname="test.test_bit_timing" name="test_oscillator_tolerance" time="0.001" /><testcase classname="test.test_bit_timing" name="test_recreate_with_f_clock" time="0.004" /><testcase classname="test.test_bridge.TestBridgeScriptModule" name="test_bridge" time="2.205" /><testcase classname="test.test_bus" name="test_bus_ignore_config" time="0.002" /><testcase classname="test.test_bus" name="test_bus_attempts_self_cleanup" time="0.069" /><testcase classname="test.test_cantact.CantactTest" name="test_bus_creation" time="0.002" /><testcase classname="test.test_cantact.CantactTest" name="test_bus_creation_bittiming" time="0.001" /><testcase classname="test.test_cantact.CantactTest" name="test_recv" time="0.001" /><testcase classname="test.test_cantact.CantactTest" name="test_recv_timeout" time="0.001" /><testcase classname="test.test_cantact.CantactTest" name="test_shutdown" time="0.002" /><testcase classname="test.test_cantact.CantactTest" name="test_transmit" time="0.002" /><testcase classname="test.test_cli.TestCliUtils" name="test_add_bus_arguments" time="0.002" /><testcase classname="test.test_cli.TestCliUtils" name="test_add_bus_arguments_no_prefix" time="0.001" /><testcase classname="test.test_cli.TestCliUtils" name="test_create_bus_from_namespace" time="0.001" /><testcase classname="test.test_cli.TestCliUtils" name="test_create_bus_from_namespace_no_prefix" time="0.001" /><testcase classname="test.test_cyclic_socketcan.CyclicSocketCan" name="test_create_same_id" time="0.001"><skipped type="pytest.skip" message="skip testing of socketcan">/home/claude/run/ws/python-can/src/test/test_cyclic_socketcan.py:263: skip testing of socketcan</skipped></testcase><testcase classname="test.test_cyclic_socketcan.CyclicSocketCan" name="test_cyclic_initializer_different_arbitration_ids" time="0.001"><skipped type="pytest.skip" message="skip testing of socketcan">/home/claude/run/ws/python-can/src/test/test_cyclic_socketcan.py:230: skip testing of socketcan</skipped></testcase><testcase classname="test.test_cyclic_socketcan.CyclicSocketCan" name="test_cyclic_initializer_invalid_empty_list" time="0.001"><skipped type="pytest.skip" message="skip testing of socketcan">/home/claude/run/ws/python-can/src/test/test_cyclic_socketcan.py:226: skip testing of socketcan</skipped></testcase><testcase classname="test.test_cyclic_socketcan.CyclicSocketCan" name="test_cyclic_initializer_invalid_none" time="0.000"><skipped type="pytest.skip" message="skip testing of socketcan">/home/claude/run/ws/python-can/src/test/test_cyclic_socketcan.py:222: skip testing of socketcan</skipped></testcase><testcase classname="test.test_cyclic_socketcan.CyclicSocketCan" name="test_cyclic_initializer_list" time="0.001"><skipped type="pytest.skip" message="skip testing of socketcan">/home/claude/run/ws/python-can/src/test/test_cyclic_socketcan.py:56: skip testing of socketcan</skipped></testcase><testcase classname="test.test_cyclic_socketcan.CyclicSocketCan" name="test_cyclic_initializer_message" time="0.001"><skipped type="pytest.skip" message="skip testing of socketcan">/home/claude/run/ws/python-can/src/test/test_cyclic_socketcan.py:195: skip testing of socketcan</skipped></testcase><testcase classname="test.test_cyclic_socketcan.CyclicSocketCan" name="test_cyclic_initializer_tuple" time="0.001"><skipped type="pytest.skip" message="skip testing of socketcan">/home/claude/run/ws/python-can/src/test/test_cyclic_socketcan.py:124: skip testing of socketcan</skipped></testcase><testcase classname="test.test_cyclic_socketcan.CyclicSocketCan" name="test_modify_data_different_arbitration_id_than_original" time="0.001"><skipped type="pytest.skip" message="skip testing of socketcan">/home/claude/run/ws/python-can/src/test/test_cyclic_socketcan.py:550: skip testing of socketcan</skipped></testcase><testcase classname="test.test_cyclic_socketcan.CyclicSocketCan" name="test_modify_data_invalid" time="0.001"><skipped type="pytest.skip" message="skip testing of socketcan">/home/claude/run/ws/python-can/src/test/test_cyclic_socketcan.py:506: skip testing of socketcan</skipped></testcase><testcase classname="test.test_cyclic_socketcan.CyclicSocketCan" name="test_modify_data_list" time="0.001"><skipped type="pytest.skip" message="skip testing of socketcan">/home/claude/run/ws/python-can/src/test/test_cyclic_socketcan.py:312: skip testing of socketcan</skipped></testcase><testcase classname="test.test_cyclic_socketcan.CyclicSocketCan" name="test_modify_data_message" time="0.001"><skipped type="pytest.skip" message="skip testing of socketcan">/home/claude/run/ws/python-can/src/test/test_cyclic_socketcan.py:434: skip testing of socketcan</skipped></testcase><testcase classname="test.test_cyclic_socketcan.CyclicSocketCan" name="test_modify_data_unequal_lengths" time="0.001"><skipped type="pytest.skip" message="skip testing of socketcan">/home/claude/run/ws/python-can/src/test/test_cyclic_socketcan.py:520: skip testing of socketcan</skipped></testcase><testcase classname="test.test_cyclic_socketcan.CyclicSocketCan" name="test_start_already_started_task" time="0.001"><skipped type="pytest.skip" message="skip testing of socketcan">/home/claude/run/ws/python-can/src/test/test_cyclic_socketcan.py:249: skip testing of socketcan</skipped></testcase><testcase classname="test.test_cyclic_socketcan.CyclicSocketCan" name="test_stop_all_periodic_tasks_and_remove_task" time="0.001"><skipped type="pytest.skip" message="skip testing of socketcan">/home/claude/run/ws/python-can/src/test/test_cyclic_socketcan.py:570: skip testing of socketcan</skipped></testcase><testcase classname="test.test_detect_available_configs.TestDetectAvailableConfigs" name="test_content_socketcan" time="0.005" /><testcase classname="test.test_detect_available_configs.TestDetectAvailableConfigs" name="test_content_udp_multicast" time="0.001" /><testcase classname="test.test_detect_available_configs.TestDetectAvailableConfigs" name="test_content_virtual" time="0.001" /><testcase classname="test.test_detect_available_configs.TestDetectAvailableConfigs" name="test_count_returned" time="8.074" /><testcase classname="test.test_detect_available_configs.TestDetectAvailableConfigs" name="test_count_udp_multicast" time="0.002" /><testcase classname="test.test_detect_available_configs.TestDetectAvailableConfigs" name="test_general_values" time="4.018" /><testcase classname="test.test_detect_available_configs.TestDetectAvailableConfigs" name="test_socketcan_on_ci_server" time="0.001"><skipped type="pytest.skip" message="this setup is very specific">/home/claude/run/ws/python-can/src/test/test_detect_available_configs.py:55: this setup is very specific</skipped></testcase><testcase classname="test.test_interface" name="test_interface_calls_parent_shutdown[kvaser]" time="0.002" /><testcase classname="test.test_interface" name="test_interface_calls_parent_shutdown[socketcan]" time="0.001" /><testcase classname="test.test_interface" name="test_interface_calls_parent_shutdown[serial]" time="0.001" /><testcase classname="test.test_interface" name="test_interface_calls_parent_shutdown[pcan]" time="0.002" /><testcase classname="test.test_interface" name="test_interface_calls_parent_shutdown[usb2can]" time="0.002"><skipped type="pytest.skip" message="Unable to load interface">/home/claude/run/ws/python-can/src/test/test_interface.py:35: Unable to load interface</skipped></testcase><testcase classname="test.test_interface" name="test_interface_calls_parent_shutdown[ixxat]" time="0.002"><skipped type="pytest.skip" message="Unable to load interface">/home/claude/run/ws/python-can/src/test/test_interface.py:35: Unable to load interface</skipped></testcase><testcase classname="test.test_interface" name="test_interface_calls_parent_shutdown[nican]" time="0.001" /><testcase classname="test.test_interface" name="test_interface_calls_parent_shutdown[iscan]" time="0.001" /><testcase classname="test.test_interface" name="test_interface_calls_parent_shutdown[virtual]" time="0.001" /><testcase classname="test.test_interface" name="test_interface_calls_parent_shutdown[udp_multicast]" time="0.001" /><testcase classname="test.test_interface" name="test_interface_calls_parent_shutdown[neovi]" time="0.001" /><testcase classname="test.test_interface" name="test_interface_calls_parent_shutdown[vector]" time="0.001" /><testcase classname="test.test_interface" name="test_interface_calls_parent_shutdown[slcan]" time="0.002" /><testcase classname="test.test_interface" name="test_interface_calls_parent_shutdown[robotell]" time="0.001" /><testcase classname="test.test_interface" name="test_interface_calls_parent_shutdown[canalystii]" time="0.001" /><testcase classname="test.test_interface" name="test_interface_calls_parent_shutdown[systec]" time="0.001" /><testcase classname="test.test_interface" name="test_interface_calls_parent_shutdown[seeedstudio]" time="0.001" /><testcase classname="test.test_interface" name="test_interface_calls_parent_shutdown[cantact]" time="0.001" /><testcase classname="test.test_interface" name="test_interface_calls_parent_shutdown[gs_usb]" time="0.001"><skipped type="pytest.skip" message="Unable to load interface">/home/claude/run/ws/python-can/src/test/test_interface.py:35: Unable to load interface</skipped></testcase><testcase classname="test.test_interface" name="test_interface_calls_parent_shutdown[nixnet]" time="0.001" /><testcase classname="test.test_interface" name="test_interface_calls_parent_shutdown[neousys]" time="0.001" /><testcase classname="test.test_interface" name="test_interface_calls_parent_shutdown[etas]" time="0.001"><skipped type="pytest.skip" message="Unable to load interface">/home/claude/run/ws/python-can/src/test/test_interface.py:35: Unable to load interface</skipped></testcase><testcase classname="test.test_interface" name="test_interface_calls_parent_shutdown[socketcand]" time="0.002" /><testcase classname="test.test_interface_canalystii.CanalystIITest" name="test_initialize_from_constructor" time="0.002" /><testcase classname="test.test_interface_canalystii.CanalystIITest" name="test_initialize_single_channel_only" time="0.003" /><testcase classname="test.test_interface_canalystii.CanalystIITest" name="test_initialize_with_timing_registers" time="0.002" /><testcase classname="test.test_interface_canalystii.CanalystIITest" name="test_missing_bitrate" time="0.001" /><testcase classname="test.test_interface_canalystii.CanalystIITest" name="test_receive_message" time="0.002" /><testcase classname="test.test_interface_canalystii.CanalystIITest" name="test_send_message" time="0.002" /><testcase classname="test.test_interface_ixxat.SoftwareTestCase" name="test_bus_creation" time="0.002"><skipped type="pytest.skip" message="not available on this platform">/home/claude/run/ws/python-can/src/test/test_interface_ixxat.py:27: not available on this platform</skipped></testcase><testcase classname="test.test_interface_ixxat.HardwareTestCase" name="test_bus_creation" time="0.003"><skipped type="pytest.skip" message="not available on this platform">/home/claude/run/ws/python-can/src/test/test_interface_ixxat.py:53: not available on this platform</skipped></testcase><testcase classname="test.test_interface_ixxat.HardwareTestCase" name="test_bus_creation_incorrect_channel" time="0.002"><skipped type="pytest.skip" message="not available on this platform">/home/claude/run/ws/python-can/src/test/test_interface_ixxat.py:65: not available on this platform</skipped></testcase><testcase classname="test.test_interface_ixxat.HardwareTestCase" name="test_send_after_shutdown" time="0.002"><skipped type="pytest.skip" message="not available on this platform">/home/claude/run/ws/python-can/src/test/test_interface_ixxat.py:70: not available on this platform</skipped></testcase><testcase classname="test.test_interface_ixxat_fd.SoftwareTestCase" name="test_bus_creation" time="0.002"><skipped type="pytest.skip" message="not available on this platform">/home/claude/run/ws/python-can/src/test/test_interface_ixxat_fd.py:27: not available on this platform</skipped></testcase><testcase classname="test.test_interface_ixxat_fd.HardwareTestCase" name="test_bus_creation" time="0.002"><skipped type="pytest.skip" message="not available on this platform">/home/claude/run/ws/python-can/src/test/test_interface_ixxat_fd.py:53: not available on this platform</skipped></testcase><testcase classname="test.test_interface_ixxat_fd.HardwareTestCase" name="test_send_after_shutdown" time="0.002"><skipped type="pytest.skip" message="not available on this platform">/home/claude/run/ws/python-can/src/test/test_interface_ixxat_fd.py:58: not available on this platform</skipped></testcase><testcase classname="test.test_interface_virtual.TestMessageFiltering" name="test_sendmsg" time="0.001" /><testcase classname="test.test_interface_virtual.TestMessageFiltering" name="test_sendmsg_preserve_timestamp" time="0.001" /><testcase classname="test.test_kvaser.KvaserTest" name="test_available_configs" time="0.003" /><testcase classname="test.test_kvaser.KvaserTest" name="test_bus_creation" time="0.002" /><testcase classname="test.test_kvaser.KvaserTest" name="test_bus_creation_illegal_channel_name" time="0.003" /><testcase classname="test.test_kvaser.KvaserTest" name="test_bus_get_stats" time="0.002" /><testcase classname="test.test_kvaser.KvaserTest" name="test_bus_no_init_access" time="0.003" /><testcase classname="test.test_kvaser.KvaserTest" name="test_bus_shutdown" time="0.002" /><testcase classname="test.test_kvaser.KvaserTest" name="test_can_timing" time="0.003" /><testcase classname="test.test_kvaser.KvaserTest" name="test_canfd_custom_data_bitrate" time="0.003" /><testcase classname="test.test_kvaser.KvaserTest" name="test_canfd_default_data_bitrate" time="0.004" /><testcase classname="test.test_kvaser.KvaserTest" name="test_canfd_non_iso" time="0.003" /><testcase classname="test.test_kvaser.KvaserTest" name="test_canfd_nondefault_data_bitrate" time="0.003" /><testcase classname="test.test_kvaser.KvaserTest" name="test_canfd_timing" time="0.003" /><testcase classname="test.test_kvaser.KvaserTest" name="test_filter_setup" time="0.003" /><testcase classname="test.test_kvaser.KvaserTest" name="test_recv_extended" time="0.002" /><testcase classname="test.test_kvaser.KvaserTest" name="test_recv_no_message" time="0.502" /><testcase classname="test.test_kvaser.KvaserTest" name="test_recv_standard" time="0.002" /><testcase classname="test.test_kvaser.KvaserTest" name="test_send_extended" time="0.002" /><testcase classname="test.test_kvaser.KvaserTest" name="test_send_standard" time="0.005" /><testcase classname="test.test_load_config.LoadConfigTest" name="test_config_default" time="0.003" /><testcase classname="test.test_load_config.LoadConfigTest" name="test_config_merge_context" time="0.003" /><testcase classname="test.test_load_config.LoadConfigTest" name="test_config_merge_environment_to_context" time="0.009" /><testcase classname="test.test_load_config.LoadConfigTest" name="test_config_whole_context" time="0.002" /><testcase classname="test.test_load_config.LoadConfigTest" name="test_config_whole_default" time="0.002" /><testcase classname="test.test_load_config.LoadConfigTest" name="test_config_whole_environment" time="0.006" /><testcase classname="test.test_load_file_config.LoadFileConfigTest" name="test_config_file_extra" time="0.002" /><testcase classname="test.test_load_file_config.LoadFileConfigTest" name="test_config_file_with_default" time="0.002" /><testcase classname="test.test_load_file_config.LoadFileConfigTest" name="test_config_file_with_default_and_section" time="0.002" /><testcase classname="test.test_load_file_config.LoadFileConfigTest" name="test_config_file_with_non_existing_section" time="0.002" /><testcase classname="test.test_load_file_config.LoadFileConfigTest" name="test_config_file_with_section_and_key_in_default" time="0.002" /><testcase classname="test.test_load_file_config.LoadFileConfigTest" name="test_config_file_with_section_missing_interface" time="0.002" /><testcase classname="test.test_load_file_config.LoadFileConfigTest" name="test_config_file_with_section_only" time="0.002" /><testcase classname="test.test_logger.TestLoggerScriptModule" name="test_log_virtual" time="0.009" /><testcase classname="test.test_logger.TestLoggerScriptModule" name="test_log_virtual_active" time="0.008" /><testcase classname="test.test_logger.TestLoggerScriptModule" name="test_log_virtual_passive" time="0.007" /><testcase classname="test.test_logger.TestLoggerScriptModule" name="test_log_virtual_sizedlogger" time="0.008" /><testcase classname="test.test_logger.TestLoggerScriptModule" name="test_log_virtual_with_config" time="0.008" /><testcase classname="test.test_logger.TestLoggerScriptModule" name="test_parse_additional_config" time="0.006" /><testcase classname="test.test_logger.TestLoggerScriptModule" name="test_parse_can_filters" time="0.007" /><testcase classname="test.test_logger.TestLoggerScriptModule" name="test_parse_can_filters_list" time="0.007" /><testcase classname="test.test_logger.TestLoggerScriptModule" name="test_parse_logger_args" time="0.006" /><testcase classname="test.test_logger.TestLoggerScriptModule" name="test_parse_timing" time="0.008" /><testcase classname="test.test_logger.TestLoggerCompressedFile" name="test_compressed_logfile" time="0.010" /><testcase classname="test.test_message_class.TestMessageClass" name="test_methods" time="8.335" /><testcase classname="test.test_message_class.MessageSerialization" name="test_serialization" time="0.001" /><testcase classname="test.test_message_filtering.TestMessageFiltering" name="test_match_all" time="0.001" /><testcase classname="test.test_message_filtering.TestMessageFiltering" name="test_match_example_message" time="0.001" /><testcase classname="test.test_message_filtering.TestMessageFiltering" name="test_match_filters_is_empty" time="0.001" /><testcase classname="test.test_message_sync.TestMessageSync" name="test_general" time="0.131" /><testcase classname="test.test_message_sync.TestMessageSync" name="test_skip" time="0.013" /><testcase classname="test.test_message_sync" name="test_gap[0.0-0.0]" time="0.201" /><testcase classname="test.test_message_sync" name="test_gap[0.0-0.01]" time="0.201" /><testcase classname="test.test_message_sync" name="test_gap[0.01-1.5]" time="0.201" /><testcase classname="test.test_neousys.TestNeousysBus" name="test_bus_creation" time="0.002" /><testcase classname="test.test_neousys.TestNeousysBus" name="test_bus_creation_bitrate" time="0.002" /><testcase classname="test.test_neousys.TestNeousysBus" name="test_receive" time="0.052" /><testcase classname="test.test_neousys.TestNeousysBus" name="test_send" time="0.002" /><testcase classname="test.test_neousys.TestNeousysBus" name="test_shutdown" time="0.002" /><testcase classname="test.test_neovi.ICSApiErrorTest" name="test_error_pickling" time="0.001" /><testcase classname="test.test_pcan.TestPCANBus" name="test_api_version_low" time="0.006" /><testcase classname="test.test_pcan.TestPCANBus" name="test_api_version_read_fail" time="0.003" /><testcase classname="test.test_pcan.TestPCANBus" name="test_auto_reset_init_fault" time="0.004" /><testcase classname="test.test_pcan.TestPCANBus" name="test_bus_creation" time="0.005" /><testcase classname="test.test_pcan.TestPCANBus" name="test_bus_creation_auto_reset" time="0.005" /><testcase classname="test.test_pcan.TestPCANBus" name="test_bus_creation_fd_0_f_clock" time="0.005" /><testcase classname="test.test_pcan.TestPCANBus" name="test_bus_creation_fd_1_f_clock_mhz" time="0.005" /><testcase classname="test.test_pcan.TestPCANBus" name="test_bus_creation_state_error" time="0.004" /><testcase classname="test.test_pcan.TestPCANBus" name="test_constructor_bit_timing" time="0.005" /><testcase classname="test.test_pcan.TestPCANBus" name="test_constructor_bit_timing_fd" time="0.006" /><testcase classname="test.test_pcan.TestPCANBus" name="test_constructor_with_device_id_0" time="0.007" /><testcase classname="test.test_pcan.TestPCANBus" name="test_constructor_with_device_id_1" time="0.007" /><testcase classname="test.test_pcan.TestPCANBus" name="test_detect_available_configs" time="0.004" /><testcase classname="test.test_pcan.TestPCANBus" name="test_flash_0_on" time="0.005" /><testcase classname="test.test_pcan.TestPCANBus" name="test_flash_1_off" time="0.005" /><testcase classname="test.test_pcan.TestPCANBus" name="test_get_device_number_0_no_error" time="0.006" /><testcase classname="test.test_pcan.TestPCANBus" name="test_get_device_number_1_error" time="0.006" /><testcase classname="test.test_pcan.TestPCANBus" name="test_get_formatted_error_0_no_error" time="0.003" /><testcase classname="test.test_pcan.TestPCANBus" name="test_get_formatted_error_1_one_error" time="0.003" /><testcase classname="test.test_pcan.TestPCANBus" name="test_get_formatted_error_2_both_errors" time="0.003" /><testcase classname="test.test_pcan.TestPCANBus" name="test_issue1642" time="0.006" /><testcase classname="test.test_pcan.TestPCANBus" name="test_peak_fd_bus_constructor_regression" time="0.004" /><testcase classname="test.test_pcan.TestPCANBus" name="test_recv" time="0.003" /><testcase classname="test.test_pcan.TestPCANBus" name="test_recv_fd" time="0.003" /><testcase classname="test.test_pcan.TestPCANBus" name="test_recv_no_message" time="0.681" /><testcase classname="test.test_pcan.TestPCANBus" name="test_reset_0_no_error" time="0.004" /><testcase classname="test.test_pcan.TestPCANBus" name="test_reset_1_error" time="0.003" /><testcase classname="test.test_pcan.TestPCANBus" name="test_send" time="0.003" /><testcase classname="test.test_pcan.TestPCANBus" name="test_send_error" time="0.005" /><testcase classname="test.test_pcan.TestPCANBus" name="test_send_fd" time="0.003" /><testcase classname="test.test_pcan.TestPCANBus" name="test_send_type_0_standart" time="0.003" /><testcase classname="test.test_pcan.TestPCANBus" name="test_send_type_1_extended" time="0.004" /><testcase classname="test.test_pcan.TestPCANBus" name="test_send_type_2_remote" time="0.003" /><testcase classname="test.test_pcan.TestPCANBus" name="test_send_type_3_error" time="0.003" /><testcase classname="test.test_pcan.TestPCANBus" name="test_send_type_4_fd" time="0.003" /><testcase classname="test.test_pcan.TestPCANBus" name="test_send_type_5_bitrate_switch" time="0.004" /><testcase classname="test.test_pcan.TestPCANBus" name="test_send_type_6_error_state_indicator" time="0.003" /><testcase classname="test.test_pcan.TestPCANBus" name="test_set_device_number_0_no_error" time="0.003" /><testcase classname="test.test_pcan.TestPCANBus" name="test_set_device_number_1_error" time="0.003" /><testcase classname="test.test_pcan.TestPCANBus" name="test_shutdown" time="0.004" /><testcase classname="test.test_pcan.TestPCANBus" name="test_state_0_active" time="0.003" /><testcase classname="test.test_pcan.TestPCANBus" name="test_state_1_passive" time="0.003" /><testcase classname="test.test_pcan.TestPCANBus" name="test_state_constructor" time="0.004" /><testcase classname="test.test_pcan.TestPCANBus" name="test_status" time="0.004" /><testcase classname="test.test_pcan.TestPCANBus" name="test_status_is_ok_0_no_error" time="0.003" /><testcase classname="test.test_pcan.TestPCANBus" name="test_status_is_ok_1_error" time="0.003" /><testcase classname="test.test_pcan.TestPCANBus" name="test_status_string_0_valid" time="0.004" /><testcase classname="test.test_pcan.TestPCANBus" name="test_status_string_1_invalid" time="0.003" /><testcase classname="test.test_player.TestPlayerScriptModule" name="test_play_error_frame" time="0.011" /><testcase classname="test.test_player.TestPlayerScriptModule" name="test_play_skip_error_frame" time="0.011" /><testcase classname="test.test_player.TestPlayerScriptModule" name="test_play_virtual" time="0.009" /><testcase classname="test.test_player.TestPlayerScriptModule" name="test_play_virtual_exit" time="0.009" /><testcase classname="test.test_player.TestPlayerScriptModule" name="test_play_virtual_verbose" time="0.010" /><testcase classname="test.test_player.TestPlayerCompressedFile" name="test_play_error_frame" time="0.010" /><testcase classname="test.test_player.TestPlayerCompressedFile" name="test_play_skip_error_frame" time="0.010" /><testcase classname="test.test_player.TestPlayerCompressedFile" name="test_play_virtual" time="0.011" /><testcase classname="test.test_player.TestPlayerCompressedFile" name="test_play_virtual_exit" time="0.009" /><testcase classname="test.test_player.TestPlayerCompressedFile" name="test_play_virtual_verbose" time="0.010" /><testcase classname="test.test_robotell.robotellTestCase" name="test_partial_recv" time="2.005" /><testcase classname="test.test_robotell.robotellTestCase" name="test_protocol" time="0.002" /><testcase classname="test.test_robotell.robotellTestCase" name="test_recv_extended" time="0.004" /><testcase classname="test.test_robotell.robotellTestCase" name="test_recv_extended_remote" time="0.004" /><testcase classname="test.test_robotell.robotellTestCase" name="test_recv_standard" time="0.002" /><testcase classname="test.test_robotell.robotellTestCase" name="test_send_extended" time="0.003" /><testcase classname="test.test_robotell.robotellTestCase" name="test_send_extended_remote" time="0.002" /><testcase classname="test.test_robotell.robotellTestCase" name="test_send_standard" time="0.002" /><testcase classname="test.test_robotell.robotellTestCase" name="test_serial_number" time="0.003" /><testcase classname="test.test_robotell.robotellTestCase" name="test_set_auto_bus_management" time="0.003" /><testcase classname="test.test_robotell.robotellTestCase" name="test_set_auto_retransmit" time="0.003" /><testcase classname="test.test_robotell.robotellTestCase" name="test_set_bitrate" time="0.004" /><testcase classname="test.test_robotell.robotellTestCase" name="test_set_hw_filter" time="0.006" /><testcase classname="test.test_robotell.robotellTestCase" name="test_set_serial_rate" time="0.003" /><testcase classname="test.test_robotell.robotellTestCase" name="test_when_no_fileno" time="0.002" /><testcase classname="test.test_rotating_loggers.TestBaseRotatingLogger" name="test_import" time="0.001" /><testcase classname="test.test_rotating_loggers.TestBaseRotatingLogger" name="test_attributes" time="0.001" /><testcase classname="test.test_rotating_loggers.TestBaseRotatingLogger" name="test_get_new_writer" time="0.025" /><testcase classname="test.test_rotating_loggers.TestBaseRotatingLogger" name="test_rotation_filename" time="0.008" /><testcase classname="test.test_rotating_loggers.TestBaseRotatingLogger" name="test_rotate_without_rotator" time="0.006" /><testcase classname="test.test_rotating_loggers.TestBaseRotatingLogger" name="test_rotate_with_rotator" time="0.014" /><testcase classname="test.test_rotating_loggers.TestBaseRotatingLogger" name="test_stop" time="0.005" /><testcase classname="test.test_rotating_loggers.TestBaseRotatingLogger" name="test_on_message_received" time="0.006" /><testcase classname="test.test_rotating_loggers.TestBaseRotatingLogger" name="test_issue_1792" time="0.008" /><testcase classname="test.test_rotating_loggers.TestSizedRotatingLogger" name="test_import" time="0.001" /><testcase classname="test.test_rotating_loggers.TestSizedRotatingLogger" name="test_attributes" time="0.001" /><testcase classname="test.test_rotating_loggers.TestSizedRotatingLogger" name="test_create_instance" time="0.006" /><testcase classname="test.test_rotating_loggers.TestSizedRotatingLogger" name="test_should_rollover" time="0.006" /><testcase classname="test.test_rotating_loggers.TestSizedRotatingLogger" name="test_logfile_size" time="0.051" /><testcase classname="test.test_rotating_loggers.TestSizedRotatingLogger" name="test_logfile_size_context_manager" time="0.041" /><testcase classname="test.test_scripts.TestLoggerScript" name="test_do_commands_exist" time="1.732" /><testcase classname="test.test_scripts.TestLoggerScript" name="test_does_not_crash" time="0.003" /><testcase classname="test.test_scripts.TestPlayerScript" name="test_do_commands_exist" time="1.697" /><testcase classname="test.test_scripts.TestPlayerScript" name="test_does_not_crash" time="0.006" /><testcase classname="test.test_scripts.TestBridgeScript" name="test_do_commands_exist" time="1.534" /><testcase classname="test.test_scripts.TestBridgeScript" name="test_does_not_crash" time="0.003" /><testcase classname="test.test_scripts.TestLogconvertScript" name="test_do_commands_exist" time="1.561" /><testcase classname="test.test_scripts.TestLogconvertScript" name="test_does_not_crash" time="0.004" /><testcase classname="test.test_slcan.slcanTestCase" name="test_partial_recv" time="0.022" /><testcase classname="test.test_slcan.slcanTestCase" name="test_recv_extended" time="0.002" /><testcase classname="test.test_slcan.slcanTestCase" name="test_recv_extended_remote" time="0.001" /><testcase classname="test.test_slcan.slcanTestCase" name="test_recv_fd" time="0.001" /><testcase classname="test.test_slcan.slcanTestCase" name="test_recv_fd_brs" time="0.001" /><testcase classname="test.test_slcan.slcanTestCase" name="test_recv_fd_brs_extended" time="0.001" /><testcase classname="test.test_slcan.slcanTestCase" name="test_recv_fd_extended" time="0.001" /><testcase classname="test.test_slcan.slcanTestCase" name="test_recv_standard" time="0.001" /><testcase classname="test.test_slcan.slcanTestCase" name="test_recv_standard_remote" time="0.001" /><testcase classname="test.test_slcan.slcanTestCase" name="test_send_extended" time="0.001" /><testcase classname="test.test_slcan.slcanTestCase" name="test_send_extended_remote" time="0.001" /><testcase classname="test.test_slcan.slcanTestCase" name="test_send_fd" time="0.001" /><testcase classname="test.test_slcan.slcanTestCase" name="test_send_fd_brs" time="0.001" /><testcase classname="test.test_slcan.slcanTestCase" name="test_send_fd_brs_extended" time="0.001" /><testcase classname="test.test_slcan.slcanTestCase" name="test_send_fd_extended" time="0.001" /><testcase classname="test.test_slcan.slcanTestCase" name="test_send_standard" time="0.001" /><testcase classname="test.test_slcan.slcanTestCase" name="test_send_standard_remote" time="0.001" /><testcase classname="test.test_slcan.slcanTestCase" name="test_serial_number" time="0.001" /><testcase classname="test.test_slcan.slcanTestCase" name="test_version" time="0.001" /><testcase classname="test.test_socketcan.SocketCANTest" name="test_bcm_header_factory_32_bit_sizeof_long_4_alignof_long_4" time="0.002" /><testcase classname="test.test_socketcan.SocketCANTest" name="test_bcm_header_factory_32_bit_sizeof_long_4_alignof_long_long_8" time="0.002" /><testcase classname="test.test_socketcan.SocketCANTest" name="test_bcm_header_factory_64_bit_sizeof_long_8_alignof_long_8" time="0.001" /><testcase classname="test.test_socketcan.SocketCANTest" name="test_build_bcm_header" time="0.001" /><testcase classname="test.test_socketcan.SocketCANTest" name="test_build_bcm_transmit_header_initial_period_0" time="0.001" /><testcase classname="test.test_socketcan.SocketCANTest" name="test_build_bcm_transmit_header_initial_period_1_24" time="0.001" /><testcase classname="test.test_socketcan.SocketCANTest" name="test_build_bcm_tx_delete_header" time="0.001" /><testcase classname="test.test_socketcan.SocketCANTest" name="test_build_bcm_update_header" time="0.001" /><testcase classname="test.test_socketcan.SocketCANTest" name="test_bus_creation_can" time="0.001"><skipped type="pytest.skip" message="Only run when vcan0 is available">/home/claude/run/ws/python-can/src/test/test_socketcan.py:364: Only run when vcan0 is available</skipped></testcase><testcase classname="test.test_socketcan.SocketCANTest" name="test_bus_creation_can_fd" time="0.001"><skipped type="pytest.skip" message="Only run when vcan0 is available">/home/claude/run/ws/python-can/src/test/test_socketcan.py:369: Only run when vcan0 is available</skipped></testcase><testcase classname="test.test_socketcan.SocketCANTest" name="test_pypy_socketcan_support" time="0.001"><skipped type="pytest.skip" message="Only test when run on Linux with PyPy">/home/claude/run/ws/python-can/src/test/test_socketcan.py:374: Only test when run on Linux with PyPy</skipped></testcase><testcase classname="test.test_socketcan_helpers.TestSocketCanHelpers" name="test_error_code_to_str" time="0.001" /><testcase classname="test.test_socketcan_helpers.TestSocketCanHelpers" name="test_find_available_interfaces" time="0.001"><skipped type="pytest.skip" message="socketcan is only available on Linux">/home/claude/run/ws/python-can/src/test/test_socketcan_helpers.py:31: socketcan is only available on Linux</skipped></testcase><testcase classname="test.test_socketcan_helpers.TestSocketCanHelpers" name="test_find_available_interfaces_exception" time="0.003" /><testcase classname="test.test_socketcan_helpers.TestSocketCanHelpers" name="test_find_available_interfaces_w_patch" time="0.001" /><testcase classname="test.test_socketcan_loopback.LocalLoopbackSocketCan" name="test_sending_message_with_loopback_enabled" time="0.001"><skipped type="pytest.skip" message="skip testing of socketcan">/home/claude/run/ws/python-can/src/test/test_socketcan_loopback.py:36: skip testing of socketcan</skipped></testcase><testcase classname="test.test_socketcan_loopback.LocalLoopbackSocketCan" name="test_sending_message_without_loopback_enabled" time="0.001"><skipped type="pytest.skip" message="skip testing of socketcan">/home/claude/run/ws/python-can/src/test/test_socketcan_loopback.py:55: skip testing of socketcan</skipped></testcase><testcase classname="test.test_socketcand.TestConvertAsciiMessageToCanMessage" name="test_invalid_message" time="0.001" /><testcase classname="test.test_socketcand.TestConvertAsciiMessageToCanMessage" name="test_missing_ending_character" time="0.001" /><testcase classname="test.test_socketcand.TestConvertAsciiMessageToCanMessage" name="test_valid_error_message" time="0.001" /><testcase classname="test.test_socketcand.TestConvertAsciiMessageToCanMessage" name="test_valid_frame_message" time="0.001" /><testcase classname="test.test_systec.SystecTest" name="test_bus_bitrate" time="0.003" /><testcase classname="test.test_systec.SystecTest" name="test_bus_channel" time="0.003" /><testcase classname="test.test_systec.SystecTest" name="test_bus_creation" time="0.002" /><testcase classname="test.test_systec.SystecTest" name="test_bus_custom_bitrate" time="0.002" /><testcase classname="test.test_systec.SystecTest" name="test_bus_defaults" time="0.002" /><testcase classname="test.test_systec.SystecTest" name="test_bus_passive_state" time="0.002" /><testcase classname="test.test_systec.SystecTest" name="test_bus_shutdown" time="0.002" /><testcase classname="test.test_systec.SystecTest" name="test_filter_setup" time="0.002" /><testcase classname="test.test_systec.SystecTest" name="test_flush_tx_buffer" time="0.002" /><testcase classname="test.test_systec.SystecTest" name="test_receive_own_messages" time="0.002" /><testcase classname="test.test_systec.SystecTest" name="test_recv_extended" time="0.003" /><testcase classname="test.test_systec.SystecTest" name="test_recv_no_message" time="0.502" /><testcase classname="test.test_systec.SystecTest" name="test_recv_standard" time="0.003" /><testcase classname="test.test_systec.SystecTest" name="test_rx_buffer_entries" time="0.003" /><testcase classname="test.test_systec.SystecTest" name="test_send_extended" time="0.002" /><testcase classname="test.test_systec.SystecTest" name="test_send_standard" time="0.002" /><testcase classname="test.test_systec.SystecTest" name="test_tx_buffer_entries" time="0.002" /><testcase classname="test.test_util.RenameKwargsTest" name="test_obsolete" time="0.002" /><testcase classname="test.test_util.RenameKwargsTest" name="test_rename" time="0.002" /><testcase classname="test.test_util.RenameKwargsTest" name="test_rename_and_obsolete" time="0.001" /><testcase classname="test.test_util.RenameKwargsTest" name="test_with_new_and_alias_present" time="0.001" /><testcase classname="test.test_util.DeprecatedArgsAliasTest" name="test_decorator" time="0.001" /><testcase classname="test.test_util.TestBusConfig" name="test_bit_timing_cfg" time="0.001" /><testcase classname="test.test_util.TestBusConfig" name="test_bit_timing_fd_cfg" time="0.001" /><testcase classname="test.test_util.TestBusConfig" name="test_port_datatype" time="0.001" /><testcase classname="test.test_util.TestBusConfig" name="test_state_with_enum" time="0.001" /><testcase classname="test.test_util.TestBusConfig" name="test_state_with_str" time="0.001" /><testcase classname="test.test_util.TestBusConfig" name="test_timing_can_use_int" time="0.001" /><testcase classname="test.test_util.TestChannel2Int" name="test_channel2int" time="0.001" /><testcase classname="test.test_util.TestCheckAdjustTimingClock" name="test_adjust_timing" time="0.001" /><testcase classname="test.test_util.TestCheckAdjustTimingClock" name="test_adjust_timing_fd" time="0.003" /><testcase classname="test.test_util.TestCastFromString" name="test_cast_from_string" time="0.001" /><testcase classname="test.test_vector" name="test_listen_only_mocked" time="0.003" /><testcase classname="test.test_vector" name="test_listen_only" time="0.000"><skipped type="pytest.skip" message="Vector XL API is unavailable">/home/claude/run/ws/python-can/src/test/test_vector.py:94: Vector XL API is unavailable</skipped></testcase><testcase classname="test.test_vector" name="test_bus_creation_mocked" time="0.002" /><testcase classname="test.test_vector" name="test_bus_creation" time="0.000"><skipped type="pytest.skip" message="Vector XL API is unavailable">/home/claude/run/ws/python-can/src/test/test_vector.py:137: Vector XL API is unavailable</skipped></testcase><testcase classname="test.test_vector" name="test_bus_creation_channel_index" time="0.000"><skipped type="pytest.skip" message="Vector XL API is unavailable">/home/claude/run/ws/python-can/src/test/test_vector.py:160: Vector XL API is unavailable</skipped></testcase><testcase classname="test.test_vector" name="test_bus_creation_multiple_channels" time="0.000"><skipped type="pytest.skip" message="Vector XL API is unavailable">/home/claude/run/ws/python-can/src/test/test_vector.py:176: Vector XL API is unavailable</skipped></testcase><testcase classname="test.test_vector" name="test_bus_creation_bitrate_mocked" time="0.002" /><testcase classname="test.test_vector" name="test_bus_creation_bitrate" time="0.000"><skipped type="pytest.skip" message="Vector XL API is unavailable">/home/claude/run/ws/python-can/src/test/test_vector.py:223: Vector XL API is unavailable</skipped></testcase><testcase classname="test.test_vector" name="test_bus_creation_fd_mocked" time="0.003" /><testcase classname="test.test_vector" name="test_bus_creation_fd" time="0.000"><skipped type="pytest.skip" message="Vector XL API is unavailable">/home/claude/run/ws/python-can/src/test/test_vector.py:261: Vector XL API is unavailable</skipped></testcase><testcase classname="test.test_vector" name="test_bus_creation_fd_bitrate_timings_mocked" time="0.004" /><testcase classname="test.test_vector" name="test_bus_creation_fd_bitrate_timings" time="0.000"><skipped type="pytest.skip" message="Vector XL API is unavailable">/home/claude/run/ws/python-can/src/test/test_vector.py:329: Vector XL API is unavailable</skipped></testcase><testcase classname="test.test_vector" name="test_bus_creation_timing_8mhz_mocked" time="0.002" /><testcase classname="test.test_vector" name="test_bus_creation_timing_16mhz_mocked" time="0.003" /><testcase classname="test.test_vector" name="test_bus_creation_timing" time="0.000"><skipped type="pytest.skip" message="Vector XL API is unavailable">/home/claude/run/ws/python-can/src/test/test_vector.py:426: Vector XL API is unavailable</skipped></testcase><testcase classname="test.test_vector" name="test_bus_creation_timingfd_mocked" time="0.003" /><testcase classname="test.test_vector" name="test_bus_creation_timingfd" time="0.000"><skipped type="pytest.skip" message="Vector XL API is unavailable">/home/claude/run/ws/python-can/src/test/test_vector.py:505: Vector XL API is unavailable</skipped></testcase><testcase classname="test.test_vector" name="test_send_mocked" time="0.003" /><testcase classname="test.test_vector" name="test_send_fd_mocked" time="0.003" /><testcase classname="test.test_vector" name="test_receive_mocked" time="0.002" /><testcase classname="test.test_vector" name="test_receive_fd_mocked" time="0.003" /><testcase classname="test.test_vector" name="test_send_and_receive" time="0.000"><skipped type="pytest.skip" message="Vector XL API is unavailable">/home/claude/run/ws/python-can/src/test/test_vector.py:586: Vector XL API is unavailable</skipped></testcase><testcase classname="test.test_vector" name="test_send_and_receive_fd" time="0.000"><skipped type="pytest.skip" message="Vector XL API is unavailable">/home/claude/run/ws/python-can/src/test/test_vector.py:610: Vector XL API is unavailable</skipped></testcase><testcase classname="test.test_vector" name="test_receive_non_msg_event_mocked" time="0.055" /><testcase classname="test.test_vector" name="test_receive_non_msg_event" time="0.001"><skipped type="pytest.skip" message="Vector XL API is unavailable">/home/claude/run/ws/python-can/src/test/test_vector.py:658: Vector XL API is unavailable</skipped></testcase><testcase classname="test.test_vector" name="test_receive_fd_non_msg_event_mocked" time="0.055" /><testcase classname="test.test_vector" name="test_receive_fd_non_msg_event" time="0.000"><skipped type="pytest.skip" message="Vector XL API is unavailable">/home/claude/run/ws/python-can/src/test/test_vector.py:682: Vector XL API is unavailable</skipped></testcase><testcase classname="test.test_vector" name="test_flush_tx_buffer_mocked" time="0.003" /><testcase classname="test.test_vector" name="test_flush_tx_buffer_fd_mocked" time="0.004" /><testcase classname="test.test_vector" name="test_flush_tx_buffer" time="0.000"><skipped type="pytest.skip" message="Vector XL API is unavailable">/home/claude/run/ws/python-can/src/test/test_vector.py:731: Vector XL API is unavailable</skipped></testcase><testcase classname="test.test_vector" name="test_shutdown_mocked" time="0.002" /><testcase classname="test.test_vector" name="test_shutdown" time="0.000"><skipped type="pytest.skip" message="Vector XL API is unavailable">/home/claude/run/ws/python-can/src/test/test_vector.py:746: Vector XL API is unavailable</skipped></testcase><testcase classname="test.test_vector" name="test_reset_mocked" time="0.002" /><testcase classname="test.test_vector" name="test_reset" time="0.000"><skipped type="pytest.skip" message="Vector XL API is unavailable">/home/claude/run/ws/python-can/src/test/test_vector.py:769: Vector XL API is unavailable</skipped></testcase><testcase classname="test.test_vector" name="test_popup_hw_cfg_mocked" time="0.001" /><testcase classname="test.test_vector" name="test_popup_hw_cfg" time="0.000"><skipped type="pytest.skip" message="Vector XL API is unavailable">/home/claude/run/ws/python-can/src/test/test_vector.py:787: Vector XL API is unavailable</skipped></testcase><testcase classname="test.test_vector" name="test_get_application_config_mocked" time="0.001" /><testcase classname="test.test_vector" name="test_set_application_config_mocked" time="0.002" /><testcase classname="test.test_vector" name="test_set_and_get_application_config" time="0.000"><skipped type="pytest.skip" message="Vector XL API is unavailable">/home/claude/run/ws/python-can/src/test/test_vector.py:811: Vector XL API is unavailable</skipped></testcase><testcase classname="test.test_vector" name="test_set_timer_mocked" time="0.002" /><testcase classname="test.test_vector" name="test_set_timer" time="0.000"><skipped type="pytest.skip" message="Vector XL API is unavailable">/home/claude/run/ws/python-can/src/test/test_vector.py:839: Vector XL API is unavailable</skipped></testcase><testcase classname="test.test_vector" name="test_called_without_testing_argument" time="0.001" /><testcase classname="test.test_vector" name="test_vector_error_pickle" time="0.001" /><testcase classname="test.test_vector" name="test_vector_subtype_error_from_generic" time="0.001" /><testcase classname="test.test_vector" name="test_iterate_channel_index" time="0.001" /><testcase classname="test.test_vector" name="test_get_channel_configs" time="0.001" /><testcase classname="test.test_vector" name="test_detect_available_configs" time="0.001" /><testcase classname="test.test_vector" name="test_winapi_availability" time="0.000"><skipped type="pytest.skip" message="Windows specific test">/home/claude/run/ws/python-can/src/test/test_vector.py:948: Windows specific test</skipped></testcase><testcase classname="test.test_vector" name="test_vector_channel_config_attributes" time="0.001" /><testcase classname="test.test_vector" name="test_vector_bus_params_attributes" time="0.001" /><testcase classname="test.test_vector" name="test_vector_can_params_attributes" time="0.001" /><testcase classname="test.test_vector" name="test_vector_canfd_params_attributes" time="0.001" /><testcase classname="test.test_viewer.CanViewerTest" name="test_pack_unpack" time="0.245" /><testcase classname="test.test_viewer.CanViewerTest" name="test_parse_args" time="0.260" /><testcase classname="test.test_viewer.CanViewerTest" name="test_receive" time="0.346" /><testcase classname="test.test_viewer.CanViewerTest" name="test_send" time="0.382" /><testcase classname="test.zero_dlc_test.ZeroDLCTest" name="test_recv_non_zero_dlc" time="0.003" /><testcase classname="test.zero_dlc_test.ZeroDLCTest" name="test_recv_none" time="0.002" /><testcase classname="test.zero_dlc_test.ZeroDLCTest" name="test_recv_zero_dlc" time="0.002" /></testsuite></testsuites>
