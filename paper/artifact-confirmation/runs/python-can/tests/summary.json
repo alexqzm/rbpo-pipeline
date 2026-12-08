@@ -1,0 +1,26 @@
+{
+  "tests": 603,
+  "failures": 14,
+  "errors": 0,
+  "skipped": 99,
+  "failed": [
+    "test.back2back_test.BasicTestUdpMulticastBusIPv6::test_dlc_less_than_eight",
+    "test.back2back_test.BasicTestUdpMulticastBusIPv6::test_extended_message",
+    "test.back2back_test.BasicTestUdpMulticastBusIPv6::test_fd_message",
+    "test.back2back_test.BasicTestUdpMulticastBusIPv6::test_fd_message_with_brs",
+    "test.back2back_test.BasicTestUdpMulticastBusIPv6::test_fileno",
+    "test.back2back_test.BasicTestUdpMulticastBusIPv6::test_multiple_shutdown",
+    "test.back2back_test.BasicTestUdpMulticastBusIPv6::test_no_message",
+    "test.back2back_test.BasicTestUdpMulticastBusIPv6::test_remote_message",
+    "test.back2back_test.BasicTestUdpMulticastBusIPv6::test_send_periodic_duration",
+    "test.back2back_test.BasicTestUdpMulticastBusIPv6::test_standard_message",
+    "test.back2back_test.BasicTestUdpMulticastBusIPv6::test_sub_second_timestamp_resolution",
+    "test.back2back_test.BasicTestUdpMulticastBusIPv6::test_timestamp",
+    "test.back2back_test.BasicTestUdpMulticastBusIPv6::test_timestamp_is_absolute",
+    "test.back2back_test.BasicTestUdpMulticastBusIPv6::test_unique_message_instances"
+  ],
+  "timestamps": [
+    "2026-12-07T22:54:42.144419+03:00"
+  ],
+  "exit_code": 1
+}

@@ -1,0 +1,45 @@
+{
+  "role": "build",
+  "command": "python -m pip install build==1.6.1 && python -m build --outdir dist .",
+  "project_dir": "/home/claude/run/ws/canopen/src",
+  "dist": "dist",
+  "head": "317fd3d61513b33ddb1aaf8a3ea2c23384a275ee",
+  "source_date_epoch": "1754391972",
+  "started": "2026-12-07T19:51:55Z",
+  "finished": "2026-12-07T19:52:00Z",
+  "duration_s": 4.8,
+  "exit_code": 0,
+  "log_sha256": "3e11fa3d634be37f7a45708064ed08916e14b4a37579da93d4d8e2b42575bc00",
+  "outputs": [
+    {
+      "path": "canopen-2.4.1-py3-none-any.whl",
+      "sha256": "d0b0a6afb3d6a1e99c8371bd1d5211e6a4841bb9143cc10aa311ba787ac9b797",
+      "size": 67058
+    },
+    {
+      "path": "canopen-2.4.1.tar.gz",
+      "sha256": "0636cbf02999d8c9ca6ff2aa11c02dbd3250136bf125bb31f1c31501f7141f61",
+      "size": 112336
+    }
+  ],
+  "runner": {
+    "RUNNER_NAME": "",
+    "RUNNER_OS": "",
+    "RUNNER_ARCH": "",
+    "RUNNER_ENVIRONMENT": "",
+    "ImageOS": "",
+    "ImageVersion": ""
+  },
+  "run": {
+    "GITHUB_REPOSITORY": "christiansandberg/canopen",
+    "GITHUB_SHA": "",
+    "GITHUB_REF": "refs/tags/v2.4.1",
+    "GITHUB_RUN_ID": "",
+    "GITHUB_RUN_ATTEMPT": "",
+    "GITHUB_WORKFLOW_REF": "",
+    "GITHUB_JOB": "",
+    "GITHUB_EVENT_NAME": "push",
+    "GITHUB_ACTOR": "",
+    "GITHUB_SERVER_URL": ""
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "sast": {
+    "fail_on": "error",
+    "accepted": [],
+    "false_positive": 0,
+    "blocking": [
+      {
+        "rule": "semgrep-rules.python.lang.security.use-defused-xml",
+        "level": "error",
+        "path": "canopen/objectdictionary/epf.py",
+        "line": 2,
+        "verdict": "untriaged",
+        "reason": "",
+        "expired_decisions": [],
+        "blocking": true
+      },
+      {
+        "rule": "semgrep-rules.python.lang.security.use-defused-xml-parse",
+        "level": "error",
+        "path": "canopen/objectdictionary/epf.py",
+        "line": 39,
+        "verdict": "untriaged",
+        "reason": "",
+        "expired_decisions": [],
+        "blocking": true
+      }
+    ],
+    "below_threshold": {}
+  },
+  "tests": {
+    "failed": [],
+    "skipped": 1
+  },
+  "expired_decisions": []
+}

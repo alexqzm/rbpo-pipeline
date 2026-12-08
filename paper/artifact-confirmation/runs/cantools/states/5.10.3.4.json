@@ -1,0 +1,22 @@
+{
+  "artifact": "5.10.3.4",
+  "state": "F",
+  "files": [
+    "sast/semgrep.triaged.sarif",
+    "sast/semgrep.sarif"
+  ],
+  "summary": {
+    "results": 6,
+    "by_level": {
+      "warning": 2,
+      "error": 4
+    },
+    "by_verdict": {
+      "untriaged": 6
+    },
+    "blocking": 4,
+    "fail_on": "error"
+  },
+  "note": "срабатываний не ниже уровня «error» без решения или подтверждённых: 4; нужна разметка в файле решений или исправление",
+  "producer": "semgrep"
+}

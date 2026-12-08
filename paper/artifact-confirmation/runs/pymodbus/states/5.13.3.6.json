@@ -1,0 +1,15 @@
+{
+  "artifact": "5.13.3.6",
+  "state": "F",
+  "files": [
+    "verify/repro.json",
+    "build/SHA256SUMS",
+    "rebuild/SHA256SUMS"
+  ],
+  "summary": {
+    "outputs": 2,
+    "differ": 1
+  },
+  "note": "повторная сборка дала другие результаты: pymodbus-3.16.3.tar.gz",
+  "producer": "rbpo-pipeline"
+}

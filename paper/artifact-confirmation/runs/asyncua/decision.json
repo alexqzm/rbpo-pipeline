@@ -1,0 +1,9 @@
+{
+  "decision": "fail",
+  "reasons": [
+    "5.10.3.4: срабатываний не ниже уровня «error» без решения или подтверждённых: 25; нужна разметка в файле решений или исправление",
+    "5.18.3.2: тестов 1241, не прошли 2: tests.test_xml::test_xml_import_companion_specifications[client], tests.test_xml::test_xml_import_companion_specifications[server]",
+    "5.20.3.2: неустранённых ошибок без решения о влиянии на безопасность: 27",
+    "найдены секреты: 13"
+  ]
+}

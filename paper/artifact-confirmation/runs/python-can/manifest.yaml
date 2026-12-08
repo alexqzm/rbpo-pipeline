@@ -1,0 +1,102 @@
+# Манифест свидетельств РБПО, сформирован rbpo-pipeline; проверка: rbpo-evidence check manifest.yaml
+schema: rbpo-evidence/manifest/v1
+project: hardbyte/python-can v4.6.1
+standard: ГОСТ Р 56939-2024
+source:
+  generator: rbpo-pipeline 0.1.0
+  repository: hardbyte/python-can
+  commit: ''
+  ref: refs/tags/v4.6.1
+  run: ''
+scope:
+  exclude: []
+artifacts:
+  5.4.3.3:
+    state: P
+    evidence: git
+    note: 'выпуск: предыдущий тег..текущий тег; коммитов 2, изменённых файлов 4 в репозитории (ПО 2, документация 2)'
+    ref: source/changes.json
+    sha256: 2a9528580b20a67aaa29a42b398610ba5ef636dd4369933c456f20c5a4d647a0
+  5.10.3.2:
+    state: F
+    evidence: rbpo-pipeline
+    note: 'языки без статического анализа: Bash'
+    ref: sast/tools.json
+    sha256: 02349b5e44ee52ae89da26689814479397d6c0931e282493c70df99d6153d716
+  5.10.3.3:
+    state: P
+    evidence: semgrep
+    note: набор правил «semgrep-rules 8eb1ac1, правила */security/ (python, c, bash, javascript, typescript, dockerfile)», правил 464, порог «error»
+    ref: sast/config.json
+    sha256: d1891d416fdecc0ed2996d5ffbca79e3ea89d6bec8178537d80eeba71b71f22c
+  5.10.3.4:
+    state: F
+    evidence: semgrep
+    note: 'срабатываний не ниже уровня «error» без решения или подтверждённых: 6; нужна разметка в файле решений или исправление'
+    ref: sast/semgrep.triaged.sarif
+    sha256: 729f1b5e6742124fa694cba77b88a11ff7206ae91f8c4cbc33c264928e3b3a60
+  5.12.3.2:
+    state: P
+    evidence: rbpo-pipeline
+    note: 'Ubuntu 24.04.5 LTS, Python 3.13.18; версии инструментов совпадают с закреплёнными; не запускались: clamav, grype'
+    ref: env/environment.json
+    sha256: 5817b416cfea5205a3f5cf98d1ee5068efac631d1e8d36a410a713d8f43675d2
+  5.13.3.4:
+    state: P
+    evidence: rbpo-pipeline
+    note: 'журнал сборки и сведения о ней: команда, время, код завершения 0, SHA-256 журнала и 2 результатов; целостность журнала защищена аттестацией комплекта свидетельств'
+    ref: build/build.log
+    sha256: 4935dd26d88bf229f4802c13707d6e856a1048bfe6728c8df3d7c7c8cf83497b
+  5.13.3.5:
+    state: N
+    evidence: rbpo-pipeline
+    note: шаг конвейера не выполнялся
+  5.13.3.6:
+    state: F
+    evidence: rbpo-pipeline
+    note: 'повторная сборка дала другие результаты: python_can-4.6.1.tar.gz'
+    ref: verify/repro.json
+    sha256: 180eccef119c61e33bf65993f18a7c433f7e03dbe28aeacc18ac9ef7658715c7
+  5.14.3.3:
+    state: P
+    evidence: git
+    note: 'коммит 702ec3eb7953, дерево 81207d8f2845; подписи: проверено 0, без подписи 0, не проверяется 2, недействительно 0 (политика report)'
+    ref: source/integrity.json
+    sha256: 50734f42ee723e0b135e9d18d691ad6b5c1b9626175db198e04ea3bf00025311
+  5.16.3.2:
+    state: P
+    evidence: syft
+    note: 'компонентов с указанием версии и источника (purl): 7'
+    ref: sca/sbom.cdx.json
+    sha256: 549af9161e88d61fe2b84cec647a0e1a8a7db4eab852fb80f5f15710117b0be5
+  5.16.3.4:
+    state: N
+    evidence: grype
+    note: анализ известных уязвимостей не выполнялся
+  5.17.3.5:
+    state: N
+    evidence: rbpo-pipeline
+    note: шаг конвейера не выполнялся
+  5.18.3.2:
+    state: F
+    evidence: junit
+    note: 'тестов 603, не прошли 14: test.back2back_test.BasicTestUdpMulticastBusIPv6::test_dlc_less_than_eight, test.back2back_test.BasicTestUdpMulticastBusIPv6::test_extended_message, test.back2back_test.BasicTestUdpMulticastBusIPv6::test_fd_message,
+      test.back2back_test.BasicTestUdpMulticastBusIPv6::test_fd_message_with_brs, test.back2back_test.BasicTestUdpMulticastBusIPv6::test_fileno'
+    ref: tests/junit.xml
+    sha256: ec8dab3bc3e5a22156614c9852af1addc6a817e6f5e2c0a54747d56b986a12be
+  5.18.3.3:
+    state: P
+    evidence: junit
+    note: 'журнал: время запуска, результат и длительность каждого теста (JUnit) и вывод запуска'
+    ref: tests/junit.xml
+    sha256: ec8dab3bc3e5a22156614c9852af1addc6a817e6f5e2c0a54747d56b986a12be
+  5.20.3.2:
+    state: F
+    evidence: rbpo-pipeline
+    note: 'неустранённых ошибок без решения о влиянии на безопасность: 20'
+    ref: release/unresolved.json
+    sha256: 094be064653c20e8b21f30ebcba63a89c37879fe8ae83ad7a571640a6a778fc0
+  5.20.3.4:
+    state: N
+    evidence: gh
+    note: 'проверка аттестаций не выполнялась: аттестации происхождения создаются только в GitHub Actions'

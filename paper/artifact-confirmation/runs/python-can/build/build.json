@@ -1,0 +1,45 @@
+{
+  "role": "build",
+  "command": "python -m pip install build==1.6.1 && python -m build --outdir dist .",
+  "project_dir": "/home/claude/run/ws/python-can/src",
+  "dist": "dist",
+  "head": "702ec3eb79530b9242a1167c049cfe2cfec235e5",
+  "source_date_epoch": "1754983921",
+  "started": "2026-12-07T19:56:05Z",
+  "finished": "2026-12-07T19:56:10Z",
+  "duration_s": 4.9,
+  "exit_code": 0,
+  "log_sha256": "4935dd26d88bf229f4802c13707d6e856a1048bfe6728c8df3d7c7c8cf83497b",
+  "outputs": [
+    {
+      "path": "python_can-4.6.1-py3-none-any.whl",
+      "sha256": "998807f384f456ae455a7636552cdeb2e5e57dcac0ea4782e531e41d92500070",
+      "size": 276413
+    },
+    {
+      "path": "python_can-4.6.1.tar.gz",
+      "sha256": "4354fba6233ccb6c749555ebf9c501ef8cdcd35d1f79c612e846b8c212763d53",
+      "size": 1207809
+    }
+  ],
+  "runner": {
+    "RUNNER_NAME": "",
+    "RUNNER_OS": "",
+    "RUNNER_ARCH": "",
+    "RUNNER_ENVIRONMENT": "",
+    "ImageOS": "",
+    "ImageVersion": ""
+  },
+  "run": {
+    "GITHUB_REPOSITORY": "hardbyte/python-can",
+    "GITHUB_SHA": "",
+    "GITHUB_REF": "refs/tags/v4.6.1",
+    "GITHUB_RUN_ID": "",
+    "GITHUB_RUN_ATTEMPT": "",
+    "GITHUB_WORKFLOW_REF": "",
+    "GITHUB_JOB": "",
+    "GITHUB_EVENT_NAME": "push",
+    "GITHUB_ACTOR": "",
+    "GITHUB_SERVER_URL": ""
+  }
+}

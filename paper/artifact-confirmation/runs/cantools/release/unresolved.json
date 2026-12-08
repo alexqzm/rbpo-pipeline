@@ -1,0 +1,57 @@
+{
+  "sast": {
+    "fail_on": "error",
+    "accepted": [],
+    "false_positive": 0,
+    "blocking": [
+      {
+        "rule": "semgrep-rules.python.lang.security.use-defused-xml",
+        "level": "error",
+        "path": "src/cantools/database/can/formats/arxml/__init__.py",
+        "line": 7,
+        "verdict": "untriaged",
+        "reason": "",
+        "expired_decisions": [],
+        "blocking": true
+      },
+      {
+        "rule": "semgrep-rules.python.lang.security.use-defused-xml",
+        "level": "error",
+        "path": "src/cantools/database/can/formats/kcd.py",
+        "line": 5,
+        "verdict": "untriaged",
+        "reason": "",
+        "expired_decisions": [],
+        "blocking": true
+      },
+      {
+        "rule": "semgrep-rules.python.lang.security.use-defused-xml",
+        "level": "error",
+        "path": "src/cantools/database/can/formats/kcd.py",
+        "line": 6,
+        "verdict": "untriaged",
+        "reason": "",
+        "expired_decisions": [],
+        "blocking": true
+      },
+      {
+        "rule": "semgrep-rules.python.lang.security.use-defused-xml",
+        "level": "error",
+        "path": "src/cantools/database/diagnostics/formats/cdd.py",
+        "line": 4,
+        "verdict": "untriaged",
+        "reason": "",
+        "expired_decisions": [],
+        "blocking": true
+      }
+    ],
+    "below_threshold": {
+      "warning": 2
+    }
+  },
+  "tests": {
+    "failed": [],
+    "skipped": 0
+  },
+  "expired_decisions": []
+}

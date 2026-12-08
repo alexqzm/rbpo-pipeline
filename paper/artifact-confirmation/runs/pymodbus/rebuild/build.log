@@ -1,0 +1,676 @@
+# rbpo-pipeline build-run (rebuild) 2026-12-07T20:00:13Z
+# command: python -m pip install build==1.6.1 && python -m build --outdir dist .
+# SOURCE_DATE_EPOCH=1796419145
+Collecting build==1.6.1
+  Using cached build-1.6.1-py3-none-any.whl.metadata (5.6 kB)
+Collecting packaging>=24.0 (from build==1.6.1)
+  Using cached packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Collecting pyproject_hooks (from build==1.6.1)
+  Using cached pyproject_hooks-1.3.3-py3-none-any.whl.metadata (1.3 kB)
+Using cached build-1.6.1-py3-none-any.whl (31 kB)
+Using cached packaging-26.4-py3-none-any.whl (140 kB)
+Using cached pyproject_hooks-1.3.3-py3-none-any.whl (10 kB)
+Installing collected packages: pyproject_hooks, packaging, build
+
+Successfully installed build-1.6.1 packaging-26.4 pyproject_hooks-1.3.3
+* Creating isolated environment: venv+pip...
+* Installing packages in isolated environment:
+  - setuptools>=68.2.2
+* Getting build dependencies for sdist...
+Command option egg_info.tag_svn_revision is not defined
+Command option upload_docs.upload_dir is not defined
+running egg_info
+creating pymodbus.egg-info
+writing pymodbus.egg-info/PKG-INFO
+writing dependency_links to pymodbus.egg-info/dependency_links.txt
+writing entry points to pymodbus.egg-info/entry_points.txt
+writing requirements to pymodbus.egg-info/requires.txt
+writing top-level names to pymodbus.egg-info/top_level.txt
+writing manifest file 'pymodbus.egg-info/SOURCES.txt'
+reading manifest file 'pymodbus.egg-info/SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+adding license file 'LICENSE'
+adding license file 'AUTHORS.rst'
+writing manifest file 'pymodbus.egg-info/SOURCES.txt'
+WARNING `[tool.distutils]` in `pyproject.toml` is still *experimental* and likely to change in future releases.
+WARNING `project.license` as a TOML table is deprecated
+!!
+
+        ********************************************************************************
+        Please use a simple string containing a SPDX expression for `project.license`. You can also use `project.license-files`. (Both options available on setuptools>=77.0.0).
+
+        By 2027-Feb-18, you need to update your project and remove deprecated calls
+        or your builds will no longer be supported.
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+WARNING License classifiers are deprecated.
+!!
+
+        ********************************************************************************
+        Please consider removing the following classifiers in favor of a SPDX license expression:
+
+        License :: OSI Approved :: BSD License
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+WARNING License classifiers are deprecated.
+!!
+
+        ********************************************************************************
+        Please consider removing the following classifiers in favor of a SPDX license expression:
+
+        License :: OSI Approved :: BSD License
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+* Installed build dependency versions:
+  - setuptools==84.2.1
+* Building sdist...
+Command option egg_info.tag_svn_revision is not defined
+Command option upload_docs.upload_dir is not defined
+running sdist
+running egg_info
+writing pymodbus.egg-info/PKG-INFO
+writing dependency_links to pymodbus.egg-info/dependency_links.txt
+writing entry points to pymodbus.egg-info/entry_points.txt
+writing requirements to pymodbus.egg-info/requires.txt
+writing top-level names to pymodbus.egg-info/top_level.txt
+reading manifest file 'pymodbus.egg-info/SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+adding license file 'LICENSE'
+adding license file 'AUTHORS.rst'
+writing manifest file 'pymodbus.egg-info/SOURCES.txt'
+running check
+creating pymodbus-3.16.3
+creating pymodbus-3.16.3/pymodbus
+creating pymodbus-3.16.3/pymodbus.egg-info
+creating pymodbus-3.16.3/pymodbus/client
+creating pymodbus-3.16.3/pymodbus/datastore
+creating pymodbus-3.16.3/pymodbus/framer
+creating pymodbus-3.16.3/pymodbus/pdu
+creating pymodbus-3.16.3/pymodbus/server
+creating pymodbus-3.16.3/pymodbus/server/simulator
+creating pymodbus-3.16.3/pymodbus/server/simulator/web
+creating pymodbus-3.16.3/pymodbus/server/simulator/web/generator
+creating pymodbus-3.16.3/pymodbus/simulator
+creating pymodbus-3.16.3/pymodbus/transaction
+creating pymodbus-3.16.3/pymodbus/transport
+copying files to pymodbus-3.16.3...
+copying AUTHORS.rst -> pymodbus-3.16.3
+copying CHANGELOG.rst -> pymodbus-3.16.3
+copying LICENSE -> pymodbus-3.16.3
+copying MANIFEST.in -> pymodbus-3.16.3
+copying README.rst -> pymodbus-3.16.3
+copying pyproject.toml -> pymodbus-3.16.3
+copying pymodbus/__init__.py -> pymodbus-3.16.3/pymodbus
+copying pymodbus/constants.py -> pymodbus-3.16.3/pymodbus
+copying pymodbus/exceptions.py -> pymodbus-3.16.3/pymodbus
+copying pymodbus/logging.py -> pymodbus-3.16.3/pymodbus
+copying pymodbus/py.typed -> pymodbus-3.16.3/pymodbus
+copying pymodbus/utilities.py -> pymodbus-3.16.3/pymodbus
+copying pymodbus.egg-info/PKG-INFO -> pymodbus-3.16.3/pymodbus.egg-info
+copying pymodbus.egg-info/SOURCES.txt -> pymodbus-3.16.3/pymodbus.egg-info
+copying pymodbus.egg-info/dependency_links.txt -> pymodbus-3.16.3/pymodbus.egg-info
+copying pymodbus.egg-info/entry_points.txt -> pymodbus-3.16.3/pymodbus.egg-info
+copying pymodbus.egg-info/requires.txt -> pymodbus-3.16.3/pymodbus.egg-info
+copying pymodbus.egg-info/top_level.txt -> pymodbus-3.16.3/pymodbus.egg-info
+copying pymodbus.egg-info/zip-safe -> pymodbus-3.16.3/pymodbus.egg-info
+copying pymodbus/client/__init__.py -> pymodbus-3.16.3/pymodbus/client
+copying pymodbus/client/base.py -> pymodbus-3.16.3/pymodbus/client
+copying pymodbus/client/mixin.py -> pymodbus-3.16.3/pymodbus/client
+copying pymodbus/client/serial.py -> pymodbus-3.16.3/pymodbus/client
+copying pymodbus/client/tcp.py -> pymodbus-3.16.3/pymodbus/client
+copying pymodbus/client/tls.py -> pymodbus-3.16.3/pymodbus/client
+copying pymodbus/client/udp.py -> pymodbus-3.16.3/pymodbus/client
+copying pymodbus/datastore/__init__.py -> pymodbus-3.16.3/pymodbus/datastore
+copying pymodbus/datastore/context.py -> pymodbus-3.16.3/pymodbus/datastore
+copying pymodbus/datastore/sequential.py -> pymodbus-3.16.3/pymodbus/datastore
+copying pymodbus/datastore/simulator.py -> pymodbus-3.16.3/pymodbus/datastore
+copying pymodbus/datastore/sparse.py -> pymodbus-3.16.3/pymodbus/datastore
+copying pymodbus/framer/__init__.py -> pymodbus-3.16.3/pymodbus/framer
+copying pymodbus/framer/ascii.py -> pymodbus-3.16.3/pymodbus/framer
+copying pymodbus/framer/base.py -> pymodbus-3.16.3/pymodbus/framer
+copying pymodbus/framer/rtu.py -> pymodbus-3.16.3/pymodbus/framer
+copying pymodbus/framer/socket.py -> pymodbus-3.16.3/pymodbus/framer
+copying pymodbus/pdu/__init__.py -> pymodbus-3.16.3/pymodbus/pdu
+copying pymodbus/pdu/bit_message.py -> pymodbus-3.16.3/pymodbus/pdu
+copying pymodbus/pdu/decoders.py -> pymodbus-3.16.3/pymodbus/pdu
+copying pymodbus/pdu/device.py -> pymodbus-3.16.3/pymodbus/pdu
+copying pymodbus/pdu/diag_message.py -> pymodbus-3.16.3/pymodbus/pdu
+copying pymodbus/pdu/events.py -> pymodbus-3.16.3/pymodbus/pdu
+copying pymodbus/pdu/exceptionresponse.py -> pymodbus-3.16.3/pymodbus/pdu
+copying pymodbus/pdu/file_message.py -> pymodbus-3.16.3/pymodbus/pdu
+copying pymodbus/pdu/mei_message.py -> pymodbus-3.16.3/pymodbus/pdu
+copying pymodbus/pdu/other_message.py -> pymodbus-3.16.3/pymodbus/pdu
+copying pymodbus/pdu/pdu.py -> pymodbus-3.16.3/pymodbus/pdu
+copying pymodbus/pdu/register_message.py -> pymodbus-3.16.3/pymodbus/pdu
+copying pymodbus/pdu/utils.py -> pymodbus-3.16.3/pymodbus/pdu
+copying pymodbus/server/__init__.py -> pymodbus-3.16.3/pymodbus/server
+copying pymodbus/server/base.py -> pymodbus-3.16.3/pymodbus/server
+copying pymodbus/server/requesthandler.py -> pymodbus-3.16.3/pymodbus/server
+copying pymodbus/server/server.py -> pymodbus-3.16.3/pymodbus/server
+copying pymodbus/server/startstop.py -> pymodbus-3.16.3/pymodbus/server
+copying pymodbus/server/simulator/__init__.py -> pymodbus-3.16.3/pymodbus/server/simulator
+copying pymodbus/server/simulator/custom_actions.py -> pymodbus-3.16.3/pymodbus/server/simulator
+copying pymodbus/server/simulator/http_server.py -> pymodbus-3.16.3/pymodbus/server/simulator
+copying pymodbus/server/simulator/main.py -> pymodbus-3.16.3/pymodbus/server/simulator
+copying pymodbus/server/simulator/setup.json -> pymodbus-3.16.3/pymodbus/server/simulator
+copying pymodbus/server/simulator/web/apple120.png -> pymodbus-3.16.3/pymodbus/server/simulator/web
+copying pymodbus/server/simulator/web/apple152.png -> pymodbus-3.16.3/pymodbus/server/simulator/web
+copying pymodbus/server/simulator/web/apple60.png -> pymodbus-3.16.3/pymodbus/server/simulator/web
+copying pymodbus/server/simulator/web/apple76.png -> pymodbus-3.16.3/pymodbus/server/simulator/web
+copying pymodbus/server/simulator/web/favicon.ico -> pymodbus-3.16.3/pymodbus/server/simulator/web
+copying pymodbus/server/simulator/web/index.html -> pymodbus-3.16.3/pymodbus/server/simulator/web
+copying pymodbus/server/simulator/web/pymodbus_styles.css -> pymodbus-3.16.3/pymodbus/server/simulator/web
+copying pymodbus/server/simulator/web/welcome.html -> pymodbus-3.16.3/pymodbus/server/simulator/web
+copying pymodbus/server/simulator/web/generator/calls -> pymodbus-3.16.3/pymodbus/server/simulator/web/generator
+copying pymodbus/server/simulator/web/generator/log -> pymodbus-3.16.3/pymodbus/server/simulator/web/generator
+copying pymodbus/server/simulator/web/generator/pymodbus_icon_original.png -> pymodbus-3.16.3/pymodbus/server/simulator/web/generator
+copying pymodbus/server/simulator/web/generator/registers -> pymodbus-3.16.3/pymodbus/server/simulator/web/generator
+copying pymodbus/server/simulator/web/generator/server -> pymodbus-3.16.3/pymodbus/server/simulator/web/generator
+copying pymodbus/simulator/__init__.py -> pymodbus-3.16.3/pymodbus/simulator
+copying pymodbus/simulator/simcore.py -> pymodbus-3.16.3/pymodbus/simulator
+copying pymodbus/simulator/simdata.py -> pymodbus-3.16.3/pymodbus/simulator
+copying pymodbus/simulator/simdevice.py -> pymodbus-3.16.3/pymodbus/simulator
+copying pymodbus/simulator/simruntime.py -> pymodbus-3.16.3/pymodbus/simulator
+copying pymodbus/simulator/simutils.py -> pymodbus-3.16.3/pymodbus/simulator
+copying pymodbus/transaction/__init__.py -> pymodbus-3.16.3/pymodbus/transaction
+copying pymodbus/transaction/transaction.py -> pymodbus-3.16.3/pymodbus/transaction
+copying pymodbus/transport/__init__.py -> pymodbus-3.16.3/pymodbus/transport
+copying pymodbus/transport/serialtransport.py -> pymodbus-3.16.3/pymodbus/transport
+copying pymodbus/transport/transport.py -> pymodbus-3.16.3/pymodbus/transport
+Writing pymodbus-3.16.3/setup.cfg
+Creating tar archive
+removing 'pymodbus-3.16.3' (and everything under it)
+WARNING `[tool.distutils]` in `pyproject.toml` is still *experimental* and likely to change in future releases.
+WARNING `project.license` as a TOML table is deprecated
+!!
+
+        ********************************************************************************
+        Please use a simple string containing a SPDX expression for `project.license`. You can also use `project.license-files`. (Both options available on setuptools>=77.0.0).
+
+        By 2027-Feb-18, you need to update your project and remove deprecated calls
+        or your builds will no longer be supported.
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+WARNING License classifiers are deprecated.
+!!
+
+        ********************************************************************************
+        Please consider removing the following classifiers in favor of a SPDX license expression:
+
+        License :: OSI Approved :: BSD License
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+WARNING License classifiers are deprecated.
+!!
+
+        ********************************************************************************
+        Please consider removing the following classifiers in favor of a SPDX license expression:
+
+        License :: OSI Approved :: BSD License
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+* Building wheel from sdist
+* Creating isolated environment: venv+pip...
+* Installing packages in isolated environment:
+  - setuptools>=68.2.2
+* Getting build dependencies for wheel...
+Command option egg_info.tag_svn_revision is not defined
+Command option upload_docs.upload_dir is not defined
+running egg_info
+writing pymodbus.egg-info/PKG-INFO
+writing dependency_links to pymodbus.egg-info/dependency_links.txt
+writing entry points to pymodbus.egg-info/entry_points.txt
+writing requirements to pymodbus.egg-info/requires.txt
+writing top-level names to pymodbus.egg-info/top_level.txt
+reading manifest file 'pymodbus.egg-info/SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+adding license file 'LICENSE'
+adding license file 'AUTHORS.rst'
+writing manifest file 'pymodbus.egg-info/SOURCES.txt'
+WARNING `[tool.distutils]` in `pyproject.toml` is still *experimental* and likely to change in future releases.
+WARNING `project.license` as a TOML table is deprecated
+!!
+
+        ********************************************************************************
+        Please use a simple string containing a SPDX expression for `project.license`. You can also use `project.license-files`. (Both options available on setuptools>=77.0.0).
+
+        By 2027-Feb-18, you need to update your project and remove deprecated calls
+        or your builds will no longer be supported.
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+WARNING License classifiers are deprecated.
+!!
+
+        ********************************************************************************
+        Please consider removing the following classifiers in favor of a SPDX license expression:
+
+        License :: OSI Approved :: BSD License
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+WARNING License classifiers are deprecated.
+!!
+
+        ********************************************************************************
+        Please consider removing the following classifiers in favor of a SPDX license expression:
+
+        License :: OSI Approved :: BSD License
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+* Installed build dependency versions:
+  - setuptools==84.2.1
+* Building wheel...
+Command option egg_info.tag_svn_revision is not defined
+Command option upload_docs.upload_dir is not defined
+running bdist_wheel
+running build
+running build_py
+creating build/lib/pymodbus
+copying pymodbus/__init__.py -> build/lib/pymodbus
+copying pymodbus/constants.py -> build/lib/pymodbus
+copying pymodbus/exceptions.py -> build/lib/pymodbus
+copying pymodbus/utilities.py -> build/lib/pymodbus
+copying pymodbus/logging.py -> build/lib/pymodbus
+creating build/lib/pymodbus/datastore
+copying pymodbus/datastore/simulator.py -> build/lib/pymodbus/datastore
+copying pymodbus/datastore/sparse.py -> build/lib/pymodbus/datastore
+copying pymodbus/datastore/__init__.py -> build/lib/pymodbus/datastore
+copying pymodbus/datastore/context.py -> build/lib/pymodbus/datastore
+copying pymodbus/datastore/sequential.py -> build/lib/pymodbus/datastore
+creating build/lib/pymodbus/server
+copying pymodbus/server/base.py -> build/lib/pymodbus/server
+copying pymodbus/server/__init__.py -> build/lib/pymodbus/server
+copying pymodbus/server/requesthandler.py -> build/lib/pymodbus/server
+copying pymodbus/server/startstop.py -> build/lib/pymodbus/server
+copying pymodbus/server/server.py -> build/lib/pymodbus/server
+creating build/lib/pymodbus/simulator
+copying pymodbus/simulator/simruntime.py -> build/lib/pymodbus/simulator
+copying pymodbus/simulator/simcore.py -> build/lib/pymodbus/simulator
+copying pymodbus/simulator/simdevice.py -> build/lib/pymodbus/simulator
+copying pymodbus/simulator/__init__.py -> build/lib/pymodbus/simulator
+copying pymodbus/simulator/simutils.py -> build/lib/pymodbus/simulator
+copying pymodbus/simulator/simdata.py -> build/lib/pymodbus/simulator
+creating build/lib/pymodbus/framer
+copying pymodbus/framer/rtu.py -> build/lib/pymodbus/framer
+copying pymodbus/framer/socket.py -> build/lib/pymodbus/framer
+copying pymodbus/framer/base.py -> build/lib/pymodbus/framer
+copying pymodbus/framer/__init__.py -> build/lib/pymodbus/framer
+copying pymodbus/framer/ascii.py -> build/lib/pymodbus/framer
+creating build/lib/pymodbus/transport
+copying pymodbus/transport/transport.py -> build/lib/pymodbus/transport
+copying pymodbus/transport/__init__.py -> build/lib/pymodbus/transport
+copying pymodbus/transport/serialtransport.py -> build/lib/pymodbus/transport
+creating build/lib/pymodbus/client
+copying pymodbus/client/base.py -> build/lib/pymodbus/client
+copying pymodbus/client/tls.py -> build/lib/pymodbus/client
+copying pymodbus/client/__init__.py -> build/lib/pymodbus/client
+copying pymodbus/client/tcp.py -> build/lib/pymodbus/client
+copying pymodbus/client/udp.py -> build/lib/pymodbus/client
+copying pymodbus/client/mixin.py -> build/lib/pymodbus/client
+copying pymodbus/client/serial.py -> build/lib/pymodbus/client
+creating build/lib/pymodbus/transaction
+copying pymodbus/transaction/__init__.py -> build/lib/pymodbus/transaction
+copying pymodbus/transaction/transaction.py -> build/lib/pymodbus/transaction
+creating build/lib/pymodbus/pdu
+copying pymodbus/pdu/mei_message.py -> build/lib/pymodbus/pdu
+copying pymodbus/pdu/file_message.py -> build/lib/pymodbus/pdu
+copying pymodbus/pdu/other_message.py -> build/lib/pymodbus/pdu
+copying pymodbus/pdu/diag_message.py -> build/lib/pymodbus/pdu
+copying pymodbus/pdu/pdu.py -> build/lib/pymodbus/pdu
+copying pymodbus/pdu/__init__.py -> build/lib/pymodbus/pdu
+copying pymodbus/pdu/exceptionresponse.py -> build/lib/pymodbus/pdu
+copying pymodbus/pdu/bit_message.py -> build/lib/pymodbus/pdu
+copying pymodbus/pdu/events.py -> build/lib/pymodbus/pdu
+copying pymodbus/pdu/register_message.py -> build/lib/pymodbus/pdu
+copying pymodbus/pdu/device.py -> build/lib/pymodbus/pdu
+copying pymodbus/pdu/utils.py -> build/lib/pymodbus/pdu
+copying pymodbus/pdu/decoders.py -> build/lib/pymodbus/pdu
+creating build/lib/pymodbus/server/simulator
+copying pymodbus/server/simulator/http_server.py -> build/lib/pymodbus/server/simulator
+copying pymodbus/server/simulator/main.py -> build/lib/pymodbus/server/simulator
+copying pymodbus/server/simulator/__init__.py -> build/lib/pymodbus/server/simulator
+copying pymodbus/server/simulator/custom_actions.py -> build/lib/pymodbus/server/simulator
+running egg_info
+writing pymodbus.egg-info/PKG-INFO
+writing dependency_links to pymodbus.egg-info/dependency_links.txt
+writing entry points to pymodbus.egg-info/entry_points.txt
+writing requirements to pymodbus.egg-info/requires.txt
+writing top-level names to pymodbus.egg-info/top_level.txt
+reading manifest file 'pymodbus.egg-info/SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+adding license file 'LICENSE'
+adding license file 'AUTHORS.rst'
+writing manifest file 'pymodbus.egg-info/SOURCES.txt'
+copying pymodbus/py.typed -> build/lib/pymodbus
+copying pymodbus/server/simulator/setup.json -> build/lib/pymodbus/server/simulator
+creating build/lib/pymodbus/server/simulator/web
+copying pymodbus/server/simulator/web/apple120.png -> build/lib/pymodbus/server/simulator/web
+copying pymodbus/server/simulator/web/favicon.ico -> build/lib/pymodbus/server/simulator/web
+copying pymodbus/server/simulator/web/apple76.png -> build/lib/pymodbus/server/simulator/web
+copying pymodbus/server/simulator/web/pymodbus_styles.css -> build/lib/pymodbus/server/simulator/web
+copying pymodbus/server/simulator/web/apple152.png -> build/lib/pymodbus/server/simulator/web
+copying pymodbus/server/simulator/web/index.html -> build/lib/pymodbus/server/simulator/web
+copying pymodbus/server/simulator/web/apple60.png -> build/lib/pymodbus/server/simulator/web
+copying pymodbus/server/simulator/web/welcome.html -> build/lib/pymodbus/server/simulator/web
+creating build/lib/pymodbus/server/simulator/web/generator
+copying pymodbus/server/simulator/web/generator/log -> build/lib/pymodbus/server/simulator/web/generator
+copying pymodbus/server/simulator/web/generator/server -> build/lib/pymodbus/server/simulator/web/generator
+copying pymodbus/server/simulator/web/generator/calls -> build/lib/pymodbus/server/simulator/web/generator
+copying pymodbus/server/simulator/web/generator/registers -> build/lib/pymodbus/server/simulator/web/generator
+copying pymodbus/server/simulator/web/generator/pymodbus_icon_original.png -> build/lib/pymodbus/server/simulator/web/generator
+installing to build/bdist.linux-x86_64/wheel
+running install
+running install_lib
+creating build/bdist.linux-x86_64/wheel
+creating build/bdist.linux-x86_64/wheel/pymodbus
+creating build/bdist.linux-x86_64/wheel/pymodbus/datastore
+copying build/lib/pymodbus/datastore/simulator.py -> build/bdist.linux-x86_64/wheel/./pymodbus/datastore
+copying build/lib/pymodbus/datastore/sparse.py -> build/bdist.linux-x86_64/wheel/./pymodbus/datastore
+copying build/lib/pymodbus/datastore/__init__.py -> build/bdist.linux-x86_64/wheel/./pymodbus/datastore
+copying build/lib/pymodbus/datastore/context.py -> build/bdist.linux-x86_64/wheel/./pymodbus/datastore
+copying build/lib/pymodbus/datastore/sequential.py -> build/bdist.linux-x86_64/wheel/./pymodbus/datastore
+creating build/bdist.linux-x86_64/wheel/pymodbus/server
+copying build/lib/pymodbus/server/base.py -> build/bdist.linux-x86_64/wheel/./pymodbus/server
+copying build/lib/pymodbus/server/__init__.py -> build/bdist.linux-x86_64/wheel/./pymodbus/server
+creating build/bdist.linux-x86_64/wheel/pymodbus/server/simulator
+copying build/lib/pymodbus/server/simulator/setup.json -> build/bdist.linux-x86_64/wheel/./pymodbus/server/simulator
+copying build/lib/pymodbus/server/simulator/http_server.py -> build/bdist.linux-x86_64/wheel/./pymodbus/server/simulator
+copying build/lib/pymodbus/server/simulator/main.py -> build/bdist.linux-x86_64/wheel/./pymodbus/server/simulator
+creating build/bdist.linux-x86_64/wheel/pymodbus/server/simulator/web
+copying build/lib/pymodbus/server/simulator/web/apple120.png -> build/bdist.linux-x86_64/wheel/./pymodbus/server/simulator/web
+copying build/lib/pymodbus/server/simulator/web/favicon.ico -> build/bdist.linux-x86_64/wheel/./pymodbus/server/simulator/web
+copying build/lib/pymodbus/server/simulator/web/apple76.png -> build/bdist.linux-x86_64/wheel/./pymodbus/server/simulator/web
+copying build/lib/pymodbus/server/simulator/web/pymodbus_styles.css -> build/bdist.linux-x86_64/wheel/./pymodbus/server/simulator/web
+creating build/bdist.linux-x86_64/wheel/pymodbus/server/simulator/web/generator
+copying build/lib/pymodbus/server/simulator/web/generator/log -> build/bdist.linux-x86_64/wheel/./pymodbus/server/simulator/web/generator
+copying build/lib/pymodbus/server/simulator/web/generator/server -> build/bdist.linux-x86_64/wheel/./pymodbus/server/simulator/web/generator
+copying build/lib/pymodbus/server/simulator/web/generator/calls -> build/bdist.linux-x86_64/wheel/./pymodbus/server/simulator/web/generator
+copying build/lib/pymodbus/server/simulator/web/generator/registers -> build/bdist.linux-x86_64/wheel/./pymodbus/server/simulator/web/generator
+copying build/lib/pymodbus/server/simulator/web/generator/pymodbus_icon_original.png -> build/bdist.linux-x86_64/wheel/./pymodbus/server/simulator/web/generator
+copying build/lib/pymodbus/server/simulator/web/apple152.png -> build/bdist.linux-x86_64/wheel/./pymodbus/server/simulator/web
+copying build/lib/pymodbus/server/simulator/web/index.html -> build/bdist.linux-x86_64/wheel/./pymodbus/server/simulator/web
+copying build/lib/pymodbus/server/simulator/web/apple60.png -> build/bdist.linux-x86_64/wheel/./pymodbus/server/simulator/web
+copying build/lib/pymodbus/server/simulator/web/welcome.html -> build/bdist.linux-x86_64/wheel/./pymodbus/server/simulator/web
+copying build/lib/pymodbus/server/simulator/__init__.py -> build/bdist.linux-x86_64/wheel/./pymodbus/server/simulator
+copying build/lib/pymodbus/server/simulator/custom_actions.py -> build/bdist.linux-x86_64/wheel/./pymodbus/server/simulator
+copying build/lib/pymodbus/server/requesthandler.py -> build/bdist.linux-x86_64/wheel/./pymodbus/server
+copying build/lib/pymodbus/server/startstop.py -> build/bdist.linux-x86_64/wheel/./pymodbus/server
+copying build/lib/pymodbus/server/server.py -> build/bdist.linux-x86_64/wheel/./pymodbus/server
+copying build/lib/pymodbus/__init__.py -> build/bdist.linux-x86_64/wheel/./pymodbus
+creating build/bdist.linux-x86_64/wheel/pymodbus/simulator
+copying build/lib/pymodbus/simulator/simruntime.py -> build/bdist.linux-x86_64/wheel/./pymodbus/simulator
+copying build/lib/pymodbus/simulator/simcore.py -> build/bdist.linux-x86_64/wheel/./pymodbus/simulator
+copying build/lib/pymodbus/simulator/simdevice.py -> build/bdist.linux-x86_64/wheel/./pymodbus/simulator
+copying build/lib/pymodbus/simulator/__init__.py -> build/bdist.linux-x86_64/wheel/./pymodbus/simulator
+copying build/lib/pymodbus/simulator/simutils.py -> build/bdist.linux-x86_64/wheel/./pymodbus/simulator
+copying build/lib/pymodbus/simulator/simdata.py -> build/bdist.linux-x86_64/wheel/./pymodbus/simulator
+creating build/bdist.linux-x86_64/wheel/pymodbus/framer
+copying build/lib/pymodbus/framer/rtu.py -> build/bdist.linux-x86_64/wheel/./pymodbus/framer
+copying build/lib/pymodbus/framer/socket.py -> build/bdist.linux-x86_64/wheel/./pymodbus/framer
+copying build/lib/pymodbus/framer/base.py -> build/bdist.linux-x86_64/wheel/./pymodbus/framer
+copying build/lib/pymodbus/framer/__init__.py -> build/bdist.linux-x86_64/wheel/./pymodbus/framer
+copying build/lib/pymodbus/framer/ascii.py -> build/bdist.linux-x86_64/wheel/./pymodbus/framer
+copying build/lib/pymodbus/constants.py -> build/bdist.linux-x86_64/wheel/./pymodbus
+copying build/lib/pymodbus/exceptions.py -> build/bdist.linux-x86_64/wheel/./pymodbus
+copying build/lib/pymodbus/utilities.py -> build/bdist.linux-x86_64/wheel/./pymodbus
+creating build/bdist.linux-x86_64/wheel/pymodbus/transport
+copying build/lib/pymodbus/transport/transport.py -> build/bdist.linux-x86_64/wheel/./pymodbus/transport
+copying build/lib/pymodbus/transport/__init__.py -> build/bdist.linux-x86_64/wheel/./pymodbus/transport
+copying build/lib/pymodbus/transport/serialtransport.py -> build/bdist.linux-x86_64/wheel/./pymodbus/transport
+creating build/bdist.linux-x86_64/wheel/pymodbus/client
+copying build/lib/pymodbus/client/base.py -> build/bdist.linux-x86_64/wheel/./pymodbus/client
+copying build/lib/pymodbus/client/tls.py -> build/bdist.linux-x86_64/wheel/./pymodbus/client
+copying build/lib/pymodbus/client/__init__.py -> build/bdist.linux-x86_64/wheel/./pymodbus/client
+copying build/lib/pymodbus/client/tcp.py -> build/bdist.linux-x86_64/wheel/./pymodbus/client
+copying build/lib/pymodbus/client/udp.py -> build/bdist.linux-x86_64/wheel/./pymodbus/client
+copying build/lib/pymodbus/client/mixin.py -> build/bdist.linux-x86_64/wheel/./pymodbus/client
+copying build/lib/pymodbus/client/serial.py -> build/bdist.linux-x86_64/wheel/./pymodbus/client
+creating build/bdist.linux-x86_64/wheel/pymodbus/transaction
+copying build/lib/pymodbus/transaction/__init__.py -> build/bdist.linux-x86_64/wheel/./pymodbus/transaction
+copying build/lib/pymodbus/transaction/transaction.py -> build/bdist.linux-x86_64/wheel/./pymodbus/transaction
+creating build/bdist.linux-x86_64/wheel/pymodbus/pdu
+copying build/lib/pymodbus/pdu/mei_message.py -> build/bdist.linux-x86_64/wheel/./pymodbus/pdu
+copying build/lib/pymodbus/pdu/file_message.py -> build/bdist.linux-x86_64/wheel/./pymodbus/pdu
+copying build/lib/pymodbus/pdu/other_message.py -> build/bdist.linux-x86_64/wheel/./pymodbus/pdu
+copying build/lib/pymodbus/pdu/diag_message.py -> build/bdist.linux-x86_64/wheel/./pymodbus/pdu
+copying build/lib/pymodbus/pdu/pdu.py -> build/bdist.linux-x86_64/wheel/./pymodbus/pdu
+copying build/lib/pymodbus/pdu/__init__.py -> build/bdist.linux-x86_64/wheel/./pymodbus/pdu
+copying build/lib/pymodbus/pdu/exceptionresponse.py -> build/bdist.linux-x86_64/wheel/./pymodbus/pdu
+copying build/lib/pymodbus/pdu/bit_message.py -> build/bdist.linux-x86_64/wheel/./pymodbus/pdu
+copying build/lib/pymodbus/pdu/events.py -> build/bdist.linux-x86_64/wheel/./pymodbus/pdu
+copying build/lib/pymodbus/pdu/register_message.py -> build/bdist.linux-x86_64/wheel/./pymodbus/pdu
+copying build/lib/pymodbus/pdu/device.py -> build/bdist.linux-x86_64/wheel/./pymodbus/pdu
+copying build/lib/pymodbus/pdu/utils.py -> build/bdist.linux-x86_64/wheel/./pymodbus/pdu
+copying build/lib/pymodbus/pdu/decoders.py -> build/bdist.linux-x86_64/wheel/./pymodbus/pdu
+copying build/lib/pymodbus/logging.py -> build/bdist.linux-x86_64/wheel/./pymodbus
+copying build/lib/pymodbus/py.typed -> build/bdist.linux-x86_64/wheel/./pymodbus
+running install_egg_info
+Copying pymodbus.egg-info to build/bdist.linux-x86_64/wheel/./pymodbus-3.16.3-py3.13.egg-info
+running install_scripts
+creating build/bdist.linux-x86_64/wheel/pymodbus-3.16.3.dist-info/WHEEL
+creating '/home/claude/run/ws/pymodbus/src/dist/.tmp-e7v900a5/pymodbus-3.16.3-py3-none-any.whl' and adding 'build/bdist.linux-x86_64/wheel' to it
+adding 'pymodbus/__init__.py'
+adding 'pymodbus/constants.py'
+adding 'pymodbus/exceptions.py'
+adding 'pymodbus/logging.py'
+adding 'pymodbus/py.typed'
+adding 'pymodbus/utilities.py'
+adding 'pymodbus/client/__init__.py'
+adding 'pymodbus/client/base.py'
+adding 'pymodbus/client/mixin.py'
+adding 'pymodbus/client/serial.py'
+adding 'pymodbus/client/tcp.py'
+adding 'pymodbus/client/tls.py'
+adding 'pymodbus/client/udp.py'
+adding 'pymodbus/datastore/__init__.py'
+adding 'pymodbus/datastore/context.py'
+adding 'pymodbus/datastore/sequential.py'
+adding 'pymodbus/datastore/simulator.py'
+adding 'pymodbus/datastore/sparse.py'
+adding 'pymodbus/framer/__init__.py'
+adding 'pymodbus/framer/ascii.py'
+adding 'pymodbus/framer/base.py'
+adding 'pymodbus/framer/rtu.py'
+adding 'pymodbus/framer/socket.py'
+adding 'pymodbus/pdu/__init__.py'
+adding 'pymodbus/pdu/bit_message.py'
+adding 'pymodbus/pdu/decoders.py'
+adding 'pymodbus/pdu/device.py'
+adding 'pymodbus/pdu/diag_message.py'
+adding 'pymodbus/pdu/events.py'
+adding 'pymodbus/pdu/exceptionresponse.py'
+adding 'pymodbus/pdu/file_message.py'
+adding 'pymodbus/pdu/mei_message.py'
+adding 'pymodbus/pdu/other_message.py'
+adding 'pymodbus/pdu/pdu.py'
+adding 'pymodbus/pdu/register_message.py'
+adding 'pymodbus/pdu/utils.py'
+adding 'pymodbus/server/__init__.py'
+adding 'pymodbus/server/base.py'
+adding 'pymodbus/server/requesthandler.py'
+adding 'pymodbus/server/server.py'
+adding 'pymodbus/server/startstop.py'
+adding 'pymodbus/server/simulator/__init__.py'
+adding 'pymodbus/server/simulator/custom_actions.py'
+adding 'pymodbus/server/simulator/http_server.py'
+adding 'pymodbus/server/simulator/main.py'
+adding 'pymodbus/server/simulator/setup.json'
+adding 'pymodbus/server/simulator/web/apple120.png'
+adding 'pymodbus/server/simulator/web/apple152.png'
+adding 'pymodbus/server/simulator/web/apple60.png'
+adding 'pymodbus/server/simulator/web/apple76.png'
+adding 'pymodbus/server/simulator/web/favicon.ico'
+adding 'pymodbus/server/simulator/web/index.html'
+adding 'pymodbus/server/simulator/web/pymodbus_styles.css'
+adding 'pymodbus/server/simulator/web/welcome.html'
+adding 'pymodbus/server/simulator/web/generator/calls'
+adding 'pymodbus/server/simulator/web/generator/log'
+adding 'pymodbus/server/simulator/web/generator/pymodbus_icon_original.png'
+adding 'pymodbus/server/simulator/web/generator/registers'
+adding 'pymodbus/server/simulator/web/generator/server'
+adding 'pymodbus/simulator/__init__.py'
+adding 'pymodbus/simulator/simcore.py'
+adding 'pymodbus/simulator/simdata.py'
+adding 'pymodbus/simulator/simdevice.py'
+adding 'pymodbus/simulator/simruntime.py'
+adding 'pymodbus/simulator/simutils.py'
+adding 'pymodbus/transaction/__init__.py'
+adding 'pymodbus/transaction/transaction.py'
+adding 'pymodbus/transport/__init__.py'
+adding 'pymodbus/transport/serialtransport.py'
+adding 'pymodbus/transport/transport.py'
+adding 'pymodbus-3.16.3.dist-info/licenses/AUTHORS.rst'
+adding 'pymodbus-3.16.3.dist-info/licenses/LICENSE'
+adding 'pymodbus-3.16.3.dist-info/METADATA'
+adding 'pymodbus-3.16.3.dist-info/WHEEL'
+adding 'pymodbus-3.16.3.dist-info/entry_points.txt'
+adding 'pymodbus-3.16.3.dist-info/top_level.txt'
+adding 'pymodbus-3.16.3.dist-info/zip-safe'
+adding 'pymodbus-3.16.3.dist-info/RECORD'
+removing build/bdist.linux-x86_64/wheel
+WARNING `[tool.distutils]` in `pyproject.toml` is still *experimental* and likely to change in future releases.
+WARNING `project.license` as a TOML table is deprecated
+!!
+
+        ********************************************************************************
+        Please use a simple string containing a SPDX expression for `project.license`. You can also use `project.license-files`. (Both options available on setuptools>=77.0.0).
+
+        By 2027-Feb-18, you need to update your project and remove deprecated calls
+        or your builds will no longer be supported.
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+WARNING License classifiers are deprecated.
+!!
+
+        ********************************************************************************
+        Please consider removing the following classifiers in favor of a SPDX license expression:
+
+        License :: OSI Approved :: BSD License
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+WARNING License classifiers are deprecated.
+!!
+
+        ********************************************************************************
+        Please consider removing the following classifiers in favor of a SPDX license expression:
+
+        License :: OSI Approved :: BSD License
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+WARNING Package 'pymodbus.server.simulator.web' is absent from the `packages` configuration.
+!!
+
+        ********************************************************************************
+        ############################
+        # Package would be ignored #
+        ############################
+        Python recognizes 'pymodbus.server.simulator.web' as an importable package[^1],
+        but it is absent from setuptools' `packages` configuration.
+
+        This leads to an ambiguous overall configuration. If you want to distribute this
+        package, please make sure that 'pymodbus.server.simulator.web' is explicitly added
+        to the `packages` configuration field.
+
+        Alternatively, you can also rely on setuptools' discovery methods
+        (for example by using `find_namespace_packages(...)`/`find_namespace:`
+        instead of `find_packages(...)`/`find:`).
+
+        You can read more about "package discovery" on setuptools documentation page:
+
+        - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+
+        If you don't want 'pymodbus.server.simulator.web' to be distributed and are
+        already explicitly excluding 'pymodbus.server.simulator.web' via
+        `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+        you can try to use `exclude_package_data`, or `include-package-data=False` in
+        combination with a more fine grained `package-data` configuration.
+
+        You can read more about "package data files" on setuptools documentation page:
+
+        - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+
+
+        [^1]: For Python, any directory (with suitable naming) can be imported,
+              even if it does not contain any `.py` files.
+              On the other hand, currently there is no concept of package data
+              directory, all directories are treated like packages.
+        ********************************************************************************
+
+!!
+WARNING Package 'pymodbus.server.simulator.web.generator' is absent from the `packages` configuration.
+!!
+
+        ********************************************************************************
+        ############################
+        # Package would be ignored #
+        ############################
+        Python recognizes 'pymodbus.server.simulator.web.generator' as an importable package[^1],
+        but it is absent from setuptools' `packages` configuration.
+
+        This leads to an ambiguous overall configuration. If you want to distribute this
+        package, please make sure that 'pymodbus.server.simulator.web.generator' is explicitly added
+        to the `packages` configuration field.
+
+        Alternatively, you can also rely on setuptools' discovery methods
+        (for example by using `find_namespace_packages(...)`/`find_namespace:`
+        instead of `find_packages(...)`/`find:`).
+
+        You can read more about "package discovery" on setuptools documentation page:
+
+        - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+
+        If you don't want 'pymodbus.server.simulator.web.generator' to be distributed and are
+        already explicitly excluding 'pymodbus.server.simulator.web.generator' via
+        `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+        you can try to use `exclude_package_data`, or `include-package-data=False` in
+        combination with a more fine grained `package-data` configuration.
+
+        You can read more about "package data files" on setuptools documentation page:
+
+        - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+
+
+        [^1]: For Python, any directory (with suitable naming) can be imported,
+              even if it does not contain any `.py` files.
+              On the other hand, currently there is no concept of package data
+              directory, all directories are treated like packages.
+        ********************************************************************************
+
+!!
+Successfully built pymodbus-3.16.3.tar.gz and pymodbus-3.16.3-py3-none-any.whl
+# exit code: 0

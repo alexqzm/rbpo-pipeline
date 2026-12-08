@@ -1,0 +1,45 @@
+{
+  "role": "rebuild",
+  "command": "python -m pip install build==1.6.1 && python -m build --outdir dist .",
+  "project_dir": "/home/claude/run/ws/minimalmodbus/src",
+  "dist": "dist",
+  "head": "785262db5f582f5262ddbe67afa9a192208558fc",
+  "source_date_epoch": "1689622615",
+  "started": "2026-12-07T19:50:58Z",
+  "finished": "2026-12-07T19:51:00Z",
+  "duration_s": 2.6,
+  "exit_code": 0,
+  "log_sha256": "4c406ce41c8d8899415d954579ff28e54488f223ac361e287706972536789c84",
+  "outputs": [
+    {
+      "path": "minimalmodbus-2.1.1-py3-none-any.whl",
+      "sha256": "116b61102c1aefa0972f2566b7be3387454b50f8c7fd78a41338f460ddf6b9e2",
+      "size": 32342
+    },
+    {
+      "path": "minimalmodbus-2.1.1.tar.gz",
+      "sha256": "af350f35fef96c2b6611b11c61571e4070b41650ac4b4f07372d1218f764b4ca",
+      "size": 32318
+    }
+  ],
+  "runner": {
+    "RUNNER_NAME": "",
+    "RUNNER_OS": "",
+    "RUNNER_ARCH": "",
+    "RUNNER_ENVIRONMENT": "",
+    "ImageOS": "",
+    "ImageVersion": ""
+  },
+  "run": {
+    "GITHUB_REPOSITORY": "pyhys/minimalmodbus",
+    "GITHUB_SHA": "",
+    "GITHUB_REF": "refs/tags/2.1.1",
+    "GITHUB_RUN_ID": "",
+    "GITHUB_RUN_ATTEMPT": "",
+    "GITHUB_WORKFLOW_REF": "",
+    "GITHUB_JOB": "",
+    "GITHUB_EVENT_NAME": "push",
+    "GITHUB_ACTOR": "",
+    "GITHUB_SERVER_URL": ""
+  }
+}

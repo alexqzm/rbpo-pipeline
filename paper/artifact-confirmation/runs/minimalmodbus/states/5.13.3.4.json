@@ -1,0 +1,16 @@
+{
+  "artifact": "5.13.3.4",
+  "state": "P",
+  "files": [
+    "build/build.log",
+    "build/build.json",
+    "build/SHA256SUMS"
+  ],
+  "summary": {
+    "exit_code": 0,
+    "outputs": 2,
+    "duration_s": 2.3
+  },
+  "note": "журнал сборки и сведения о ней: команда, время, код завершения 0, SHA-256 журнала и 2 результатов; целостность журнала защищена аттестацией комплекта свидетельств",
+  "producer": "rbpo-pipeline"
+}

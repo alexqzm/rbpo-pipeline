@@ -1,0 +1,17 @@
+,minimalmodbus,canopen,cantools,python-can,pymodbus,asyncua
+5.4.3.3,P,P,P,P,P,P
+5.10.3.2,P,P,F,F,P,P
+5.10.3.3,P,P,P,P,P,P
+5.10.3.4,P,F,F,F,P,F
+5.12.3.2,P,P,P,P,P,P
+5.13.3.4,P,P,P,P,P,P
+5.13.3.5,N,N,N,N,N,N
+5.13.3.6,P,F,F,F,F,P
+5.14.3.3,P,P,P,P,P,P
+5.16.3.2,P,P,P,P,P,P
+5.16.3.4,N,N,N,N,N,N
+5.17.3.5,N,N,N,N,N,N
+5.18.3.2,P,P,P,F,F,F
+5.18.3.3,P,P,P,P,P,P
+5.20.3.2,P,F,F,F,F,F
+5.20.3.4,N,N,N,N,N,N

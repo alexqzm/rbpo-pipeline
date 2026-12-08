@@ -1,0 +1,101 @@
+# Манифест свидетельств РБПО, сформирован rbpo-pipeline; проверка: rbpo-evidence check manifest.yaml
+schema: rbpo-evidence/manifest/v1
+project: christiansandberg/canopen v2.4.1
+standard: ГОСТ Р 56939-2024
+source:
+  generator: rbpo-pipeline 0.1.0
+  repository: christiansandberg/canopen
+  commit: ''
+  ref: refs/tags/v2.4.1
+  run: ''
+scope:
+  exclude: []
+artifacts:
+  5.4.3.3:
+    state: P
+    evidence: git
+    note: 'выпуск: предыдущий тег..текущий тег; коммитов 2, изменённых файлов 2 в репозитории (ПО 1, документация 1)'
+    ref: source/changes.json
+    sha256: 92957c2463fc819b4ef721ca6746f4b58932050d298cdf9731f7b4d9c93e1ee8
+  5.10.3.2:
+    state: P
+    evidence: rbpo-pipeline
+    note: 'инструменты: Semgrep OSS 1.182.1; языки: Python'
+    ref: sast/tools.json
+    sha256: 72ee6d9cdf8099dc4e448224c59aa5fa740fcac313bb8952b9a41eeffc024b0d
+  5.10.3.3:
+    state: P
+    evidence: semgrep
+    note: набор правил «semgrep-rules 8eb1ac1, правила */security/ (python, c, bash, javascript, typescript, dockerfile)», правил 464, порог «error»
+    ref: sast/config.json
+    sha256: d1891d416fdecc0ed2996d5ffbca79e3ea89d6bec8178537d80eeba71b71f22c
+  5.10.3.4:
+    state: F
+    evidence: semgrep
+    note: 'срабатываний не ниже уровня «error» без решения или подтверждённых: 2; нужна разметка в файле решений или исправление'
+    ref: sast/semgrep.triaged.sarif
+    sha256: e57348c8d4b997d7e763a58d08f5389d2f7b2723f46b64cfc3704ab295dff7ee
+  5.12.3.2:
+    state: P
+    evidence: rbpo-pipeline
+    note: 'Ubuntu 24.04.5 LTS, Python 3.13.18; версии инструментов совпадают с закреплёнными; не запускались: clamav, grype'
+    ref: env/environment.json
+    sha256: 15300cfbfc28a152cfb2aa567ab00fa19b2e2daf7f1c37c1dd323bfb7d0afb76
+  5.13.3.4:
+    state: P
+    evidence: rbpo-pipeline
+    note: 'журнал сборки и сведения о ней: команда, время, код завершения 0, SHA-256 журнала и 2 результатов; целостность журнала защищена аттестацией комплекта свидетельств'
+    ref: build/build.log
+    sha256: 3e11fa3d634be37f7a45708064ed08916e14b4a37579da93d4d8e2b42575bc00
+  5.13.3.5:
+    state: N
+    evidence: rbpo-pipeline
+    note: шаг конвейера не выполнялся
+  5.13.3.6:
+    state: F
+    evidence: rbpo-pipeline
+    note: 'повторная сборка дала другие результаты: canopen-2.4.1.tar.gz'
+    ref: verify/repro.json
+    sha256: cb5b5f8b2c5c9012c3dfe90fc70ed41d2a95e0f332fbb0ea0db269ba7773700f
+  5.14.3.3:
+    state: P
+    evidence: git
+    note: 'коммит 317fd3d61513, дерево 9151363158ce; подписи: проверено 0, без подписи 1, не проверяется 1, недействительно 0 (политика report)'
+    ref: source/integrity.json
+    sha256: bff433e1e3bf5cdb6a393f8a44f241bcd41f6ddb45086879c667ba217415bb9b
+  5.16.3.2:
+    state: P
+    evidence: syft
+    note: 'компонентов с указанием версии и источника (purl): 8'
+    ref: sca/sbom.cdx.json
+    sha256: e31a7fc43f4e3b828660f88cc94a9c50463b8dcb174cffd1e1a07322d294a09c
+  5.16.3.4:
+    state: N
+    evidence: grype
+    note: анализ известных уязвимостей не выполнялся
+  5.17.3.5:
+    state: N
+    evidence: rbpo-pipeline
+    note: шаг конвейера не выполнялся
+  5.18.3.2:
+    state: P
+    evidence: junit
+    note: тестов 172, пройдены все, пропущено 1
+    ref: tests/junit.xml
+    sha256: a8d8764f4952eb8834af19a7a263ac8ec94d9d620e5356a555cab0909fd359f6
+  5.18.3.3:
+    state: P
+    evidence: junit
+    note: 'журнал: время запуска, результат и длительность каждого теста (JUnit) и вывод запуска'
+    ref: tests/junit.xml
+    sha256: a8d8764f4952eb8834af19a7a263ac8ec94d9d620e5356a555cab0909fd359f6
+  5.20.3.2:
+    state: F
+    evidence: rbpo-pipeline
+    note: 'неустранённых ошибок без решения о влиянии на безопасность: 2'
+    ref: release/unresolved.json
+    sha256: 3a5271c3cb224c5a2e3284f0778dde6307eb129b98324944647a2319072007e7
+  5.20.3.4:
+    state: N
+    evidence: gh
+    note: 'проверка аттестаций не выполнялась: аттестации происхождения создаются только в GitHub Actions'

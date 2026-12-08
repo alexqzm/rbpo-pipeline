@@ -1,0 +1,1874 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0
+rootdir: /home/claude/run/ws/pymodbus/src
+configfile: pyproject.toml
+testpaths: test
+plugins: asyncio-1.5.0, aiohttp-1.1.1, platformdirs-4.14.9, xdist-3.8.0, timeout-2.4.0, cov-7.1.0
+asyncio: mode=Mode.AUTO, debug=False, asyncio_default_fixture_loop_scope=function, asyncio_default_test_loop_scope=function
+timeout: 120.0s
+timeout method: signal
+timeout func_only: False
+created: 2/2 workers
+2 workers [2048 items]
+
+........................................................................ [  3%]
+........................................................................ [  7%]
+........................................................................ [ 10%]
+........................................................................ [ 14%]
+........................................................................ [ 17%]
+........................................................................ [ 21%]
+........................................................................ [ 24%]
+........................................................................ [ 28%]
+........................................................................ [ 31%]
+........................................................................ [ 35%]
+........................................................................ [ 38%]
+........................................................................ [ 42%]
+........................................................................ [ 45%]
+........................................................................ [ 49%]
+........................................................................ [ 52%]
+........................................................................ [ 56%]
+........................................................................ [ 59%]
+........................................................................ [ 63%]
+...............................................F.F.F.................... [ 66%]
+........................................................................ [ 70%]
+........................................................F.E.....F.E..... [ 73%]
+...E......FE..........F...............F.E................F..E........... [ 77%]
+.....F.E.................................E.............................. [ 80%]
+...................................................................FFF.. [ 83%]
+.............................................................sssss...... [ 87%]
+........................................................................ [ 91%]
+.......................................................F............F... [ 94%]
+........................................................................ [ 98%]
+.............................F.F........                                 [100%]Task exception was never retrieved
+future: <Task finished name='mock_server' coro=<run_async_server() done, defined at /home/claude/run/ws/pymodbus/src/examples/server_async.py:105> exception=RuntimeError('**Error** Cannot find certificate path=src')>
+Traceback (most recent call last):
+  File "/home/claude/run/ws/pymodbus/src/examples/server_async.py", line 161, in run_async_server
+    helper.get_certificate(
+    ~~~~~~~~~~~~~~~~~~~~~~^
+        "crt"
+        ^^^^^
+    ),  # The cert file path for TLS (used if sslctx is None)
+    ^
+  File "/home/claude/run/ws/pymodbus/src/examples/helper.py", line 133, in get_certificate
+    raise RuntimeError(f"**Error** Cannot find certificate path={cwd}")
+RuntimeError: **Error** Cannot find certificate path=src
+Task exception was never retrieved
+future: <Task finished name='mock_server' coro=<run_async_server() done, defined at /home/claude/run/ws/pymodbus/src/examples/server_async.py:105> exception=RuntimeError('**Error** Cannot find certificate path=src')>
+Traceback (most recent call last):
+  File "/home/claude/run/ws/pymodbus/src/examples/server_async.py", line 161, in run_async_server
+    helper.get_certificate(
+    ~~~~~~~~~~~~~~~~~~~~~~^
+        "crt"
+        ^^^^^
+    ),  # The cert file path for TLS (used if sslctx is None)
+    ^
+  File "/home/claude/run/ws/pymodbus/src/examples/helper.py", line 133, in get_certificate
+    raise RuntimeError(f"**Error** Cannot find certificate path={cwd}")
+RuntimeError: **Error** Cannot find certificate path=src
+
+==================================== ERRORS ====================================
+_ ERROR at teardown of TestClientServerAsyncExamples.test_combinations[tls-tls] _
+[gw0] linux -- Python 3.13.18 /home/claude/run/ws/pymodbus/venv-analyze/bin/python
+
+    def finalizer() -> None:
+        """Yield again, to finalize."""
+    
+        async def async_finalizer() -> None:
+            try:
+                await gen_obj.__anext__()
+            except StopAsyncIteration:
+                pass
+            else:
+                msg = "Async generator fixture didn't stop."
+                msg += "Yield only once."
+                raise ValueError(msg)
+    
+>       runner.run(async_finalizer(), context=context)
+
+../venv-analyze/lib/python3.13/site-packages/pytest_asyncio/plugin.py:431: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/local/lib/python3.13/asyncio/runners.py:119: in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.13/asyncio/base_events.py:726: in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+../venv-analyze/lib/python3.13/site-packages/pytest_asyncio/plugin.py:423: in async_finalizer
+    await gen_obj.__anext__()
+test/conftest.py:172: in _run_server
+    await ServerAsyncStop()
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    async def ServerAsyncStop() -> None:
+        """Terminate server."""
+        if not ModbusBaseServer.active_server:
+>           raise RuntimeError("Modbus server not running.")
+E           RuntimeError: Modbus server not running.
+
+pymodbus/server/startstop.py:154: RuntimeError
+------------------------------ Captured log setup ------------------------------
+WARNING  /home/claude/run/ws/pymodbus/src/examples/server_async.py:server_async.py:156 DO NOT use the test cerficitcate for production, it is self-signed and not considered secure!
+_ ERROR at teardown of TestClientServerAsyncExamples.test_client_no_calls[tls-tls] _
+[gw0] linux -- Python 3.13.18 /home/claude/run/ws/pymodbus/venv-analyze/bin/python
+
+    def finalizer() -> None:
+        """Yield again, to finalize."""
+    
+        async def async_finalizer() -> None:
+            try:
+                await gen_obj.__anext__()
+            except StopAsyncIteration:
+                pass
+            else:
+                msg = "Async generator fixture didn't stop."
+                msg += "Yield only once."
+                raise ValueError(msg)
+    
+>       runner.run(async_finalizer(), context=context)
+
+../venv-analyze/lib/python3.13/site-packages/pytest_asyncio/plugin.py:431: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/local/lib/python3.13/asyncio/runners.py:119: in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.13/asyncio/base_events.py:726: in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+../venv-analyze/lib/python3.13/site-packages/pytest_asyncio/plugin.py:423: in async_finalizer
+    await gen_obj.__anext__()
+test/conftest.py:172: in _run_server
+    await ServerAsyncStop()
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    async def ServerAsyncStop() -> None:
+        """Terminate server."""
+        if not ModbusBaseServer.active_server:
+>           raise RuntimeError("Modbus server not running.")
+E           RuntimeError: Modbus server not running.
+
+pymodbus/server/startstop.py:154: RuntimeError
+------------------------------ Captured log setup ------------------------------
+WARNING  /home/claude/run/ws/pymodbus/src/examples/server_async.py:server_async.py:156 DO NOT use the test cerficitcate for production, it is self-signed and not considered secure!
+_ ERROR at teardown of TestClientServerAsyncExamples.test_server_no_client[tls-tls] _
+[gw0] linux -- Python 3.13.18 /home/claude/run/ws/pymodbus/venv-analyze/bin/python
+
+    def finalizer() -> None:
+        """Yield again, to finalize."""
+    
+        async def async_finalizer() -> None:
+            try:
+                await gen_obj.__anext__()
+            except StopAsyncIteration:
+                pass
+            else:
+                msg = "Async generator fixture didn't stop."
+                msg += "Yield only once."
+                raise ValueError(msg)
+    
+>       runner.run(async_finalizer(), context=context)
+
+../venv-analyze/lib/python3.13/site-packages/pytest_asyncio/plugin.py:431: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/local/lib/python3.13/asyncio/runners.py:119: in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.13/asyncio/base_events.py:726: in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+../venv-analyze/lib/python3.13/site-packages/pytest_asyncio/plugin.py:423: in async_finalizer
+    await gen_obj.__anext__()
+test/conftest.py:172: in _run_server
+    await ServerAsyncStop()
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    async def ServerAsyncStop() -> None:
+        """Terminate server."""
+        if not ModbusBaseServer.active_server:
+>           raise RuntimeError("Modbus server not running.")
+E           RuntimeError: Modbus server not running.
+
+pymodbus/server/startstop.py:154: RuntimeError
+------------------------------ Captured log setup ------------------------------
+WARNING  /home/claude/run/ws/pymodbus/src/examples/server_async.py:server_async.py:156 DO NOT use the test cerficitcate for production, it is self-signed and not considered secure!
+_ ERROR at teardown of TestClientServerAsyncExamples.test_server_client_twice[tls-tls] _
+[gw0] linux -- Python 3.13.18 /home/claude/run/ws/pymodbus/venv-analyze/bin/python
+
+    def finalizer() -> None:
+        """Yield again, to finalize."""
+    
+        async def async_finalizer() -> None:
+            try:
+                await gen_obj.__anext__()
+            except StopAsyncIteration:
+                pass
+            else:
+                msg = "Async generator fixture didn't stop."
+                msg += "Yield only once."
+                raise ValueError(msg)
+    
+>       runner.run(async_finalizer(), context=context)
+
+../venv-analyze/lib/python3.13/site-packages/pytest_asyncio/plugin.py:431: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/local/lib/python3.13/asyncio/runners.py:119: in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.13/asyncio/base_events.py:726: in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+../venv-analyze/lib/python3.13/site-packages/pytest_asyncio/plugin.py:423: in async_finalizer
+    await gen_obj.__anext__()
+test/conftest.py:172: in _run_server
+    await ServerAsyncStop()
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    async def ServerAsyncStop() -> None:
+        """Terminate server."""
+        if not ModbusBaseServer.active_server:
+>           raise RuntimeError("Modbus server not running.")
+E           RuntimeError: Modbus server not running.
+
+pymodbus/server/startstop.py:154: RuntimeError
+------------------------------ Captured log setup ------------------------------
+WARNING  /home/claude/run/ws/pymodbus/src/examples/server_async.py:server_async.py:156 DO NOT use the test cerficitcate for production, it is self-signed and not considered secure!
+___ ERROR at teardown of TestAsyncExamples.test_client_async_calls[tls-tls] ____
+[gw1] linux -- Python 3.13.18 /home/claude/run/ws/pymodbus/venv-analyze/bin/python
+
+    def finalizer() -> None:
+        """Yield again, to finalize."""
+    
+        async def async_finalizer() -> None:
+            try:
+                await gen_obj.__anext__()
+            except StopAsyncIteration:
+                pass
+            else:
+                msg = "Async generator fixture didn't stop."
+                msg += "Yield only once."
+                raise ValueError(msg)
+    
+>       runner.run(async_finalizer(), context=context)
+
+../venv-analyze/lib/python3.13/site-packages/pytest_asyncio/plugin.py:431: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/local/lib/python3.13/asyncio/runners.py:119: in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.13/asyncio/base_events.py:726: in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+../venv-analyze/lib/python3.13/site-packages/pytest_asyncio/plugin.py:423: in async_finalizer
+    await gen_obj.__anext__()
+test/conftest.py:172: in _run_server
+    await ServerAsyncStop()
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    async def ServerAsyncStop() -> None:
+        """Terminate server."""
+        if not ModbusBaseServer.active_server:
+>           raise RuntimeError("Modbus server not running.")
+E           RuntimeError: Modbus server not running.
+
+pymodbus/server/startstop.py:154: RuntimeError
+------------------------------ Captured log setup ------------------------------
+WARNING  /home/claude/run/ws/pymodbus/src/examples/server_async.py:server_async.py:156 DO NOT use the test cerficitcate for production, it is self-signed and not considered secure!
+_ ERROR at teardown of TestAsyncExamples.test_client_async_calls_errors[tls-tls] _
+[gw1] linux -- Python 3.13.18 /home/claude/run/ws/pymodbus/venv-analyze/bin/python
+
+    def finalizer() -> None:
+        """Yield again, to finalize."""
+    
+        async def async_finalizer() -> None:
+            try:
+                await gen_obj.__anext__()
+            except StopAsyncIteration:
+                pass
+            else:
+                msg = "Async generator fixture didn't stop."
+                msg += "Yield only once."
+                raise ValueError(msg)
+    
+>       runner.run(async_finalizer(), context=context)
+
+../venv-analyze/lib/python3.13/site-packages/pytest_asyncio/plugin.py:431: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/local/lib/python3.13/asyncio/runners.py:119: in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.13/asyncio/base_events.py:726: in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+../venv-analyze/lib/python3.13/site-packages/pytest_asyncio/plugin.py:423: in async_finalizer
+    await gen_obj.__anext__()
+test/conftest.py:172: in _run_server
+    await ServerAsyncStop()
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    async def ServerAsyncStop() -> None:
+        """Terminate server."""
+        if not ModbusBaseServer.active_server:
+>           raise RuntimeError("Modbus server not running.")
+E           RuntimeError: Modbus server not running.
+
+pymodbus/server/startstop.py:154: RuntimeError
+------------------------------ Captured log setup ------------------------------
+WARNING  /home/claude/run/ws/pymodbus/src/examples/server_async.py:server_async.py:156 DO NOT use the test cerficitcate for production, it is self-signed and not considered secure!
+___ ERROR at teardown of TestAsyncExamples.test_client_calls_errors[tls-tls] ___
+[gw1] linux -- Python 3.13.18 /home/claude/run/ws/pymodbus/venv-analyze/bin/python
+
+    def finalizer() -> None:
+        """Yield again, to finalize."""
+    
+        async def async_finalizer() -> None:
+            try:
+                await gen_obj.__anext__()
+            except StopAsyncIteration:
+                pass
+            else:
+                msg = "Async generator fixture didn't stop."
+                msg += "Yield only once."
+                raise ValueError(msg)
+    
+>       runner.run(async_finalizer(), context=context)
+
+../venv-analyze/lib/python3.13/site-packages/pytest_asyncio/plugin.py:431: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/local/lib/python3.13/asyncio/runners.py:119: in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.13/asyncio/base_events.py:726: in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+../venv-analyze/lib/python3.13/site-packages/pytest_asyncio/plugin.py:423: in async_finalizer
+    await gen_obj.__anext__()
+test/conftest.py:172: in _run_server
+    await ServerAsyncStop()
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    async def ServerAsyncStop() -> None:
+        """Terminate server."""
+        if not ModbusBaseServer.active_server:
+>           raise RuntimeError("Modbus server not running.")
+E           RuntimeError: Modbus server not running.
+
+pymodbus/server/startstop.py:154: RuntimeError
+------------------------------ Captured log setup ------------------------------
+WARNING  /home/claude/run/ws/pymodbus/src/examples/server_async.py:server_async.py:156 DO NOT use the test cerficitcate for production, it is self-signed and not considered secure!
+___ ERROR at teardown of TestAsyncExamples.test_async_simple_client[tls-tls] ___
+[gw1] linux -- Python 3.13.18 /home/claude/run/ws/pymodbus/venv-analyze/bin/python
+
+    def finalizer() -> None:
+        """Yield again, to finalize."""
+    
+        async def async_finalizer() -> None:
+            try:
+                await gen_obj.__anext__()
+            except StopAsyncIteration:
+                pass
+            else:
+                msg = "Async generator fixture didn't stop."
+                msg += "Yield only once."
+                raise ValueError(msg)
+    
+>       runner.run(async_finalizer(), context=context)
+
+../venv-analyze/lib/python3.13/site-packages/pytest_asyncio/plugin.py:431: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/local/lib/python3.13/asyncio/runners.py:119: in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.13/asyncio/base_events.py:726: in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+../venv-analyze/lib/python3.13/site-packages/pytest_asyncio/plugin.py:423: in async_finalizer
+    await gen_obj.__anext__()
+test/conftest.py:172: in _run_server
+    await ServerAsyncStop()
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    async def ServerAsyncStop() -> None:
+        """Terminate server."""
+        if not ModbusBaseServer.active_server:
+>           raise RuntimeError("Modbus server not running.")
+E           RuntimeError: Modbus server not running.
+
+pymodbus/server/startstop.py:154: RuntimeError
+------------------------------ Captured log setup ------------------------------
+WARNING  /home/claude/run/ws/pymodbus/src/examples/server_async.py:server_async.py:156 DO NOT use the test cerficitcate for production, it is self-signed and not considered secure!
+=================================== FAILURES ===================================
+_________________ TestClientBase.test_client_tls_connect[True] _________________
+[gw1] linux -- Python 3.13.18 /home/claude/run/ws/pymodbus/venv-analyze/bin/python
+
+self = <test_client.TestClientBase object at 0x7f9234aeff50>, use_async = True
+
+    @pytest.mark.parametrize("use_async", [True, False])
+    def test_client_tls_connect(self, use_async):
+        """Test the tls client connection method."""
+        if use_async:
+            sslctx = generate_ssl(
+                False,
+>               certfile=get_certificate("crt"),
+                         ^^^^^^^^^^^^^^^^^^^^^^
+                keyfile=get_certificate("key"),
+            )
+
+test/client/test_client.py:755: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+suffix = 'crt'
+
+    def get_certificate(suffix: str):
+        """Get example certificate."""
+        delimiter = "\\" if os.name == "nt" else "/"
+        cwd = os.getcwd().split(delimiter)[-1]
+        if cwd == "examples":  # pragma: no cover
+            path = "."
+        elif cwd == "sub_examples":  # pragma: no cover
+            path = "../../examples"
+        elif cwd == "test":  # pragma: no cover
+            path = "../examples"
+        elif cwd == "pymodbus":  # pragma: no cover
+            path = "examples"
+        else:
+>           raise RuntimeError(f"**Error** Cannot find certificate path={cwd}")
+E           RuntimeError: **Error** Cannot find certificate path=src
+
+examples/helper.py:133: RuntimeError
+________________ TestClientBase.test_client_tls_connect[False] _________________
+[gw1] linux -- Python 3.13.18 /home/claude/run/ws/pymodbus/venv-analyze/bin/python
+
+self = <test_client.TestClientBase object at 0x7f9234859d50>, use_async = False
+
+    @pytest.mark.parametrize("use_async", [True, False])
+    def test_client_tls_connect(self, use_async):
+        """Test the tls client connection method."""
+        if use_async:
+            sslctx = generate_ssl(
+                False,
+                certfile=get_certificate("crt"),
+                keyfile=get_certificate("key"),
+            )
+        else:
+            sslctx = generate_ssl(
+                False,
+>               certfile=get_certificate("crt"),
+                         ^^^^^^^^^^^^^^^^^^^^^^
+                keyfile=get_certificate("key"),
+            )
+
+test/client/test_client.py:761: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+suffix = 'crt'
+
+    def get_certificate(suffix: str):
+        """Get example certificate."""
+        delimiter = "\\" if os.name == "nt" else "/"
+        cwd = os.getcwd().split(delimiter)[-1]
+        if cwd == "examples":  # pragma: no cover
+            path = "."
+        elif cwd == "sub_examples":  # pragma: no cover
+            path = "../../examples"
+        elif cwd == "test":  # pragma: no cover
+            path = "../examples"
+        elif cwd == "pymodbus":  # pragma: no cover
+            path = "examples"
+        else:
+>           raise RuntimeError(f"**Error** Cannot find certificate path={cwd}")
+E           RuntimeError: **Error** Cannot find certificate path=src
+
+examples/helper.py:133: RuntimeError
+___________________ TestClientBase.test_client_tls_connect2 ____________________
+[gw1] linux -- Python 3.13.18 /home/claude/run/ws/pymodbus/venv-analyze/bin/python
+
+self = <test_client.TestClientBase object at 0x7f92348753d0>
+
+    def test_client_tls_connect2(self):
+        """Test the tls client connection method."""
+        sslctx = generate_ssl(
+            False,
+>           certfile=get_certificate("crt"),
+                     ^^^^^^^^^^^^^^^^^^^^^^
+            keyfile=get_certificate("key"),
+        )
+
+test/client/test_client.py:780: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+suffix = 'crt'
+
+    def get_certificate(suffix: str):
+        """Get example certificate."""
+        delimiter = "\\" if os.name == "nt" else "/"
+        cwd = os.getcwd().split(delimiter)[-1]
+        if cwd == "examples":  # pragma: no cover
+            path = "."
+        elif cwd == "sub_examples":  # pragma: no cover
+            path = "../../examples"
+        elif cwd == "test":  # pragma: no cover
+            path = "../examples"
+        elif cwd == "pymodbus":  # pragma: no cover
+            path = "examples"
+        else:
+>           raise RuntimeError(f"**Error** Cannot find certificate path={cwd}")
+E           RuntimeError: **Error** Cannot find certificate path=src
+
+examples/helper.py:133: RuntimeError
+___________ TestClientServerAsyncExamples.test_combinations[tls-tls] ___________
+[gw0] linux -- Python 3.13.18 /home/claude/run/ws/pymodbus/venv-analyze/bin/python
+
+self = <test_client_server_async.TestClientServerAsyncExamples object at 0x7f09f30ea9e0>
+mock_server = ['--comm', 'tls', '--framer', 'tls', '--port', '8403', ...]
+mock_clc = ['--comm', 'tls', '--framer', 'tls', '--timeout', '0.1', ...]
+
+    async def test_combinations(self, mock_server, mock_clc):
+        """Run async client and server."""
+        assert mock_server
+>       await main(cmdline=mock_clc)
+
+test/examples/test_client_server_async.py:47: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+examples/client_async.py:142: in main
+    testclient = setup_async_client(description="Run client.", cmdline=cmdline)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+examples/client_async.py:110: in setup_async_client
+    helper.get_certificate("crt"),
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+suffix = 'crt'
+
+    def get_certificate(suffix: str):
+        """Get example certificate."""
+        delimiter = "\\" if os.name == "nt" else "/"
+        cwd = os.getcwd().split(delimiter)[-1]
+        if cwd == "examples":  # pragma: no cover
+            path = "."
+        elif cwd == "sub_examples":  # pragma: no cover
+            path = "../../examples"
+        elif cwd == "test":  # pragma: no cover
+            path = "../examples"
+        elif cwd == "pymodbus":  # pragma: no cover
+            path = "examples"
+        else:
+>           raise RuntimeError(f"**Error** Cannot find certificate path={cwd}")
+E           RuntimeError: **Error** Cannot find certificate path=src
+
+examples/helper.py:133: RuntimeError
+------------------------------ Captured log setup ------------------------------
+WARNING  /home/claude/run/ws/pymodbus/src/examples/server_async.py:server_async.py:156 DO NOT use the test cerficitcate for production, it is self-signed and not considered secure!
+_________ TestClientServerAsyncExamples.test_client_no_calls[tls-tls] __________
+[gw0] linux -- Python 3.13.18 /home/claude/run/ws/pymodbus/venv-analyze/bin/python
+
+self = <test_client_server_async.TestClientServerAsyncExamples object at 0x7f09f306b750>
+mock_server = ['--comm', 'tls', '--framer', 'tls', '--port', '8409', ...]
+mock_clc = ['--comm', 'tls', '--framer', 'tls', '--timeout', '0.1', ...]
+
+    async def test_client_no_calls(self, mock_server, mock_clc):
+        """Run async client and server."""
+        assert mock_server
+>       test_client = setup_async_client(cmdline=mock_clc)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test/examples/test_client_server_async.py:52: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+examples/client_async.py:110: in setup_async_client
+    helper.get_certificate("crt"),
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+suffix = 'crt'
+
+    def get_certificate(suffix: str):
+        """Get example certificate."""
+        delimiter = "\\" if os.name == "nt" else "/"
+        cwd = os.getcwd().split(delimiter)[-1]
+        if cwd == "examples":  # pragma: no cover
+            path = "."
+        elif cwd == "sub_examples":  # pragma: no cover
+            path = "../../examples"
+        elif cwd == "test":  # pragma: no cover
+            path = "../examples"
+        elif cwd == "pymodbus":  # pragma: no cover
+            path = "examples"
+        else:
+>           raise RuntimeError(f"**Error** Cannot find certificate path={cwd}")
+E           RuntimeError: **Error** Cannot find certificate path=src
+
+examples/helper.py:133: RuntimeError
+------------------------------ Captured log setup ------------------------------
+WARNING  /home/claude/run/ws/pymodbus/src/examples/server_async.py:server_async.py:156 DO NOT use the test cerficitcate for production, it is self-signed and not considered secure!
+_______ TestClientServerAsyncExamples.test_server_client_twice[tls-tls] ________
+[gw0] linux -- Python 3.13.18 /home/claude/run/ws/pymodbus/venv-analyze/bin/python
+
+self = <test_client_server_async.TestClientServerAsyncExamples object at 0x7f09f2e51f40>
+mock_server = ['--comm', 'tls', '--framer', 'tls', '--port', '8421', ...]
+use_comm = 'tls'
+mock_clc = ['--comm', 'tls', '--framer', 'tls', '--timeout', '0.1', ...]
+
+    async def test_server_client_twice(self, mock_server, use_comm, mock_clc):
+        """Run async server without client."""
+        assert mock_server
+        if use_comm == "serial":
+            # Serial do not allow mmulti point.
+            return
+>       test_client = setup_async_client(cmdline=mock_clc)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test/examples/test_client_server_async.py:65: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+examples/client_async.py:110: in setup_async_client
+    helper.get_certificate("crt"),
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+suffix = 'crt'
+
+    def get_certificate(suffix: str):
+        """Get example certificate."""
+        delimiter = "\\" if os.name == "nt" else "/"
+        cwd = os.getcwd().split(delimiter)[-1]
+        if cwd == "examples":  # pragma: no cover
+            path = "."
+        elif cwd == "sub_examples":  # pragma: no cover
+            path = "../../examples"
+        elif cwd == "test":  # pragma: no cover
+            path = "../examples"
+        elif cwd == "pymodbus":  # pragma: no cover
+            path = "examples"
+        else:
+>           raise RuntimeError(f"**Error** Cannot find certificate path={cwd}")
+E           RuntimeError: **Error** Cannot find certificate path=src
+
+examples/helper.py:133: RuntimeError
+------------------------------ Captured log setup ------------------------------
+WARNING  /home/claude/run/ws/pymodbus/src/examples/server_async.py:server_async.py:156 DO NOT use the test cerficitcate for production, it is self-signed and not considered secure!
+_________ TestClientServerAsyncExamples.test_client_no_server[tls-tls] _________
+[gw0] linux -- Python 3.13.18 /home/claude/run/ws/pymodbus/venv-analyze/bin/python
+
+self = <test_client_server_async.TestClientServerAsyncExamples object at 0x7f09f2c403b0>
+mock_clc = ['--comm', 'tls', '--framer', 'tls', '--timeout', '0.1', ...]
+
+    async def test_client_no_server(self, mock_clc):
+        """Run async client without server."""
+>       test_client = setup_async_client(cmdline=mock_clc)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test/examples/test_client_server_async.py:73: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+examples/client_async.py:110: in setup_async_client
+    helper.get_certificate("crt"),
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+suffix = 'crt'
+
+    def get_certificate(suffix: str):
+        """Get example certificate."""
+        delimiter = "\\" if os.name == "nt" else "/"
+        cwd = os.getcwd().split(delimiter)[-1]
+        if cwd == "examples":  # pragma: no cover
+            path = "."
+        elif cwd == "sub_examples":  # pragma: no cover
+            path = "../../examples"
+        elif cwd == "test":  # pragma: no cover
+            path = "../examples"
+        elif cwd == "pymodbus":  # pragma: no cover
+            path = "examples"
+        else:
+>           raise RuntimeError(f"**Error** Cannot find certificate path={cwd}")
+E           RuntimeError: **Error** Cannot find certificate path=src
+
+examples/helper.py:133: RuntimeError
+______________ TestAsyncExamples.test_client_async_calls[tls-tls] ______________
+[gw1] linux -- Python 3.13.18 /home/claude/run/ws/pymodbus/venv-analyze/bin/python
+
+self = <test_examples.TestAsyncExamples object at 0x7f92348d68b0>
+mock_server = ['--comm', 'tls', '--framer', 'tls', '--port', '7903', ...]
+
+    async def test_client_async_calls(self, mock_server):
+        """Test client_async_calls."""
+>       await main_client_async_calls(cmdline=mock_server)
+
+test/examples/test_examples.py:136: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+examples/client_async_calls.py:298: in main
+    testclient = client_async.setup_async_client(
+examples/client_async.py:110: in setup_async_client
+    helper.get_certificate("crt"),
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+suffix = 'crt'
+
+    def get_certificate(suffix: str):
+        """Get example certificate."""
+        delimiter = "\\" if os.name == "nt" else "/"
+        cwd = os.getcwd().split(delimiter)[-1]
+        if cwd == "examples":  # pragma: no cover
+            path = "."
+        elif cwd == "sub_examples":  # pragma: no cover
+            path = "../../examples"
+        elif cwd == "test":  # pragma: no cover
+            path = "../examples"
+        elif cwd == "pymodbus":  # pragma: no cover
+            path = "examples"
+        else:
+>           raise RuntimeError(f"**Error** Cannot find certificate path={cwd}")
+E           RuntimeError: **Error** Cannot find certificate path=src
+
+examples/helper.py:133: RuntimeError
+------------------------------ Captured log setup ------------------------------
+WARNING  /home/claude/run/ws/pymodbus/src/examples/server_async.py:server_async.py:156 DO NOT use the test cerficitcate for production, it is self-signed and not considered secure!
+__________ TestAsyncExamples.test_client_async_calls_errors[tls-tls] ___________
+[gw1] linux -- Python 3.13.18 /home/claude/run/ws/pymodbus/venv-analyze/bin/python
+
+self = <test_examples.TestAsyncExamples object at 0x7f923459d050>
+mock_server = ['--comm', 'tls', '--framer', 'tls', '--port', '7909', ...]
+
+    async def test_client_async_calls_errors(self, mock_server):
+        """Test client_async_calls."""
+>       client = setup_async_client(cmdline=mock_server)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test/examples/test_examples.py:140: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+examples/client_async.py:110: in setup_async_client
+    helper.get_certificate("crt"),
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+suffix = 'crt'
+
+    def get_certificate(suffix: str):
+        """Get example certificate."""
+        delimiter = "\\" if os.name == "nt" else "/"
+        cwd = os.getcwd().split(delimiter)[-1]
+        if cwd == "examples":  # pragma: no cover
+            path = "."
+        elif cwd == "sub_examples":  # pragma: no cover
+            path = "../../examples"
+        elif cwd == "test":  # pragma: no cover
+            path = "../examples"
+        elif cwd == "pymodbus":  # pragma: no cover
+            path = "examples"
+        else:
+>           raise RuntimeError(f"**Error** Cannot find certificate path={cwd}")
+E           RuntimeError: **Error** Cannot find certificate path=src
+
+examples/helper.py:133: RuntimeError
+------------------------------ Captured log setup ------------------------------
+WARNING  /home/claude/run/ws/pymodbus/src/examples/server_async.py:server_async.py:156 DO NOT use the test cerficitcate for production, it is self-signed and not considered secure!
+_____________ TestAsyncExamples.test_client_calls_errors[tls-tls] ______________
+[gw1] linux -- Python 3.13.18 /home/claude/run/ws/pymodbus/venv-analyze/bin/python
+
+self = <test_examples.TestAsyncExamples object at 0x7f9234435610>
+mock_server = ['--comm', 'tls', '--framer', 'tls', '--port', '7915', ...]
+
+    async def test_client_calls_errors(self, mock_server):
+        """Test client_calls."""
+>       client = setup_async_client(cmdline=mock_server)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test/examples/test_examples.py:152: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+examples/client_async.py:110: in setup_async_client
+    helper.get_certificate("crt"),
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+suffix = 'crt'
+
+    def get_certificate(suffix: str):
+        """Get example certificate."""
+        delimiter = "\\" if os.name == "nt" else "/"
+        cwd = os.getcwd().split(delimiter)[-1]
+        if cwd == "examples":  # pragma: no cover
+            path = "."
+        elif cwd == "sub_examples":  # pragma: no cover
+            path = "../../examples"
+        elif cwd == "test":  # pragma: no cover
+            path = "../examples"
+        elif cwd == "pymodbus":  # pragma: no cover
+            path = "examples"
+        else:
+>           raise RuntimeError(f"**Error** Cannot find certificate path={cwd}")
+E           RuntimeError: **Error** Cannot find certificate path=src
+
+examples/helper.py:133: RuntimeError
+------------------------------ Captured log setup ------------------------------
+WARNING  /home/claude/run/ws/pymodbus/src/examples/server_async.py:server_async.py:156 DO NOT use the test cerficitcate for production, it is self-signed and not considered secure!
+____________ TestAsyncioServer.test_async_start_tls_server_no_loop _____________
+[gw1] linux -- Python 3.13.18 /home/claude/run/ws/pymodbus/venv-analyze/bin/python
+
+self = <test_server_asyncio.TestAsyncioServer object at 0x7f923434a000>
+
+    async def test_async_start_tls_server_no_loop(self):
+        """Test that the modbus tls asyncio server starts correctly."""
+        with mock.patch.object(ssl.SSLContext, "load_cert_chain"):
+>           await self.start_server(do_tls=True, do_forever=False, do_ident=True)
+
+test/server/test_server_asyncio.py:345: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+test/server/test_server_asyncio.py:168: in start_server
+    certfile=get_certificate("crt"),
+             ^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+suffix = 'crt'
+
+    def get_certificate(suffix: str):
+        """Get example certificate."""
+        delimiter = "\\" if os.name == "nt" else "/"
+        cwd = os.getcwd().split(delimiter)[-1]
+        if cwd == "examples":  # pragma: no cover
+            path = "."
+        elif cwd == "sub_examples":  # pragma: no cover
+            path = "../../examples"
+        elif cwd == "test":  # pragma: no cover
+            path = "../examples"
+        elif cwd == "pymodbus":  # pragma: no cover
+            path = "examples"
+        else:
+>           raise RuntimeError(f"**Error** Cannot find certificate path={cwd}")
+E           RuntimeError: **Error** Cannot find certificate path=src
+
+examples/helper.py:133: RuntimeError
+________________ TestAsyncioServer.test_async_start_tls_server _________________
+[gw1] linux -- Python 3.13.18 /home/claude/run/ws/pymodbus/venv-analyze/bin/python
+
+self = <test_server_asyncio.TestAsyncioServer object at 0x7f9234719d90>
+
+    async def test_async_start_tls_server(self):
+        """Test that the modbus tls asyncio server starts correctly."""
+        with mock.patch.object(ssl.SSLContext, "load_cert_chain"):
+>           await self.start_server(do_tls=True, do_ident=True)
+
+test/server/test_server_asyncio.py:351: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+test/server/test_server_asyncio.py:168: in start_server
+    certfile=get_certificate("crt"),
+             ^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+suffix = 'crt'
+
+    def get_certificate(suffix: str):
+        """Get example certificate."""
+        delimiter = "\\" if os.name == "nt" else "/"
+        cwd = os.getcwd().split(delimiter)[-1]
+        if cwd == "examples":  # pragma: no cover
+            path = "."
+        elif cwd == "sub_examples":  # pragma: no cover
+            path = "../../examples"
+        elif cwd == "test":  # pragma: no cover
+            path = "../examples"
+        elif cwd == "pymodbus":  # pragma: no cover
+            path = "examples"
+        else:
+>           raise RuntimeError(f"**Error** Cannot find certificate path={cwd}")
+E           RuntimeError: **Error** Cannot find certificate path=src
+
+examples/helper.py:133: RuntimeError
+_________ TestAsyncioServer.test_async_tls_server_serve_forever_twice __________
+[gw1] linux -- Python 3.13.18 /home/claude/run/ws/pymodbus/venv-analyze/bin/python
+
+self = <test_server_asyncio.TestAsyncioServer object at 0x7f9234719a90>
+
+    async def test_async_tls_server_serve_forever_twice(self):
+        """Call on serve_forever() twice should result in a runtime error."""
+        with mock.patch.object(ssl.SSLContext, "load_cert_chain"):
+>           await self.start_server(do_tls=True)
+
+test/server/test_server_asyncio.py:357: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+test/server/test_server_asyncio.py:168: in start_server
+    certfile=get_certificate("crt"),
+             ^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+suffix = 'crt'
+
+    def get_certificate(suffix: str):
+        """Get example certificate."""
+        delimiter = "\\" if os.name == "nt" else "/"
+        cwd = os.getcwd().split(delimiter)[-1]
+        if cwd == "examples":  # pragma: no cover
+            path = "."
+        elif cwd == "sub_examples":  # pragma: no cover
+            path = "../../examples"
+        elif cwd == "test":  # pragma: no cover
+            path = "../examples"
+        elif cwd == "pymodbus":  # pragma: no cover
+            path = "examples"
+        else:
+>           raise RuntimeError(f"**Error** Cannot find certificate path={cwd}")
+E           RuntimeError: **Error** Cannot find certificate path=src
+
+examples/helper.py:133: RuntimeError
+_________________ TestStartStopServer.test_StartAsyncTlsServer _________________
+[gw1] linux -- Python 3.13.18 /home/claude/run/ws/pymodbus/venv-analyze/bin/python
+
+self = <test_startstop.TestStartStopServer object at 0x7f92343e9810>
+mock_method = <AsyncMock name='serve_forever' id='140265916479008'>
+
+    @mock.patch("pymodbus.server.ModbusBaseServer.serve_forever")
+    async def test_StartAsyncTlsServer(self, mock_method):
+        """Test  StartAsyncTlsServer."""
+        mock_method.return_value = True
+        await StartAsyncTlsServer(
+            ModbusServerContext(devices=ModbusDeviceContext(), single=True),
+            sslctx=generate_ssl(
+                False,
+>               certfile=get_certificate("crt"),
+                         ^^^^^^^^^^^^^^^^^^^^^^
+                keyfile=get_certificate("key"),
+            ),
+        )
+
+test/server/test_startstop.py:66: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+suffix = 'crt'
+
+    def get_certificate(suffix: str):
+        """Get example certificate."""
+        delimiter = "\\" if os.name == "nt" else "/"
+        cwd = os.getcwd().split(delimiter)[-1]
+        if cwd == "examples":  # pragma: no cover
+            path = "."
+        elif cwd == "sub_examples":  # pragma: no cover
+            path = "../../examples"
+        elif cwd == "test":  # pragma: no cover
+            path = "../examples"
+        elif cwd == "pymodbus":  # pragma: no cover
+            path = "examples"
+        else:
+>           raise RuntimeError(f"**Error** Cannot find certificate path={cwd}")
+E           RuntimeError: **Error** Cannot find certificate path=src
+
+examples/helper.py:133: RuntimeError
+----------------------------- Captured stderr call -----------------------------
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,277 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:32,278 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+------------------------------ Captured log call -------------------------------
+WARNING  pymodbus.logging:context.py:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+WARNING  pymodbus.logging:context.py:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+___________________ TestStartStopServer.test_StartTlsServer ____________________
+[gw1] linux -- Python 3.13.18 /home/claude/run/ws/pymodbus/venv-analyze/bin/python
+
+self = <test_startstop.TestStartStopServer object at 0x7f92341c09b0>
+mock_method = <AsyncMock name='serve_forever' id='140265916478336'>
+
+    @mock.patch("pymodbus.server.ModbusBaseServer.serve_forever")
+    def test_StartTlsServer(self, mock_method):
+        """Test  StartTlsServer."""
+        mock_method.return_value = True
+        StartTlsServer(
+            ModbusServerContext(devices=ModbusDeviceContext(), single=True),
+            sslctx=generate_ssl(
+                False,
+>               certfile=get_certificate("crt"),
+                         ^^^^^^^^^^^^^^^^^^^^^^
+                keyfile=get_certificate("key"),
+            ),
+        )
+
+test/server/test_startstop.py:126: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+suffix = 'crt'
+
+    def get_certificate(suffix: str):
+        """Get example certificate."""
+        delimiter = "\\" if os.name == "nt" else "/"
+        cwd = os.getcwd().split(delimiter)[-1]
+        if cwd == "examples":  # pragma: no cover
+            path = "."
+        elif cwd == "sub_examples":  # pragma: no cover
+            path = "../../examples"
+        elif cwd == "test":  # pragma: no cover
+            path = "../examples"
+        elif cwd == "pymodbus":  # pragma: no cover
+            path = "examples"
+        else:
+>           raise RuntimeError(f"**Error** Cannot find certificate path={cwd}")
+E           RuntimeError: **Error** Cannot find certificate path=src
+
+examples/helper.py:133: RuntimeError
+----------------------------- Captured stderr call -----------------------------
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,122 WARNING context:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+2026-12-07 22:59:33,123 WARNING context:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+------------------------------ Captured log call -------------------------------
+WARNING  pymodbus.logging:context.py:66 ModbusDeviceContext, ModbusSequentialDataBlock, ModbusSparseDataBlock are deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+WARNING  pymodbus.logging:context.py:121 ModbusServerContext is deprecated and will be removed in v4.
+Please convert to SimData/SimDevice.
+Please read https://pymodbus.readthedocs.io/en/dev/source/upgrade_40.html#convert-to-simdata-simdevice
+___________________ TestHelperExamples.test_certificate[crt] ___________________
+[gw1] linux -- Python 3.13.18 /home/claude/run/ws/pymodbus/venv-analyze/bin/python
+
+self = <test_helper.TestHelperExamples object at 0x7f92348d6ea0>, suffix = 'crt'
+
+    @pytest.mark.parametrize("suffix", ["crt", "key"])
+    def test_certificate(self, suffix):
+        """Test certificate."""
+>       path = helper.get_certificate(suffix)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test/examples/test_helper.py:45: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+suffix = 'crt'
+
+    def get_certificate(suffix: str):
+        """Get example certificate."""
+        delimiter = "\\" if os.name == "nt" else "/"
+        cwd = os.getcwd().split(delimiter)[-1]
+        if cwd == "examples":  # pragma: no cover
+            path = "."
+        elif cwd == "sub_examples":  # pragma: no cover
+            path = "../../examples"
+        elif cwd == "test":  # pragma: no cover
+            path = "../examples"
+        elif cwd == "pymodbus":  # pragma: no cover
+            path = "examples"
+        else:
+>           raise RuntimeError(f"**Error** Cannot find certificate path={cwd}")
+E           RuntimeError: **Error** Cannot find certificate path=src
+
+examples/helper.py:133: RuntimeError
+___________________ TestHelperExamples.test_certificate[key] ___________________
+[gw1] linux -- Python 3.13.18 /home/claude/run/ws/pymodbus/venv-analyze/bin/python
+
+self = <test_helper.TestHelperExamples object at 0x7f92345db770>, suffix = 'key'
+
+    @pytest.mark.parametrize("suffix", ["crt", "key"])
+    def test_certificate(self, suffix):
+        """Test certificate."""
+>       path = helper.get_certificate(suffix)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test/examples/test_helper.py:45: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+suffix = 'key'
+
+    def get_certificate(suffix: str):
+        """Get example certificate."""
+        delimiter = "\\" if os.name == "nt" else "/"
+        cwd = os.getcwd().split(delimiter)[-1]
+        if cwd == "examples":  # pragma: no cover
+            path = "."
+        elif cwd == "sub_examples":  # pragma: no cover
+            path = "../../examples"
+        elif cwd == "test":  # pragma: no cover
+            path = "../examples"
+        elif cwd == "pymodbus":  # pragma: no cover
+            path = "examples"
+        else:
+>           raise RuntimeError(f"**Error** Cannot find certificate path={cwd}")
+E           RuntimeError: **Error** Cannot find certificate path=src
+
+examples/helper.py:133: RuntimeError
+- generated xml file: /home/claude/run/parts/pymodbus/analyze/tests/junit.xml --
+============================= slowest 3 durations ==============================
+10.21s call     test/examples/test_examples.py::TestExamples::test_updating_server
+6.01s call     test/examples/test_examples.py::TestExamples::test_heatpump
+4.04s call     test/examples/test_examples.py::TestExamples::test_package_tool
+=========================== short test summary info ============================
+FAILED test/client/test_client.py::TestClientBase::test_client_tls_connect[True]
+FAILED test/client/test_client.py::TestClientBase::test_client_tls_connect[False]
+FAILED test/client/test_client.py::TestClientBase::test_client_tls_connect2
+FAILED test/examples/test_client_server_async.py::TestClientServerAsyncExamples::test_combinations[tls-tls]
+FAILED test/examples/test_client_server_async.py::TestClientServerAsyncExamples::test_client_no_calls[tls-tls]
+FAILED test/examples/test_client_server_async.py::TestClientServerAsyncExamples::test_server_client_twice[tls-tls]
+FAILED test/examples/test_client_server_async.py::TestClientServerAsyncExamples::test_client_no_server[tls-tls]
+FAILED test/examples/test_examples.py::TestAsyncExamples::test_client_async_calls[tls-tls]
+FAILED test/examples/test_examples.py::TestAsyncExamples::test_client_async_calls_errors[tls-tls]
+FAILED test/examples/test_examples.py::TestAsyncExamples::test_client_calls_errors[tls-tls]
+FAILED test/server/test_server_asyncio.py::TestAsyncioServer::test_async_start_tls_server_no_loop
+FAILED test/server/test_server_asyncio.py::TestAsyncioServer::test_async_start_tls_server
+FAILED test/server/test_server_asyncio.py::TestAsyncioServer::test_async_tls_server_serve_forever_twice
+FAILED test/server/test_startstop.py::TestStartStopServer::test_StartAsyncTlsServer
+FAILED test/server/test_startstop.py::TestStartStopServer::test_StartTlsServer
+FAILED test/examples/test_helper.py::TestHelperExamples::test_certificate[crt]
+FAILED test/examples/test_helper.py::TestHelperExamples::test_certificate[key]
+ERROR test/examples/test_client_server_async.py::TestClientServerAsyncExamples::test_combinations[tls-tls]
+ERROR test/examples/test_client_server_async.py::TestClientServerAsyncExamples::test_client_no_calls[tls-tls]
+ERROR test/examples/test_client_server_async.py::TestClientServerAsyncExamples::test_server_no_client[tls-tls]
+ERROR test/examples/test_client_server_async.py::TestClientServerAsyncExamples::test_server_client_twice[tls-tls]
+ERROR test/examples/test_examples.py::TestAsyncExamples::test_client_async_calls[tls-tls]
+ERROR test/examples/test_examples.py::TestAsyncExamples::test_client_async_calls_errors[tls-tls]
+ERROR test/examples/test_examples.py::TestAsyncExamples::test_client_calls_errors[tls-tls]
+ERROR test/examples/test_examples.py::TestAsyncExamples::test_async_simple_client[tls-tls]
+======= 17 failed, 2026 passed, 5 skipped, 8 errors in 166.89s (0:02:46) =======

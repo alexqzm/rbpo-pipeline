@@ -1,0 +1,8 @@
+{
+  "analyze": 80.721404596,
+  "build": 8.484723212,
+  "sast": 37.147939474,
+  "tests": 33.342813050,
+  "rebuild": 8.285517380,
+  "tag": "45.3.1", "slug": "cantools/cantools", "commit": "53a6c6bd39624bf21c9746cabd24f8de977ab8e0"
+}

@@ -1,0 +1,15 @@
+{
+  "artifact": "5.20.3.2",
+  "state": "P",
+  "files": [
+    "release/unresolved.json"
+  ],
+  "summary": {
+    "blocking": 0,
+    "accepted": 0,
+    "below_threshold": 0,
+    "expired": 0
+  },
+  "note": "неустранённых ошибок выше порогов без решения нет; принято с обоснованием 0, ниже порогов 0",
+  "producer": "rbpo-pipeline"
+}

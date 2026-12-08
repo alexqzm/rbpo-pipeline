@@ -1,0 +1,11 @@
+{
+  "build": {
+    "minimalmodbus-2.1.1-py3-none-any.whl": "116b61102c1aefa0972f2566b7be3387454b50f8c7fd78a41338f460ddf6b9e2",
+    "minimalmodbus-2.1.1.tar.gz": "af350f35fef96c2b6611b11c61571e4070b41650ac4b4f07372d1218f764b4ca"
+  },
+  "rebuild": {
+    "minimalmodbus-2.1.1-py3-none-any.whl": "116b61102c1aefa0972f2566b7be3387454b50f8c7fd78a41338f460ddf6b9e2",
+    "minimalmodbus-2.1.1.tar.gz": "af350f35fef96c2b6611b11c61571e4070b41650ac4b4f07372d1218f764b4ca"
+  },
+  "differ": []
+}

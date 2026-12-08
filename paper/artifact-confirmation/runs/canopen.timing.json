@@ -1,0 +1,8 @@
+{
+  "analyze": 51.799698068,
+  "build": 7.372232046,
+  "sast": 32.559848016,
+  "tests": 11.574074994,
+  "rebuild": 7.169801049,
+  "tag": "v2.4.1", "slug": "christiansandberg/canopen", "commit": "317fd3d61513b33ddb1aaf8a3ea2c23384a275ee"
+}

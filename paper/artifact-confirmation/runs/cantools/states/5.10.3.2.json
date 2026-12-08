@@ -1,0 +1,20 @@
+{
+  "artifact": "5.10.3.2",
+  "state": "F",
+  "files": [
+    "sast/tools.json"
+  ],
+  "summary": {
+    "tools": [
+      {
+        "name": "Semgrep OSS",
+        "version": "1.182.1"
+      }
+    ],
+    "uncovered": [
+      "C"
+    ]
+  },
+  "note": "языки без статического анализа: C",
+  "producer": "rbpo-pipeline"
+}

@@ -1,0 +1,52 @@
+{
+  "range": {
+    "base": "49905727b26fd273eecdb534946e67021d4666ff",
+    "head": "317fd3d61513b33ddb1aaf8a3ea2c23384a275ee",
+    "how": "выпуск: предыдущий тег..текущий тег",
+    "shallow_clone": false
+  },
+  "project_dir": ".",
+  "commits": [
+    {
+      "sha": "317fd3d61513b33ddb1aaf8a3ea2c23384a275ee",
+      "author": "André Colomb",
+      "authored": "2025-08-05T13:06:12+02:00",
+      "committer": "GitHub",
+      "committed": "2025-08-05T13:06:12+02:00",
+      "local_signature": "E",
+      "merge": false,
+      "subject": "build: Fix package auto-discovery (ref #468) (#608)"
+    },
+    {
+      "sha": "b50616b57afc9ef048469b2064b1b8e9bc0434c3",
+      "author": "André Colomb",
+      "authored": "2025-08-05T12:47:38+02:00",
+      "committer": "André Colomb",
+      "committed": "2025-08-05T12:47:38+02:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "Remove Sphinx roles from README.rst"
+    }
+  ],
+  "files": [
+    {
+      "status": "M",
+      "path": "README.rst",
+      "kind": "documentation",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "pyproject.toml",
+      "kind": "software",
+      "in_project": true
+    }
+  ],
+  "counts": {
+    "commits": 2,
+    "files": 2,
+    "project_files": 2,
+    "software": 1,
+    "documentation": 1
+  }
+}

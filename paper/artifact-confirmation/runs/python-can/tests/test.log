@@ -1,0 +1,1595 @@
+╭──────────────────────────────────────────────── test session starts ─────────────────────────────────────────────────╮
+│ platform [32mlinux[0m pytest [36m8.4.2[0m python [36m3.13.18[0m                                                                           │
+│ plugins [36mcov-6.2.1, hypothesis-6.137.3, timeout-2.4.0, modern-0.7.5[0m                                                   │
+│ root [1;35m/home/claude/run/ws/python-can/src[0m                                                                              │
+│ configfile [1;35mtox.ini[0m                                                                                                   │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+[1;32mCollected[0m [1m603[0m items ([1m603[0m [1;32mselected[0m)
+[1;32m      PASS[0m [   3.688ms] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBack2BackTestCase::test_dlc_less_than_eight[0m
+[1;32m      PASS[0m [   1.884ms] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBack2BackTestCase::test_extended_message[0m
+[1;32m      PASS[0m [   1.788ms] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBack2BackTestCase::test_fd_message[0m
+[1;32m      PASS[0m [   1.680ms] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBack2BackTestCase::test_fd_message_with_brs[0m
+[1;32m      PASS[0m [   1.563ms] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBack2BackTestCase::test_fileno[0m
+[1;33m      SKIP[0m [   753.4us] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBack2BackTestCase::test_message_is_rx[0m (TODO: how shall this be treated if sending messages locally? should be done uniformly)
+[1;33m      SKIP[0m [   495.3us] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBack2BackTestCase::test_message_is_rx_receive_own_messages[0m (TODO: how shall this be treated if sending messages locally? should be done uniformly)
+[1;32m      PASS[0m [   1.590ms] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBack2BackTestCase::test_multiple_shutdown[0m
+[1;32m      PASS[0m [   102.1ms] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBack2BackTestCase::test_no_message[0m
+[1;32m      PASS[0m [   1.939ms] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBack2BackTestCase::test_remote_message[0m
+[1;32m      PASS[0m [    1.628s] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBack2BackTestCase::test_send_periodic_duration[0m
+[1;32m      PASS[0m [   1.305ms] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBack2BackTestCase::test_standard_message[0m
+[1;32m      PASS[0m [   11.47ms] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBack2BackTestCase::test_sub_second_timestamp_resolution[0m
+[1;32m      PASS[0m [    2.002s] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBack2BackTestCase::test_timestamp[0m
+[1;32m      PASS[0m [   1.230ms] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBack2BackTestCase::test_timestamp_is_absolute[0m
+[1;32m      PASS[0m [   2.835ms] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBack2BackTestCase::test_unique_message_instances[0m
+[1;33m      SKIP[0m [   303.0us] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestSocketCan::test_dlc_less_than_eight[0m (skip testing of socketcan)
+[1;33m      SKIP[0m [   241.3us] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestSocketCan::test_extended_message[0m (skip testing of socketcan)
+[1;33m      SKIP[0m [   265.0us] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestSocketCan::test_fd_message[0m (skip testing of socketcan)
+[1;33m      SKIP[0m [   252.7us] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestSocketCan::test_fd_message_with_brs[0m (skip testing of socketcan)
+[1;33m      SKIP[0m [   233.4us] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestSocketCan::test_fileno[0m (skip testing of socketcan)
+[1;33m      SKIP[0m [   237.8us] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestSocketCan::test_message_is_rx[0m (skip testing of socketcan)
+[1;33m      SKIP[0m [   234.0us] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestSocketCan::test_message_is_rx_receive_own_messages[0m (skip testing of socketcan)
+[1;33m      SKIP[0m [   225.8us] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestSocketCan::test_multiple_shutdown[0m (skip testing of socketcan)
+[1;33m      SKIP[0m [   288.2us] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestSocketCan::test_no_message[0m (skip testing of socketcan)
+[1;33m      SKIP[0m [   403.8us] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestSocketCan::test_remote_message[0m (skip testing of socketcan)
+[1;33m      SKIP[0m [   322.5us] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestSocketCan::test_send_periodic_duration[0m (skip testing of socketcan)
+[1;33m      SKIP[0m [   470.7us] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestSocketCan::test_standard_message[0m (skip testing of socketcan)
+[1;33m      SKIP[0m [   297.7us] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestSocketCan::test_sub_second_timestamp_resolution[0m (skip testing of socketcan)
+[1;33m      SKIP[0m [   295.9us] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestSocketCan::test_timestamp[0m (skip testing of socketcan)
+[1;33m      SKIP[0m [   258.1us] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestSocketCan::test_timestamp_is_absolute[0m (skip testing of socketcan)
+[1;33m      SKIP[0m [   300.7us] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestSocketCan::test_unique_message_instances[0m (skip testing of socketcan)
+[1;32m      PASS[0m [   5.109ms] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestUdpMulticastBusIPv4::test_dlc_less_than_eight[0m
+[1;32m      PASS[0m [   1.819ms] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestUdpMulticastBusIPv4::test_extended_message[0m
+[1;32m      PASS[0m [   1.337ms] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestUdpMulticastBusIPv4::test_fd_message[0m
+[1;32m      PASS[0m [   2.314ms] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestUdpMulticastBusIPv4::test_fd_message_with_brs[0m
+[1;32m      PASS[0m [   1.024ms] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestUdpMulticastBusIPv4::test_fileno[0m
+[1;33m      SKIP[0m [   255.6us] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestUdpMulticastBusIPv4::test_message_is_rx[0m (TODO: how shall this be treated if sending messages locally? should be done uniformly)
+[1;33m      SKIP[0m [   246.5us] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestUdpMulticastBusIPv4::test_message_is_rx_receive_own_messages[0m (TODO: how shall this be treated if sending messages locally? should be done
+uniformly)
+[1;32m      PASS[0m [   1.094ms] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestUdpMulticastBusIPv4::test_multiple_shutdown[0m
+[1;32m      PASS[0m [   101.8ms] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestUdpMulticastBusIPv4::test_no_message[0m
+[1;32m      PASS[0m [   1.638ms] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestUdpMulticastBusIPv4::test_remote_message[0m
+[1;32m      PASS[0m [    1.628s] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestUdpMulticastBusIPv4::test_send_periodic_duration[0m
+[1;32m      PASS[0m [   2.815ms] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestUdpMulticastBusIPv4::test_standard_message[0m
+[1;32m      PASS[0m [   12.14ms] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestUdpMulticastBusIPv4::test_sub_second_timestamp_resolution[0m
+[1;32m      PASS[0m [    2.002s] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestUdpMulticastBusIPv4::test_timestamp[0m
+[1;32m      PASS[0m [   2.371ms] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestUdpMulticastBusIPv4::test_timestamp_is_absolute[0m
+[1;32m      PASS[0m [   2.144ms] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestUdpMulticastBusIPv4::test_unique_message_instances[0m
+[1;31m      FAIL[0m [   1.190ms] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestUdpMulticastBusIPv6::test_dlc_less_than_eight[0m
+[1;31mstdout ───[0m
+[1;31mstderr ───[0m
+  [2;33mtest/[0m[1;33mback2back_test.py[0m:[94m44[0m in [92msetUp[0m
+  self = <test.back2back_test.BasicTestUdpMulticastBusIPv6 testMethod=test_dlc_less_than_eight>
+
+    [2m 41 [0m[2m│   [0mCHANNEL_2 = [33m"[0m[33mvirtual_channel_0[0m[33m"[0m
+    [2m 42 [0m[2m│   [0m
+    [2m 43 [0m[2m│   [0m[94mdef[0m[90m [0m[92msetUp[0m([96mself[0m):
+  [31m❱ [0m 44 [2m│   │   [0m[96mself[0m.bus1 = can.Bus(
+    [2m 45 [0m[2m│   │   │   [0mchannel=[96mself[0m.CHANNEL_1,
+    [2m 46 [0m[2m│   │   │   [0minterface=[96mself[0m.INTERFACE_1,
+    [2m 47 [0m[2m│   │   │   [0mbitrate=[96mself[0m.BITRATE,
+  [2;33mcan/[0m[1;33mutil.py[0m:[94m392[0m in [92mdeprecated_args_alias[0m
+
+    [2m389 [0m[2m│   │   │   │   [0mkwargs=kwargs,
+    [2m390 [0m[2m│   │   │   │   [0maliases=aliases,
+    [2m391 [0m[2m│   │   │   [0m)
+  [31m❱ [0m392 [2m│   │   │   [0m[94mreturn[0m f(*args, **kwargs)
+    [2m393 [0m[2m│   │   [0m
+    [2m394 [0m[2m│   │   [0m[94mreturn[0m wrapper
+    [2m395 [0m
+
+  [94m392[0m: [1;91min wrapper[0m
+  [31m❱ [0m
+  [2;33mcan/[0m[1;33minterface.py[0m:[94m137[0m in [92mBus[0m
+
+    [2m134 [0m[2m│   │   [0m[2m# Use the default channel for the backend[0m
+    [2m135 [0m[2m│   │   [0mbus = [96mcls[0m(**kwargs)
+    [2m136 [0m[2m│   [0m[94melse[0m:
+  [31m❱ [0m137 [2m│   │   [0mbus = [96mcls[0m(channel, **kwargs)
+    [2m138 [0m[2m│   [0m
+    [2m139 [0m[2m│   [0m[94mreturn[0m bus
+    [2m140 [0m
+
+  [94m137[0m: [1;91min Bus[0m
+  [31m❱ [0m
+  [2;33mcan/interfaces/udp_multicast/[0m[1;33mbus.py[0m:[94m115[0m in [92m__init__[0m
+
+    [2m112 [0m[2m│   │   │   [0m**kwargs,
+    [2m113 [0m[2m│   │   [0m)
+    [2m114 [0m[2m│   │   [0m
+  [31m❱ [0m115 [2m│   │   [0m[96mself[0m._multicast = GeneralPurposeUdpMulticastBus(channel, port, hop_limit)
+    [2m116 [0m[2m│   │   [0m[96mself[0m._can_protocol = CanProtocol.CAN_FD [94mif[0m fd [94melse[0m CanProtocol.CAN_20
+    [2m117 [0m[2m│   [0m
+    [2m118 [0m[2m│   [0m[1;95m@property[0m
+
+  [94m115[0m: [1;91min __init__[0m
+  [31m❱ [0m
+  [2;33mcan/interfaces/udp_multicast/[0m[1;33mbus.py[0m:[94m227[0m in [92m__init__[0m
+  self = <can.interfaces.udp_multicast.bus.GeneralPurposeUdpMulticastBus object at 0x7f3484deee60>, group = 'ff11:7079:7468:6f6e:6465:6d6f:6d63:6173', port = 43113, hop_limit = 1, max_buffer = 4096
+
+    [2m224 [0m[2m│   │   [0m[94mif[0m sock [95mis[0m [95mnot[0m [94mNone[0m:
+    [2m225 [0m[2m│   │   │   [0m[96mself[0m._socket = sock
+    [2m226 [0m[2m│   │   [0m[94melse[0m:
+  [31m❱ [0m227 [2m│   │   │   [0m[94mraise[0m can.CanInitializationError(
+    [2m228 [0m[2m│   │   │   │   [0m[33m"[0m[33mcould not connect to a multicast IP network[0m[33m"[0m
+    [2m229 [0m[2m│   │   │   [0m)
+    [2m230 [0m
+
+  [94m227[0m: [1;91mCanInitializationError[0m
+  [31m❱ [0mraise [1;35mcan.CanInitializationError[0m[1m([0m
+  [31mE [0mcan.exceptions.CanInitializationError: could not connect to a multicast IP network
+[1;31m      FAIL[0m [   902.3us] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestUdpMulticastBusIPv6::test_extended_message[0m
+[1;31mstdout ───[0m
+[1;31mstderr ───[0m
+  [2;33mtest/[0m[1;33mback2back_test.py[0m:[94m44[0m in [92msetUp[0m
+  self = <test.back2back_test.BasicTestUdpMulticastBusIPv6 testMethod=test_extended_message>
+
+    [2m 41 [0m[2m│   [0mCHANNEL_2 = [33m"[0m[33mvirtual_channel_0[0m[33m"[0m
+    [2m 42 [0m[2m│   [0m
+    [2m 43 [0m[2m│   [0m[94mdef[0m[90m [0m[92msetUp[0m([96mself[0m):
+  [31m❱ [0m 44 [2m│   │   [0m[96mself[0m.bus1 = can.Bus(
+    [2m 45 [0m[2m│   │   │   [0mchannel=[96mself[0m.CHANNEL_1,
+    [2m 46 [0m[2m│   │   │   [0minterface=[96mself[0m.INTERFACE_1,
+    [2m 47 [0m[2m│   │   │   [0mbitrate=[96mself[0m.BITRATE,
+  [2;33mcan/[0m[1;33mutil.py[0m:[94m392[0m in [92mdeprecated_args_alias[0m
+
+    [2m389 [0m[2m│   │   │   │   [0mkwargs=kwargs,
+    [2m390 [0m[2m│   │   │   │   [0maliases=aliases,
+    [2m391 [0m[2m│   │   │   [0m)
+  [31m❱ [0m392 [2m│   │   │   [0m[94mreturn[0m f(*args, **kwargs)
+    [2m393 [0m[2m│   │   [0m
+    [2m394 [0m[2m│   │   [0m[94mreturn[0m wrapper
+    [2m395 [0m
+
+  [94m392[0m: [1;91min wrapper[0m
+  [31m❱ [0m
+  [2;33mcan/[0m[1;33minterface.py[0m:[94m137[0m in [92mBus[0m
+
+    [2m134 [0m[2m│   │   [0m[2m# Use the default channel for the backend[0m
+    [2m135 [0m[2m│   │   [0mbus = [96mcls[0m(**kwargs)
+    [2m136 [0m[2m│   [0m[94melse[0m:
+  [31m❱ [0m137 [2m│   │   [0mbus = [96mcls[0m(channel, **kwargs)
+    [2m138 [0m[2m│   [0m
+    [2m139 [0m[2m│   [0m[94mreturn[0m bus
+    [2m140 [0m
+
+  [94m137[0m: [1;91min Bus[0m
+  [31m❱ [0m
+  [2;33mcan/interfaces/udp_multicast/[0m[1;33mbus.py[0m:[94m115[0m in [92m__init__[0m
+
+    [2m112 [0m[2m│   │   │   [0m**kwargs,
+    [2m113 [0m[2m│   │   [0m)
+    [2m114 [0m[2m│   │   [0m
+  [31m❱ [0m115 [2m│   │   [0m[96mself[0m._multicast = GeneralPurposeUdpMulticastBus(channel, port, hop_limit)
+    [2m116 [0m[2m│   │   [0m[96mself[0m._can_protocol = CanProtocol.CAN_FD [94mif[0m fd [94melse[0m CanProtocol.CAN_20
+    [2m117 [0m[2m│   [0m
+    [2m118 [0m[2m│   [0m[1;95m@property[0m
+
+  [94m115[0m: [1;91min __init__[0m
+  [31m❱ [0m
+  [2;33mcan/interfaces/udp_multicast/[0m[1;33mbus.py[0m:[94m227[0m in [92m__init__[0m
+  self = <can.interfaces.udp_multicast.bus.GeneralPurposeUdpMulticastBus object at 0x7f348495b070>, group = 'ff11:7079:7468:6f6e:6465:6d6f:6d63:6173', port = 43113, hop_limit = 1, max_buffer = 4096
+
+    [2m224 [0m[2m│   │   [0m[94mif[0m sock [95mis[0m [95mnot[0m [94mNone[0m:
+    [2m225 [0m[2m│   │   │   [0m[96mself[0m._socket = sock
+    [2m226 [0m[2m│   │   [0m[94melse[0m:
+  [31m❱ [0m227 [2m│   │   │   [0m[94mraise[0m can.CanInitializationError(
+    [2m228 [0m[2m│   │   │   │   [0m[33m"[0m[33mcould not connect to a multicast IP network[0m[33m"[0m
+    [2m229 [0m[2m│   │   │   [0m)
+    [2m230 [0m
+
+  [94m227[0m: [1;91mCanInitializationError[0m
+  [31m❱ [0mraise [1;35mcan.CanInitializationError[0m[1m([0m
+  [31mE [0mcan.exceptions.CanInitializationError: could not connect to a multicast IP network
+[1;31m      FAIL[0m [   968.4us] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestUdpMulticastBusIPv6::test_fd_message[0m
+[1;31mstdout ───[0m
+[1;31mstderr ───[0m
+  [2;33mtest/[0m[1;33mback2back_test.py[0m:[94m44[0m in [92msetUp[0m
+  self = <test.back2back_test.BasicTestUdpMulticastBusIPv6 testMethod=test_fd_message>
+
+    [2m 41 [0m[2m│   [0mCHANNEL_2 = [33m"[0m[33mvirtual_channel_0[0m[33m"[0m
+    [2m 42 [0m[2m│   [0m
+    [2m 43 [0m[2m│   [0m[94mdef[0m[90m [0m[92msetUp[0m([96mself[0m):
+  [31m❱ [0m 44 [2m│   │   [0m[96mself[0m.bus1 = can.Bus(
+    [2m 45 [0m[2m│   │   │   [0mchannel=[96mself[0m.CHANNEL_1,
+    [2m 46 [0m[2m│   │   │   [0minterface=[96mself[0m.INTERFACE_1,
+    [2m 47 [0m[2m│   │   │   [0mbitrate=[96mself[0m.BITRATE,
+  [2;33mcan/[0m[1;33mutil.py[0m:[94m392[0m in [92mdeprecated_args_alias[0m
+
+    [2m389 [0m[2m│   │   │   │   [0mkwargs=kwargs,
+    [2m390 [0m[2m│   │   │   │   [0maliases=aliases,
+    [2m391 [0m[2m│   │   │   [0m)
+  [31m❱ [0m392 [2m│   │   │   [0m[94mreturn[0m f(*args, **kwargs)
+    [2m393 [0m[2m│   │   [0m
+    [2m394 [0m[2m│   │   [0m[94mreturn[0m wrapper
+    [2m395 [0m
+
+  [94m392[0m: [1;91min wrapper[0m
+  [31m❱ [0m
+  [2;33mcan/[0m[1;33minterface.py[0m:[94m137[0m in [92mBus[0m
+
+    [2m134 [0m[2m│   │   [0m[2m# Use the default channel for the backend[0m
+    [2m135 [0m[2m│   │   [0mbus = [96mcls[0m(**kwargs)
+    [2m136 [0m[2m│   [0m[94melse[0m:
+  [31m❱ [0m137 [2m│   │   [0mbus = [96mcls[0m(channel, **kwargs)
+    [2m138 [0m[2m│   [0m
+    [2m139 [0m[2m│   [0m[94mreturn[0m bus
+    [2m140 [0m
+
+  [94m137[0m: [1;91min Bus[0m
+  [31m❱ [0m
+  [2;33mcan/interfaces/udp_multicast/[0m[1;33mbus.py[0m:[94m115[0m in [92m__init__[0m
+
+    [2m112 [0m[2m│   │   │   [0m**kwargs,
+    [2m113 [0m[2m│   │   [0m)
+    [2m114 [0m[2m│   │   [0m
+  [31m❱ [0m115 [2m│   │   [0m[96mself[0m._multicast = GeneralPurposeUdpMulticastBus(channel, port, hop_limit)
+    [2m116 [0m[2m│   │   [0m[96mself[0m._can_protocol = CanProtocol.CAN_FD [94mif[0m fd [94melse[0m CanProtocol.CAN_20
+    [2m117 [0m[2m│   [0m
+    [2m118 [0m[2m│   [0m[1;95m@property[0m
+
+  [94m115[0m: [1;91min __init__[0m
+  [31m❱ [0m
+  [2;33mcan/interfaces/udp_multicast/[0m[1;33mbus.py[0m:[94m227[0m in [92m__init__[0m
+  self = <can.interfaces.udp_multicast.bus.GeneralPurposeUdpMulticastBus object at 0x7f3484deee60>, group = 'ff11:7079:7468:6f6e:6465:6d6f:6d63:6173', port = 43113, hop_limit = 1, max_buffer = 4096
+
+    [2m224 [0m[2m│   │   [0m[94mif[0m sock [95mis[0m [95mnot[0m [94mNone[0m:
+    [2m225 [0m[2m│   │   │   [0m[96mself[0m._socket = sock
+    [2m226 [0m[2m│   │   [0m[94melse[0m:
+  [31m❱ [0m227 [2m│   │   │   [0m[94mraise[0m can.CanInitializationError(
+    [2m228 [0m[2m│   │   │   │   [0m[33m"[0m[33mcould not connect to a multicast IP network[0m[33m"[0m
+    [2m229 [0m[2m│   │   │   [0m)
+    [2m230 [0m
+
+  [94m227[0m: [1;91mCanInitializationError[0m
+  [31m❱ [0mraise [1;35mcan.CanInitializationError[0m[1m([0m
+  [31mE [0mcan.exceptions.CanInitializationError: could not connect to a multicast IP network
+[1;31m      FAIL[0m [   848.2us] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestUdpMulticastBusIPv6::test_fd_message_with_brs[0m
+[1;31mstdout ───[0m
+[1;31mstderr ───[0m
+  [2;33mtest/[0m[1;33mback2back_test.py[0m:[94m44[0m in [92msetUp[0m
+  self = <test.back2back_test.BasicTestUdpMulticastBusIPv6 testMethod=test_fd_message_with_brs>
+
+    [2m 41 [0m[2m│   [0mCHANNEL_2 = [33m"[0m[33mvirtual_channel_0[0m[33m"[0m
+    [2m 42 [0m[2m│   [0m
+    [2m 43 [0m[2m│   [0m[94mdef[0m[90m [0m[92msetUp[0m([96mself[0m):
+  [31m❱ [0m 44 [2m│   │   [0m[96mself[0m.bus1 = can.Bus(
+    [2m 45 [0m[2m│   │   │   [0mchannel=[96mself[0m.CHANNEL_1,
+    [2m 46 [0m[2m│   │   │   [0minterface=[96mself[0m.INTERFACE_1,
+    [2m 47 [0m[2m│   │   │   [0mbitrate=[96mself[0m.BITRATE,
+  [2;33mcan/[0m[1;33mutil.py[0m:[94m392[0m in [92mdeprecated_args_alias[0m
+
+    [2m389 [0m[2m│   │   │   │   [0mkwargs=kwargs,
+    [2m390 [0m[2m│   │   │   │   [0maliases=aliases,
+    [2m391 [0m[2m│   │   │   [0m)
+  [31m❱ [0m392 [2m│   │   │   [0m[94mreturn[0m f(*args, **kwargs)
+    [2m393 [0m[2m│   │   [0m
+    [2m394 [0m[2m│   │   [0m[94mreturn[0m wrapper
+    [2m395 [0m
+
+  [94m392[0m: [1;91min wrapper[0m
+  [31m❱ [0m
+  [2;33mcan/[0m[1;33minterface.py[0m:[94m137[0m in [92mBus[0m
+
+    [2m134 [0m[2m│   │   [0m[2m# Use the default channel for the backend[0m
+    [2m135 [0m[2m│   │   [0mbus = [96mcls[0m(**kwargs)
+    [2m136 [0m[2m│   [0m[94melse[0m:
+  [31m❱ [0m137 [2m│   │   [0mbus = [96mcls[0m(channel, **kwargs)
+    [2m138 [0m[2m│   [0m
+    [2m139 [0m[2m│   [0m[94mreturn[0m bus
+    [2m140 [0m
+
+  [94m137[0m: [1;91min Bus[0m
+  [31m❱ [0m
+  [2;33mcan/interfaces/udp_multicast/[0m[1;33mbus.py[0m:[94m115[0m in [92m__init__[0m
+
+    [2m112 [0m[2m│   │   │   [0m**kwargs,
+    [2m113 [0m[2m│   │   [0m)
+    [2m114 [0m[2m│   │   [0m
+  [31m❱ [0m115 [2m│   │   [0m[96mself[0m._multicast = GeneralPurposeUdpMulticastBus(channel, port, hop_limit)
+    [2m116 [0m[2m│   │   [0m[96mself[0m._can_protocol = CanProtocol.CAN_FD [94mif[0m fd [94melse[0m CanProtocol.CAN_20
+    [2m117 [0m[2m│   [0m
+    [2m118 [0m[2m│   [0m[1;95m@property[0m
+
+  [94m115[0m: [1;91min __init__[0m
+  [31m❱ [0m
+  [2;33mcan/interfaces/udp_multicast/[0m[1;33mbus.py[0m:[94m227[0m in [92m__init__[0m
+  self = <can.interfaces.udp_multicast.bus.GeneralPurposeUdpMulticastBus object at 0x7f348495b540>, group = 'ff11:7079:7468:6f6e:6465:6d6f:6d63:6173', port = 43113, hop_limit = 1, max_buffer = 4096
+
+    [2m224 [0m[2m│   │   [0m[94mif[0m sock [95mis[0m [95mnot[0m [94mNone[0m:
+    [2m225 [0m[2m│   │   │   [0m[96mself[0m._socket = sock
+    [2m226 [0m[2m│   │   [0m[94melse[0m:
+  [31m❱ [0m227 [2m│   │   │   [0m[94mraise[0m can.CanInitializationError(
+    [2m228 [0m[2m│   │   │   │   [0m[33m"[0m[33mcould not connect to a multicast IP network[0m[33m"[0m
+    [2m229 [0m[2m│   │   │   [0m)
+    [2m230 [0m
+
+  [94m227[0m: [1;91mCanInitializationError[0m
+  [31m❱ [0mraise [1;35mcan.CanInitializationError[0m[1m([0m
+  [31mE [0mcan.exceptions.CanInitializationError: could not connect to a multicast IP network
+[1;31m      FAIL[0m [   1.331ms] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestUdpMulticastBusIPv6::test_fileno[0m
+[1;31mstdout ───[0m
+[1;31mstderr ───[0m
+  [2;33mtest/[0m[1;33mback2back_test.py[0m:[94m44[0m in [92msetUp[0m
+  self = <test.back2back_test.BasicTestUdpMulticastBusIPv6 testMethod=test_fileno>
+
+    [2m 41 [0m[2m│   [0mCHANNEL_2 = [33m"[0m[33mvirtual_channel_0[0m[33m"[0m
+    [2m 42 [0m[2m│   [0m
+    [2m 43 [0m[2m│   [0m[94mdef[0m[90m [0m[92msetUp[0m([96mself[0m):
+  [31m❱ [0m 44 [2m│   │   [0m[96mself[0m.bus1 = can.Bus(
+    [2m 45 [0m[2m│   │   │   [0mchannel=[96mself[0m.CHANNEL_1,
+    [2m 46 [0m[2m│   │   │   [0minterface=[96mself[0m.INTERFACE_1,
+    [2m 47 [0m[2m│   │   │   [0mbitrate=[96mself[0m.BITRATE,
+  [2;33mcan/[0m[1;33mutil.py[0m:[94m392[0m in [92mdeprecated_args_alias[0m
+
+    [2m389 [0m[2m│   │   │   │   [0mkwargs=kwargs,
+    [2m390 [0m[2m│   │   │   │   [0maliases=aliases,
+    [2m391 [0m[2m│   │   │   [0m)
+  [31m❱ [0m392 [2m│   │   │   [0m[94mreturn[0m f(*args, **kwargs)
+    [2m393 [0m[2m│   │   [0m
+    [2m394 [0m[2m│   │   [0m[94mreturn[0m wrapper
+    [2m395 [0m
+
+  [94m392[0m: [1;91min wrapper[0m
+  [31m❱ [0m
+  [2;33mcan/[0m[1;33minterface.py[0m:[94m137[0m in [92mBus[0m
+
+    [2m134 [0m[2m│   │   [0m[2m# Use the default channel for the backend[0m
+    [2m135 [0m[2m│   │   [0mbus = [96mcls[0m(**kwargs)
+    [2m136 [0m[2m│   [0m[94melse[0m:
+  [31m❱ [0m137 [2m│   │   [0mbus = [96mcls[0m(channel, **kwargs)
+    [2m138 [0m[2m│   [0m
+    [2m139 [0m[2m│   [0m[94mreturn[0m bus
+    [2m140 [0m
+
+  [94m137[0m: [1;91min Bus[0m
+  [31m❱ [0m
+  [2;33mcan/interfaces/udp_multicast/[0m[1;33mbus.py[0m:[94m115[0m in [92m__init__[0m
+
+    [2m112 [0m[2m│   │   │   [0m**kwargs,
+    [2m113 [0m[2m│   │   [0m)
+    [2m114 [0m[2m│   │   [0m
+  [31m❱ [0m115 [2m│   │   [0m[96mself[0m._multicast = GeneralPurposeUdpMulticastBus(channel, port, hop_limit)
+    [2m116 [0m[2m│   │   [0m[96mself[0m._can_protocol = CanProtocol.CAN_FD [94mif[0m fd [94melse[0m CanProtocol.CAN_20
+    [2m117 [0m[2m│   [0m
+    [2m118 [0m[2m│   [0m[1;95m@property[0m
+
+  [94m115[0m: [1;91min __init__[0m
+  [31m❱ [0m
+  [2;33mcan/interfaces/udp_multicast/[0m[1;33mbus.py[0m:[94m227[0m in [92m__init__[0m
+  self = <can.interfaces.udp_multicast.bus.GeneralPurposeUdpMulticastBus object at 0x7f348495b750>, group = 'ff11:7079:7468:6f6e:6465:6d6f:6d63:6173', port = 43113, hop_limit = 1, max_buffer = 4096
+
+    [2m224 [0m[2m│   │   [0m[94mif[0m sock [95mis[0m [95mnot[0m [94mNone[0m:
+    [2m225 [0m[2m│   │   │   [0m[96mself[0m._socket = sock
+    [2m226 [0m[2m│   │   [0m[94melse[0m:
+  [31m❱ [0m227 [2m│   │   │   [0m[94mraise[0m can.CanInitializationError(
+    [2m228 [0m[2m│   │   │   │   [0m[33m"[0m[33mcould not connect to a multicast IP network[0m[33m"[0m
+    [2m229 [0m[2m│   │   │   [0m)
+    [2m230 [0m
+
+  [94m227[0m: [1;91mCanInitializationError[0m
+  [31m❱ [0mraise [1;35mcan.CanInitializationError[0m[1m([0m
+  [31mE [0mcan.exceptions.CanInitializationError: could not connect to a multicast IP network
+[1;33m      SKIP[0m [   332.0us] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestUdpMulticastBusIPv6::test_message_is_rx[0m (TODO: how shall this be treated if sending messages locally? should be done uniformly)
+[1;33m      SKIP[0m [   283.3us] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestUdpMulticastBusIPv6::test_message_is_rx_receive_own_messages[0m (TODO: how shall this be treated if sending messages locally? should be done
+uniformly)
+[1;31m      FAIL[0m [   1.366ms] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestUdpMulticastBusIPv6::test_multiple_shutdown[0m
+[1;31mstdout ───[0m
+[1;31mstderr ───[0m
+  [2;33mtest/[0m[1;33mback2back_test.py[0m:[94m44[0m in [92msetUp[0m
+  self = <test.back2back_test.BasicTestUdpMulticastBusIPv6 testMethod=test_multiple_shutdown>
+
+    [2m 41 [0m[2m│   [0mCHANNEL_2 = [33m"[0m[33mvirtual_channel_0[0m[33m"[0m
+    [2m 42 [0m[2m│   [0m
+    [2m 43 [0m[2m│   [0m[94mdef[0m[90m [0m[92msetUp[0m([96mself[0m):
+  [31m❱ [0m 44 [2m│   │   [0m[96mself[0m.bus1 = can.Bus(
+    [2m 45 [0m[2m│   │   │   [0mchannel=[96mself[0m.CHANNEL_1,
+    [2m 46 [0m[2m│   │   │   [0minterface=[96mself[0m.INTERFACE_1,
+    [2m 47 [0m[2m│   │   │   [0mbitrate=[96mself[0m.BITRATE,
+  [2;33mcan/[0m[1;33mutil.py[0m:[94m392[0m in [92mdeprecated_args_alias[0m
+
+    [2m389 [0m[2m│   │   │   │   [0mkwargs=kwargs,
+    [2m390 [0m[2m│   │   │   │   [0maliases=aliases,
+    [2m391 [0m[2m│   │   │   [0m)
+  [31m❱ [0m392 [2m│   │   │   [0m[94mreturn[0m f(*args, **kwargs)
+    [2m393 [0m[2m│   │   [0m
+    [2m394 [0m[2m│   │   [0m[94mreturn[0m wrapper
+    [2m395 [0m
+
+  [94m392[0m: [1;91min wrapper[0m
+  [31m❱ [0m
+  [2;33mcan/[0m[1;33minterface.py[0m:[94m137[0m in [92mBus[0m
+
+    [2m134 [0m[2m│   │   [0m[2m# Use the default channel for the backend[0m
+    [2m135 [0m[2m│   │   [0mbus = [96mcls[0m(**kwargs)
+    [2m136 [0m[2m│   [0m[94melse[0m:
+  [31m❱ [0m137 [2m│   │   [0mbus = [96mcls[0m(channel, **kwargs)
+    [2m138 [0m[2m│   [0m
+    [2m139 [0m[2m│   [0m[94mreturn[0m bus
+    [2m140 [0m
+
+  [94m137[0m: [1;91min Bus[0m
+  [31m❱ [0m
+  [2;33mcan/interfaces/udp_multicast/[0m[1;33mbus.py[0m:[94m115[0m in [92m__init__[0m
+
+    [2m112 [0m[2m│   │   │   [0m**kwargs,
+    [2m113 [0m[2m│   │   [0m)
+    [2m114 [0m[2m│   │   [0m
+  [31m❱ [0m115 [2m│   │   [0m[96mself[0m._multicast = GeneralPurposeUdpMulticastBus(channel, port, hop_limit)
+    [2m116 [0m[2m│   │   [0m[96mself[0m._can_protocol = CanProtocol.CAN_FD [94mif[0m fd [94melse[0m CanProtocol.CAN_20
+    [2m117 [0m[2m│   [0m
+    [2m118 [0m[2m│   [0m[1;95m@property[0m
+
+  [94m115[0m: [1;91min __init__[0m
+  [31m❱ [0m
+  [2;33mcan/interfaces/udp_multicast/[0m[1;33mbus.py[0m:[94m227[0m in [92m__init__[0m
+  self = <can.interfaces.udp_multicast.bus.GeneralPurposeUdpMulticastBus object at 0x7f348495bd80>, group = 'ff11:7079:7468:6f6e:6465:6d6f:6d63:6173', port = 43113, hop_limit = 1, max_buffer = 4096
+
+    [2m224 [0m[2m│   │   [0m[94mif[0m sock [95mis[0m [95mnot[0m [94mNone[0m:
+    [2m225 [0m[2m│   │   │   [0m[96mself[0m._socket = sock
+    [2m226 [0m[2m│   │   [0m[94melse[0m:
+  [31m❱ [0m227 [2m│   │   │   [0m[94mraise[0m can.CanInitializationError(
+    [2m228 [0m[2m│   │   │   │   [0m[33m"[0m[33mcould not connect to a multicast IP network[0m[33m"[0m
+    [2m229 [0m[2m│   │   │   [0m)
+    [2m230 [0m
+
+  [94m227[0m: [1;91mCanInitializationError[0m
+  [31m❱ [0mraise [1;35mcan.CanInitializationError[0m[1m([0m
+  [31mE [0mcan.exceptions.CanInitializationError: could not connect to a multicast IP network
+[1;31m      FAIL[0m [   849.6us] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestUdpMulticastBusIPv6::test_no_message[0m
+[1;31mstdout ───[0m
+[1;31mstderr ───[0m
+  [2;33mtest/[0m[1;33mback2back_test.py[0m:[94m44[0m in [92msetUp[0m
+  self = <test.back2back_test.BasicTestUdpMulticastBusIPv6 testMethod=test_no_message>
+
+    [2m 41 [0m[2m│   [0mCHANNEL_2 = [33m"[0m[33mvirtual_channel_0[0m[33m"[0m
+    [2m 42 [0m[2m│   [0m
+    [2m 43 [0m[2m│   [0m[94mdef[0m[90m [0m[92msetUp[0m([96mself[0m):
+  [31m❱ [0m 44 [2m│   │   [0m[96mself[0m.bus1 = can.Bus(
+    [2m 45 [0m[2m│   │   │   [0mchannel=[96mself[0m.CHANNEL_1,
+    [2m 46 [0m[2m│   │   │   [0minterface=[96mself[0m.INTERFACE_1,
+    [2m 47 [0m[2m│   │   │   [0mbitrate=[96mself[0m.BITRATE,
+  [2;33mcan/[0m[1;33mutil.py[0m:[94m392[0m in [92mdeprecated_args_alias[0m
+
+    [2m389 [0m[2m│   │   │   │   [0mkwargs=kwargs,
+    [2m390 [0m[2m│   │   │   │   [0maliases=aliases,
+    [2m391 [0m[2m│   │   │   [0m)
+  [31m❱ [0m392 [2m│   │   │   [0m[94mreturn[0m f(*args, **kwargs)
+    [2m393 [0m[2m│   │   [0m
+    [2m394 [0m[2m│   │   [0m[94mreturn[0m wrapper
+    [2m395 [0m
+
+  [94m392[0m: [1;91min wrapper[0m
+  [31m❱ [0m
+  [2;33mcan/[0m[1;33minterface.py[0m:[94m137[0m in [92mBus[0m
+
+    [2m134 [0m[2m│   │   [0m[2m# Use the default channel for the backend[0m
+    [2m135 [0m[2m│   │   [0mbus = [96mcls[0m(**kwargs)
+    [2m136 [0m[2m│   [0m[94melse[0m:
+  [31m❱ [0m137 [2m│   │   [0mbus = [96mcls[0m(channel, **kwargs)
+    [2m138 [0m[2m│   [0m
+    [2m139 [0m[2m│   [0m[94mreturn[0m bus
+    [2m140 [0m
+
+  [94m137[0m: [1;91min Bus[0m
+  [31m❱ [0m
+  [2;33mcan/interfaces/udp_multicast/[0m[1;33mbus.py[0m:[94m115[0m in [92m__init__[0m
+
+    [2m112 [0m[2m│   │   │   [0m**kwargs,
+    [2m113 [0m[2m│   │   [0m)
+    [2m114 [0m[2m│   │   [0m
+  [31m❱ [0m115 [2m│   │   [0m[96mself[0m._multicast = GeneralPurposeUdpMulticastBus(channel, port, hop_limit)
+    [2m116 [0m[2m│   │   [0m[96mself[0m._can_protocol = CanProtocol.CAN_FD [94mif[0m fd [94melse[0m CanProtocol.CAN_20
+    [2m117 [0m[2m│   [0m
+    [2m118 [0m[2m│   [0m[1;95m@property[0m
+
+  [94m115[0m: [1;91min __init__[0m
+  [31m❱ [0m
+  [2;33mcan/interfaces/udp_multicast/[0m[1;33mbus.py[0m:[94m227[0m in [92m__init__[0m
+  self = <can.interfaces.udp_multicast.bus.GeneralPurposeUdpMulticastBus object at 0x7f3484950050>, group = 'ff11:7079:7468:6f6e:6465:6d6f:6d63:6173', port = 43113, hop_limit = 1, max_buffer = 4096
+
+    [2m224 [0m[2m│   │   [0m[94mif[0m sock [95mis[0m [95mnot[0m [94mNone[0m:
+    [2m225 [0m[2m│   │   │   [0m[96mself[0m._socket = sock
+    [2m226 [0m[2m│   │   [0m[94melse[0m:
+  [31m❱ [0m227 [2m│   │   │   [0m[94mraise[0m can.CanInitializationError(
+    [2m228 [0m[2m│   │   │   │   [0m[33m"[0m[33mcould not connect to a multicast IP network[0m[33m"[0m
+    [2m229 [0m[2m│   │   │   [0m)
+    [2m230 [0m
+
+  [94m227[0m: [1;91mCanInitializationError[0m
+  [31m❱ [0mraise [1;35mcan.CanInitializationError[0m[1m([0m
+  [31mE [0mcan.exceptions.CanInitializationError: could not connect to a multicast IP network
+[1;31m      FAIL[0m [   1.022ms] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestUdpMulticastBusIPv6::test_remote_message[0m
+[1;31mstdout ───[0m
+[1;31mstderr ───[0m
+  [2;33mtest/[0m[1;33mback2back_test.py[0m:[94m44[0m in [92msetUp[0m
+  self = <test.back2back_test.BasicTestUdpMulticastBusIPv6 testMethod=test_remote_message>
+
+    [2m 41 [0m[2m│   [0mCHANNEL_2 = [33m"[0m[33mvirtual_channel_0[0m[33m"[0m
+    [2m 42 [0m[2m│   [0m
+    [2m 43 [0m[2m│   [0m[94mdef[0m[90m [0m[92msetUp[0m([96mself[0m):
+  [31m❱ [0m 44 [2m│   │   [0m[96mself[0m.bus1 = can.Bus(
+    [2m 45 [0m[2m│   │   │   [0mchannel=[96mself[0m.CHANNEL_1,
+    [2m 46 [0m[2m│   │   │   [0minterface=[96mself[0m.INTERFACE_1,
+    [2m 47 [0m[2m│   │   │   [0mbitrate=[96mself[0m.BITRATE,
+  [2;33mcan/[0m[1;33mutil.py[0m:[94m392[0m in [92mdeprecated_args_alias[0m
+
+    [2m389 [0m[2m│   │   │   │   [0mkwargs=kwargs,
+    [2m390 [0m[2m│   │   │   │   [0maliases=aliases,
+    [2m391 [0m[2m│   │   │   [0m)
+  [31m❱ [0m392 [2m│   │   │   [0m[94mreturn[0m f(*args, **kwargs)
+    [2m393 [0m[2m│   │   [0m
+    [2m394 [0m[2m│   │   [0m[94mreturn[0m wrapper
+    [2m395 [0m
+
+  [94m392[0m: [1;91min wrapper[0m
+  [31m❱ [0m
+  [2;33mcan/[0m[1;33minterface.py[0m:[94m137[0m in [92mBus[0m
+
+    [2m134 [0m[2m│   │   [0m[2m# Use the default channel for the backend[0m
+    [2m135 [0m[2m│   │   [0mbus = [96mcls[0m(**kwargs)
+    [2m136 [0m[2m│   [0m[94melse[0m:
+  [31m❱ [0m137 [2m│   │   [0mbus = [96mcls[0m(channel, **kwargs)
+    [2m138 [0m[2m│   [0m
+    [2m139 [0m[2m│   [0m[94mreturn[0m bus
+    [2m140 [0m
+
+  [94m137[0m: [1;91min Bus[0m
+  [31m❱ [0m
+  [2;33mcan/interfaces/udp_multicast/[0m[1;33mbus.py[0m:[94m115[0m in [92m__init__[0m
+
+    [2m112 [0m[2m│   │   │   [0m**kwargs,
+    [2m113 [0m[2m│   │   [0m)
+    [2m114 [0m[2m│   │   [0m
+  [31m❱ [0m115 [2m│   │   [0m[96mself[0m._multicast = GeneralPurposeUdpMulticastBus(channel, port, hop_limit)
+    [2m116 [0m[2m│   │   [0m[96mself[0m._can_protocol = CanProtocol.CAN_FD [94mif[0m fd [94melse[0m CanProtocol.CAN_20
+    [2m117 [0m[2m│   [0m
+    [2m118 [0m[2m│   [0m[1;95m@property[0m
+
+  [94m115[0m: [1;91min __init__[0m
+  [31m❱ [0m
+  [2;33mcan/interfaces/udp_multicast/[0m[1;33mbus.py[0m:[94m227[0m in [92m__init__[0m
+  self = <can.interfaces.udp_multicast.bus.GeneralPurposeUdpMulticastBus object at 0x7f34849505d0>, group = 'ff11:7079:7468:6f6e:6465:6d6f:6d63:6173', port = 43113, hop_limit = 1, max_buffer = 4096
+
+    [2m224 [0m[2m│   │   [0m[94mif[0m sock [95mis[0m [95mnot[0m [94mNone[0m:
+    [2m225 [0m[2m│   │   │   [0m[96mself[0m._socket = sock
+    [2m226 [0m[2m│   │   [0m[94melse[0m:
+  [31m❱ [0m227 [2m│   │   │   [0m[94mraise[0m can.CanInitializationError(
+    [2m228 [0m[2m│   │   │   │   [0m[33m"[0m[33mcould not connect to a multicast IP network[0m[33m"[0m
+    [2m229 [0m[2m│   │   │   [0m)
+    [2m230 [0m
+
+  [94m227[0m: [1;91mCanInitializationError[0m
+  [31m❱ [0mraise [1;35mcan.CanInitializationError[0m[1m([0m
+  [31mE [0mcan.exceptions.CanInitializationError: could not connect to a multicast IP network
+[1;31m      FAIL[0m [   949.9us] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestUdpMulticastBusIPv6::test_send_periodic_duration[0m
+[1;31mstdout ───[0m
+[1;31mstderr ───[0m
+  [2;33mtest/[0m[1;33mback2back_test.py[0m:[94m44[0m in [92msetUp[0m
+  self = <test.back2back_test.BasicTestUdpMulticastBusIPv6 testMethod=test_send_periodic_duration>
+
+    [2m 41 [0m[2m│   [0mCHANNEL_2 = [33m"[0m[33mvirtual_channel_0[0m[33m"[0m
+    [2m 42 [0m[2m│   [0m
+    [2m 43 [0m[2m│   [0m[94mdef[0m[90m [0m[92msetUp[0m([96mself[0m):
+  [31m❱ [0m 44 [2m│   │   [0m[96mself[0m.bus1 = can.Bus(
+    [2m 45 [0m[2m│   │   │   [0mchannel=[96mself[0m.CHANNEL_1,
+    [2m 46 [0m[2m│   │   │   [0minterface=[96mself[0m.INTERFACE_1,
+    [2m 47 [0m[2m│   │   │   [0mbitrate=[96mself[0m.BITRATE,
+  [2;33mcan/[0m[1;33mutil.py[0m:[94m392[0m in [92mdeprecated_args_alias[0m
+
+    [2m389 [0m[2m│   │   │   │   [0mkwargs=kwargs,
+    [2m390 [0m[2m│   │   │   │   [0maliases=aliases,
+    [2m391 [0m[2m│   │   │   [0m)
+  [31m❱ [0m392 [2m│   │   │   [0m[94mreturn[0m f(*args, **kwargs)
+    [2m393 [0m[2m│   │   [0m
+    [2m394 [0m[2m│   │   [0m[94mreturn[0m wrapper
+    [2m395 [0m
+
+  [94m392[0m: [1;91min wrapper[0m
+  [31m❱ [0m
+  [2;33mcan/[0m[1;33minterface.py[0m:[94m137[0m in [92mBus[0m
+
+    [2m134 [0m[2m│   │   [0m[2m# Use the default channel for the backend[0m
+    [2m135 [0m[2m│   │   [0mbus = [96mcls[0m(**kwargs)
+    [2m136 [0m[2m│   [0m[94melse[0m:
+  [31m❱ [0m137 [2m│   │   [0mbus = [96mcls[0m(channel, **kwargs)
+    [2m138 [0m[2m│   [0m
+    [2m139 [0m[2m│   [0m[94mreturn[0m bus
+    [2m140 [0m
+
+  [94m137[0m: [1;91min Bus[0m
+  [31m❱ [0m
+  [2;33mcan/interfaces/udp_multicast/[0m[1;33mbus.py[0m:[94m115[0m in [92m__init__[0m
+
+    [2m112 [0m[2m│   │   │   [0m**kwargs,
+    [2m113 [0m[2m│   │   [0m)
+    [2m114 [0m[2m│   │   [0m
+  [31m❱ [0m115 [2m│   │   [0m[96mself[0m._multicast = GeneralPurposeUdpMulticastBus(channel, port, hop_limit)
+    [2m116 [0m[2m│   │   [0m[96mself[0m._can_protocol = CanProtocol.CAN_FD [94mif[0m fd [94melse[0m CanProtocol.CAN_20
+    [2m117 [0m[2m│   [0m
+    [2m118 [0m[2m│   [0m[1;95m@property[0m
+
+  [94m115[0m: [1;91min __init__[0m
+  [31m❱ [0m
+  [2;33mcan/interfaces/udp_multicast/[0m[1;33mbus.py[0m:[94m227[0m in [92m__init__[0m
+  self = <can.interfaces.udp_multicast.bus.GeneralPurposeUdpMulticastBus object at 0x7f3484950730>, group = 'ff11:7079:7468:6f6e:6465:6d6f:6d63:6173', port = 43113, hop_limit = 1, max_buffer = 4096
+
+    [2m224 [0m[2m│   │   [0m[94mif[0m sock [95mis[0m [95mnot[0m [94mNone[0m:
+    [2m225 [0m[2m│   │   │   [0m[96mself[0m._socket = sock
+    [2m226 [0m[2m│   │   [0m[94melse[0m:
+  [31m❱ [0m227 [2m│   │   │   [0m[94mraise[0m can.CanInitializationError(
+    [2m228 [0m[2m│   │   │   │   [0m[33m"[0m[33mcould not connect to a multicast IP network[0m[33m"[0m
+    [2m229 [0m[2m│   │   │   [0m)
+    [2m230 [0m
+
+  [94m227[0m: [1;91mCanInitializationError[0m
+  [31m❱ [0mraise [1;35mcan.CanInitializationError[0m[1m([0m
+  [31mE [0mcan.exceptions.CanInitializationError: could not connect to a multicast IP network
+[1;31m      FAIL[0m [   860.5us] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestUdpMulticastBusIPv6::test_standard_message[0m
+[1;31mstdout ───[0m
+[1;31mstderr ───[0m
+  [2;33mtest/[0m[1;33mback2back_test.py[0m:[94m44[0m in [92msetUp[0m
+  self = <test.back2back_test.BasicTestUdpMulticastBusIPv6 testMethod=test_standard_message>
+
+    [2m 41 [0m[2m│   [0mCHANNEL_2 = [33m"[0m[33mvirtual_channel_0[0m[33m"[0m
+    [2m 42 [0m[2m│   [0m
+    [2m 43 [0m[2m│   [0m[94mdef[0m[90m [0m[92msetUp[0m([96mself[0m):
+  [31m❱ [0m 44 [2m│   │   [0m[96mself[0m.bus1 = can.Bus(
+    [2m 45 [0m[2m│   │   │   [0mchannel=[96mself[0m.CHANNEL_1,
+    [2m 46 [0m[2m│   │   │   [0minterface=[96mself[0m.INTERFACE_1,
+    [2m 47 [0m[2m│   │   │   [0mbitrate=[96mself[0m.BITRATE,
+  [2;33mcan/[0m[1;33mutil.py[0m:[94m392[0m in [92mdeprecated_args_alias[0m
+
+    [2m389 [0m[2m│   │   │   │   [0mkwargs=kwargs,
+    [2m390 [0m[2m│   │   │   │   [0maliases=aliases,
+    [2m391 [0m[2m│   │   │   [0m)
+  [31m❱ [0m392 [2m│   │   │   [0m[94mreturn[0m f(*args, **kwargs)
+    [2m393 [0m[2m│   │   [0m
+    [2m394 [0m[2m│   │   [0m[94mreturn[0m wrapper
+    [2m395 [0m
+
+  [94m392[0m: [1;91min wrapper[0m
+  [31m❱ [0m
+  [2;33mcan/[0m[1;33minterface.py[0m:[94m137[0m in [92mBus[0m
+
+    [2m134 [0m[2m│   │   [0m[2m# Use the default channel for the backend[0m
+    [2m135 [0m[2m│   │   [0mbus = [96mcls[0m(**kwargs)
+    [2m136 [0m[2m│   [0m[94melse[0m:
+  [31m❱ [0m137 [2m│   │   [0mbus = [96mcls[0m(channel, **kwargs)
+    [2m138 [0m[2m│   [0m
+    [2m139 [0m[2m│   [0m[94mreturn[0m bus
+    [2m140 [0m
+
+  [94m137[0m: [1;91min Bus[0m
+  [31m❱ [0m
+  [2;33mcan/interfaces/udp_multicast/[0m[1;33mbus.py[0m:[94m115[0m in [92m__init__[0m
+
+    [2m112 [0m[2m│   │   │   [0m**kwargs,
+    [2m113 [0m[2m│   │   [0m)
+    [2m114 [0m[2m│   │   [0m
+  [31m❱ [0m115 [2m│   │   [0m[96mself[0m._multicast = GeneralPurposeUdpMulticastBus(channel, port, hop_limit)
+    [2m116 [0m[2m│   │   [0m[96mself[0m._can_protocol = CanProtocol.CAN_FD [94mif[0m fd [94melse[0m CanProtocol.CAN_20
+    [2m117 [0m[2m│   [0m
+    [2m118 [0m[2m│   [0m[1;95m@property[0m
+
+  [94m115[0m: [1;91min __init__[0m
+  [31m❱ [0m
+  [2;33mcan/interfaces/udp_multicast/[0m[1;33mbus.py[0m:[94m227[0m in [92m__init__[0m
+  self = <can.interfaces.udp_multicast.bus.GeneralPurposeUdpMulticastBus object at 0x7f3484950520>, group = 'ff11:7079:7468:6f6e:6465:6d6f:6d63:6173', port = 43113, hop_limit = 1, max_buffer = 4096
+
+    [2m224 [0m[2m│   │   [0m[94mif[0m sock [95mis[0m [95mnot[0m [94mNone[0m:
+    [2m225 [0m[2m│   │   │   [0m[96mself[0m._socket = sock
+    [2m226 [0m[2m│   │   [0m[94melse[0m:
+  [31m❱ [0m227 [2m│   │   │   [0m[94mraise[0m can.CanInitializationError(
+    [2m228 [0m[2m│   │   │   │   [0m[33m"[0m[33mcould not connect to a multicast IP network[0m[33m"[0m
+    [2m229 [0m[2m│   │   │   [0m)
+    [2m230 [0m
+
+  [94m227[0m: [1;91mCanInitializationError[0m
+  [31m❱ [0mraise [1;35mcan.CanInitializationError[0m[1m([0m
+  [31mE [0mcan.exceptions.CanInitializationError: could not connect to a multicast IP network
+[1;31m      FAIL[0m [   838.5us] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestUdpMulticastBusIPv6::test_sub_second_timestamp_resolution[0m
+[1;31mstdout ───[0m
+[1;31mstderr ───[0m
+  [2;33mtest/[0m[1;33mback2back_test.py[0m:[94m44[0m in [92msetUp[0m
+  self = <test.back2back_test.BasicTestUdpMulticastBusIPv6 testMethod=test_sub_second_timestamp_resolution>
+
+    [2m 41 [0m[2m│   [0mCHANNEL_2 = [33m"[0m[33mvirtual_channel_0[0m[33m"[0m
+    [2m 42 [0m[2m│   [0m
+    [2m 43 [0m[2m│   [0m[94mdef[0m[90m [0m[92msetUp[0m([96mself[0m):
+  [31m❱ [0m 44 [2m│   │   [0m[96mself[0m.bus1 = can.Bus(
+    [2m 45 [0m[2m│   │   │   [0mchannel=[96mself[0m.CHANNEL_1,
+    [2m 46 [0m[2m│   │   │   [0minterface=[96mself[0m.INTERFACE_1,
+    [2m 47 [0m[2m│   │   │   [0mbitrate=[96mself[0m.BITRATE,
+  [2;33mcan/[0m[1;33mutil.py[0m:[94m392[0m in [92mdeprecated_args_alias[0m
+
+    [2m389 [0m[2m│   │   │   │   [0mkwargs=kwargs,
+    [2m390 [0m[2m│   │   │   │   [0maliases=aliases,
+    [2m391 [0m[2m│   │   │   [0m)
+  [31m❱ [0m392 [2m│   │   │   [0m[94mreturn[0m f(*args, **kwargs)
+    [2m393 [0m[2m│   │   [0m
+    [2m394 [0m[2m│   │   [0m[94mreturn[0m wrapper
+    [2m395 [0m
+
+  [94m392[0m: [1;91min wrapper[0m
+  [31m❱ [0m
+  [2;33mcan/[0m[1;33minterface.py[0m:[94m137[0m in [92mBus[0m
+
+    [2m134 [0m[2m│   │   [0m[2m# Use the default channel for the backend[0m
+    [2m135 [0m[2m│   │   [0mbus = [96mcls[0m(**kwargs)
+    [2m136 [0m[2m│   [0m[94melse[0m:
+  [31m❱ [0m137 [2m│   │   [0mbus = [96mcls[0m(channel, **kwargs)
+    [2m138 [0m[2m│   [0m
+    [2m139 [0m[2m│   [0m[94mreturn[0m bus
+    [2m140 [0m
+
+  [94m137[0m: [1;91min Bus[0m
+  [31m❱ [0m
+  [2;33mcan/interfaces/udp_multicast/[0m[1;33mbus.py[0m:[94m115[0m in [92m__init__[0m
+
+    [2m112 [0m[2m│   │   │   [0m**kwargs,
+    [2m113 [0m[2m│   │   [0m)
+    [2m114 [0m[2m│   │   [0m
+  [31m❱ [0m115 [2m│   │   [0m[96mself[0m._multicast = GeneralPurposeUdpMulticastBus(channel, port, hop_limit)
+    [2m116 [0m[2m│   │   [0m[96mself[0m._can_protocol = CanProtocol.CAN_FD [94mif[0m fd [94melse[0m CanProtocol.CAN_20
+    [2m117 [0m[2m│   [0m
+    [2m118 [0m[2m│   [0m[1;95m@property[0m
+
+  [94m115[0m: [1;91min __init__[0m
+  [31m❱ [0m
+  [2;33mcan/interfaces/udp_multicast/[0m[1;33mbus.py[0m:[94m227[0m in [92m__init__[0m
+  self = <can.interfaces.udp_multicast.bus.GeneralPurposeUdpMulticastBus object at 0x7f3484950b50>, group = 'ff11:7079:7468:6f6e:6465:6d6f:6d63:6173', port = 43113, hop_limit = 1, max_buffer = 4096
+
+    [2m224 [0m[2m│   │   [0m[94mif[0m sock [95mis[0m [95mnot[0m [94mNone[0m:
+    [2m225 [0m[2m│   │   │   [0m[96mself[0m._socket = sock
+    [2m226 [0m[2m│   │   [0m[94melse[0m:
+  [31m❱ [0m227 [2m│   │   │   [0m[94mraise[0m can.CanInitializationError(
+    [2m228 [0m[2m│   │   │   │   [0m[33m"[0m[33mcould not connect to a multicast IP network[0m[33m"[0m
+    [2m229 [0m[2m│   │   │   [0m)
+    [2m230 [0m
+
+  [94m227[0m: [1;91mCanInitializationError[0m
+  [31m❱ [0mraise [1;35mcan.CanInitializationError[0m[1m([0m
+  [31mE [0mcan.exceptions.CanInitializationError: could not connect to a multicast IP network
+[1;31m      FAIL[0m [   876.5us] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestUdpMulticastBusIPv6::test_timestamp[0m
+[1;31mstdout ───[0m
+[1;31mstderr ───[0m
+  [2;33mtest/[0m[1;33mback2back_test.py[0m:[94m44[0m in [92msetUp[0m
+  self = <test.back2back_test.BasicTestUdpMulticastBusIPv6 testMethod=test_timestamp>
+
+    [2m 41 [0m[2m│   [0mCHANNEL_2 = [33m"[0m[33mvirtual_channel_0[0m[33m"[0m
+    [2m 42 [0m[2m│   [0m
+    [2m 43 [0m[2m│   [0m[94mdef[0m[90m [0m[92msetUp[0m([96mself[0m):
+  [31m❱ [0m 44 [2m│   │   [0m[96mself[0m.bus1 = can.Bus(
+    [2m 45 [0m[2m│   │   │   [0mchannel=[96mself[0m.CHANNEL_1,
+    [2m 46 [0m[2m│   │   │   [0minterface=[96mself[0m.INTERFACE_1,
+    [2m 47 [0m[2m│   │   │   [0mbitrate=[96mself[0m.BITRATE,
+  [2;33mcan/[0m[1;33mutil.py[0m:[94m392[0m in [92mdeprecated_args_alias[0m
+
+    [2m389 [0m[2m│   │   │   │   [0mkwargs=kwargs,
+    [2m390 [0m[2m│   │   │   │   [0maliases=aliases,
+    [2m391 [0m[2m│   │   │   [0m)
+  [31m❱ [0m392 [2m│   │   │   [0m[94mreturn[0m f(*args, **kwargs)
+    [2m393 [0m[2m│   │   [0m
+    [2m394 [0m[2m│   │   [0m[94mreturn[0m wrapper
+    [2m395 [0m
+
+  [94m392[0m: [1;91min wrapper[0m
+  [31m❱ [0m
+  [2;33mcan/[0m[1;33minterface.py[0m:[94m137[0m in [92mBus[0m
+
+    [2m134 [0m[2m│   │   [0m[2m# Use the default channel for the backend[0m
+    [2m135 [0m[2m│   │   [0mbus = [96mcls[0m(**kwargs)
+    [2m136 [0m[2m│   [0m[94melse[0m:
+  [31m❱ [0m137 [2m│   │   [0mbus = [96mcls[0m(channel, **kwargs)
+    [2m138 [0m[2m│   [0m
+    [2m139 [0m[2m│   [0m[94mreturn[0m bus
+    [2m140 [0m
+
+  [94m137[0m: [1;91min Bus[0m
+  [31m❱ [0m
+  [2;33mcan/interfaces/udp_multicast/[0m[1;33mbus.py[0m:[94m115[0m in [92m__init__[0m
+
+    [2m112 [0m[2m│   │   │   [0m**kwargs,
+    [2m113 [0m[2m│   │   [0m)
+    [2m114 [0m[2m│   │   [0m
+  [31m❱ [0m115 [2m│   │   [0m[96mself[0m._multicast = GeneralPurposeUdpMulticastBus(channel, port, hop_limit)
+    [2m116 [0m[2m│   │   [0m[96mself[0m._can_protocol = CanProtocol.CAN_FD [94mif[0m fd [94melse[0m CanProtocol.CAN_20
+    [2m117 [0m[2m│   [0m
+    [2m118 [0m[2m│   [0m[1;95m@property[0m
+
+  [94m115[0m: [1;91min __init__[0m
+  [31m❱ [0m
+  [2;33mcan/interfaces/udp_multicast/[0m[1;33mbus.py[0m:[94m227[0m in [92m__init__[0m
+  self = <can.interfaces.udp_multicast.bus.GeneralPurposeUdpMulticastBus object at 0x7f34849512e0>, group = 'ff11:7079:7468:6f6e:6465:6d6f:6d63:6173', port = 43113, hop_limit = 1, max_buffer = 4096
+
+    [2m224 [0m[2m│   │   [0m[94mif[0m sock [95mis[0m [95mnot[0m [94mNone[0m:
+    [2m225 [0m[2m│   │   │   [0m[96mself[0m._socket = sock
+    [2m226 [0m[2m│   │   [0m[94melse[0m:
+  [31m❱ [0m227 [2m│   │   │   [0m[94mraise[0m can.CanInitializationError(
+    [2m228 [0m[2m│   │   │   │   [0m[33m"[0m[33mcould not connect to a multicast IP network[0m[33m"[0m
+    [2m229 [0m[2m│   │   │   [0m)
+    [2m230 [0m
+
+  [94m227[0m: [1;91mCanInitializationError[0m
+  [31m❱ [0mraise [1;35mcan.CanInitializationError[0m[1m([0m
+  [31mE [0mcan.exceptions.CanInitializationError: could not connect to a multicast IP network
+[1;31m      FAIL[0m [   836.7us] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestUdpMulticastBusIPv6::test_timestamp_is_absolute[0m
+[1;31mstdout ───[0m
+[1;31mstderr ───[0m
+  [2;33mtest/[0m[1;33mback2back_test.py[0m:[94m44[0m in [92msetUp[0m
+  self = <test.back2back_test.BasicTestUdpMulticastBusIPv6 testMethod=test_timestamp_is_absolute>
+
+    [2m 41 [0m[2m│   [0mCHANNEL_2 = [33m"[0m[33mvirtual_channel_0[0m[33m"[0m
+    [2m 42 [0m[2m│   [0m
+    [2m 43 [0m[2m│   [0m[94mdef[0m[90m [0m[92msetUp[0m([96mself[0m):
+  [31m❱ [0m 44 [2m│   │   [0m[96mself[0m.bus1 = can.Bus(
+    [2m 45 [0m[2m│   │   │   [0mchannel=[96mself[0m.CHANNEL_1,
+    [2m 46 [0m[2m│   │   │   [0minterface=[96mself[0m.INTERFACE_1,
+    [2m 47 [0m[2m│   │   │   [0mbitrate=[96mself[0m.BITRATE,
+  [2;33mcan/[0m[1;33mutil.py[0m:[94m392[0m in [92mdeprecated_args_alias[0m
+
+    [2m389 [0m[2m│   │   │   │   [0mkwargs=kwargs,
+    [2m390 [0m[2m│   │   │   │   [0maliases=aliases,
+    [2m391 [0m[2m│   │   │   [0m)
+  [31m❱ [0m392 [2m│   │   │   [0m[94mreturn[0m f(*args, **kwargs)
+    [2m393 [0m[2m│   │   [0m
+    [2m394 [0m[2m│   │   [0m[94mreturn[0m wrapper
+    [2m395 [0m
+
+  [94m392[0m: [1;91min wrapper[0m
+  [31m❱ [0m
+  [2;33mcan/[0m[1;33minterface.py[0m:[94m137[0m in [92mBus[0m
+
+    [2m134 [0m[2m│   │   [0m[2m# Use the default channel for the backend[0m
+    [2m135 [0m[2m│   │   [0mbus = [96mcls[0m(**kwargs)
+    [2m136 [0m[2m│   [0m[94melse[0m:
+  [31m❱ [0m137 [2m│   │   [0mbus = [96mcls[0m(channel, **kwargs)
+    [2m138 [0m[2m│   [0m
+    [2m139 [0m[2m│   [0m[94mreturn[0m bus
+    [2m140 [0m
+
+  [94m137[0m: [1;91min Bus[0m
+  [31m❱ [0m
+  [2;33mcan/interfaces/udp_multicast/[0m[1;33mbus.py[0m:[94m115[0m in [92m__init__[0m
+
+    [2m112 [0m[2m│   │   │   [0m**kwargs,
+    [2m113 [0m[2m│   │   [0m)
+    [2m114 [0m[2m│   │   [0m
+  [31m❱ [0m115 [2m│   │   [0m[96mself[0m._multicast = GeneralPurposeUdpMulticastBus(channel, port, hop_limit)
+    [2m116 [0m[2m│   │   [0m[96mself[0m._can_protocol = CanProtocol.CAN_FD [94mif[0m fd [94melse[0m CanProtocol.CAN_20
+    [2m117 [0m[2m│   [0m
+    [2m118 [0m[2m│   [0m[1;95m@property[0m
+
+  [94m115[0m: [1;91min __init__[0m
+  [31m❱ [0m
+  [2;33mcan/interfaces/udp_multicast/[0m[1;33mbus.py[0m:[94m227[0m in [92m__init__[0m
+  self = <can.interfaces.udp_multicast.bus.GeneralPurposeUdpMulticastBus object at 0x7f3484951650>, group = 'ff11:7079:7468:6f6e:6465:6d6f:6d63:6173', port = 43113, hop_limit = 1, max_buffer = 4096
+
+    [2m224 [0m[2m│   │   [0m[94mif[0m sock [95mis[0m [95mnot[0m [94mNone[0m:
+    [2m225 [0m[2m│   │   │   [0m[96mself[0m._socket = sock
+    [2m226 [0m[2m│   │   [0m[94melse[0m:
+  [31m❱ [0m227 [2m│   │   │   [0m[94mraise[0m can.CanInitializationError(
+    [2m228 [0m[2m│   │   │   │   [0m[33m"[0m[33mcould not connect to a multicast IP network[0m[33m"[0m
+    [2m229 [0m[2m│   │   │   [0m)
+    [2m230 [0m
+
+  [94m227[0m: [1;91mCanInitializationError[0m
+  [31m❱ [0mraise [1;35mcan.CanInitializationError[0m[1m([0m
+  [31mE [0mcan.exceptions.CanInitializationError: could not connect to a multicast IP network
+[1;31m      FAIL[0m [   970.4us] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestUdpMulticastBusIPv6::test_unique_message_instances[0m
+[1;31mstdout ───[0m
+[1;31mstderr ───[0m
+  [2;33mtest/[0m[1;33mback2back_test.py[0m:[94m44[0m in [92msetUp[0m
+  self = <test.back2back_test.BasicTestUdpMulticastBusIPv6 testMethod=test_unique_message_instances>
+
+    [2m 41 [0m[2m│   [0mCHANNEL_2 = [33m"[0m[33mvirtual_channel_0[0m[33m"[0m
+    [2m 42 [0m[2m│   [0m
+    [2m 43 [0m[2m│   [0m[94mdef[0m[90m [0m[92msetUp[0m([96mself[0m):
+  [31m❱ [0m 44 [2m│   │   [0m[96mself[0m.bus1 = can.Bus(
+    [2m 45 [0m[2m│   │   │   [0mchannel=[96mself[0m.CHANNEL_1,
+    [2m 46 [0m[2m│   │   │   [0minterface=[96mself[0m.INTERFACE_1,
+    [2m 47 [0m[2m│   │   │   [0mbitrate=[96mself[0m.BITRATE,
+  [2;33mcan/[0m[1;33mutil.py[0m:[94m392[0m in [92mdeprecated_args_alias[0m
+
+    [2m389 [0m[2m│   │   │   │   [0mkwargs=kwargs,
+    [2m390 [0m[2m│   │   │   │   [0maliases=aliases,
+    [2m391 [0m[2m│   │   │   [0m)
+  [31m❱ [0m392 [2m│   │   │   [0m[94mreturn[0m f(*args, **kwargs)
+    [2m393 [0m[2m│   │   [0m
+    [2m394 [0m[2m│   │   [0m[94mreturn[0m wrapper
+    [2m395 [0m
+
+  [94m392[0m: [1;91min wrapper[0m
+  [31m❱ [0m
+  [2;33mcan/[0m[1;33minterface.py[0m:[94m137[0m in [92mBus[0m
+
+    [2m134 [0m[2m│   │   [0m[2m# Use the default channel for the backend[0m
+    [2m135 [0m[2m│   │   [0mbus = [96mcls[0m(**kwargs)
+    [2m136 [0m[2m│   [0m[94melse[0m:
+  [31m❱ [0m137 [2m│   │   [0mbus = [96mcls[0m(channel, **kwargs)
+    [2m138 [0m[2m│   [0m
+    [2m139 [0m[2m│   [0m[94mreturn[0m bus
+    [2m140 [0m
+
+  [94m137[0m: [1;91min Bus[0m
+  [31m❱ [0m
+  [2;33mcan/interfaces/udp_multicast/[0m[1;33mbus.py[0m:[94m115[0m in [92m__init__[0m
+
+    [2m112 [0m[2m│   │   │   [0m**kwargs,
+    [2m113 [0m[2m│   │   [0m)
+    [2m114 [0m[2m│   │   [0m
+  [31m❱ [0m115 [2m│   │   [0m[96mself[0m._multicast = GeneralPurposeUdpMulticastBus(channel, port, hop_limit)
+    [2m116 [0m[2m│   │   [0m[96mself[0m._can_protocol = CanProtocol.CAN_FD [94mif[0m fd [94melse[0m CanProtocol.CAN_20
+    [2m117 [0m[2m│   [0m
+    [2m118 [0m[2m│   [0m[1;95m@property[0m
+
+  [94m115[0m: [1;91min __init__[0m
+  [31m❱ [0m
+  [2;33mcan/interfaces/udp_multicast/[0m[1;33mbus.py[0m:[94m227[0m in [92m__init__[0m
+  self = <can.interfaces.udp_multicast.bus.GeneralPurposeUdpMulticastBus object at 0x7f34849517b0>, group = 'ff11:7079:7468:6f6e:6465:6d6f:6d63:6173', port = 43113, hop_limit = 1, max_buffer = 4096
+
+    [2m224 [0m[2m│   │   [0m[94mif[0m sock [95mis[0m [95mnot[0m [94mNone[0m:
+    [2m225 [0m[2m│   │   │   [0m[96mself[0m._socket = sock
+    [2m226 [0m[2m│   │   [0m[94melse[0m:
+  [31m❱ [0m227 [2m│   │   │   [0m[94mraise[0m can.CanInitializationError(
+    [2m228 [0m[2m│   │   │   │   [0m[33m"[0m[33mcould not connect to a multicast IP network[0m[33m"[0m
+    [2m229 [0m[2m│   │   │   [0m)
+    [2m230 [0m
+
+  [94m227[0m: [1;91mCanInitializationError[0m
+  [31m❱ [0mraise [1;35mcan.CanInitializationError[0m[1m([0m
+  [31mE [0mcan.exceptions.CanInitializationError: could not connect to a multicast IP network
+[1;33m      SKIP[0m [   297.6us] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestEtas::test_dlc_less_than_eight[0m (skip testing of etas interface)
+[1;33m      SKIP[0m [   296.6us] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestEtas::test_extended_message[0m (skip testing of etas interface)
+[1;33m      SKIP[0m [   223.4us] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestEtas::test_fd_message[0m (skip testing of etas interface)
+[1;33m      SKIP[0m [   233.7us] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestEtas::test_fd_message_with_brs[0m (skip testing of etas interface)
+[1;33m      SKIP[0m [   251.9us] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestEtas::test_fileno[0m (skip testing of etas interface)
+[1;33m      SKIP[0m [   256.6us] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestEtas::test_message_is_rx[0m (skip testing of etas interface)
+[1;33m      SKIP[0m [   227.1us] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestEtas::test_message_is_rx_receive_own_messages[0m (skip testing of etas interface)
+[1;33m      SKIP[0m [   226.1us] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestEtas::test_multiple_shutdown[0m (skip testing of etas interface)
+[1;33m      SKIP[0m [   264.3us] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestEtas::test_no_message[0m (skip testing of etas interface)
+[1;33m      SKIP[0m [   229.2us] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestEtas::test_remote_message[0m (skip testing of etas interface)
+[1;33m      SKIP[0m [   257.8us] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestEtas::test_send_periodic_duration[0m (skip testing of etas interface)
+[1;33m      SKIP[0m [   235.3us] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestEtas::test_standard_message[0m (skip testing of etas interface)
+[1;33m      SKIP[0m [   276.3us] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestEtas::test_sub_second_timestamp_resolution[0m (skip testing of etas interface)
+[1;33m      SKIP[0m [   263.5us] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestEtas::test_timestamp[0m (skip testing of etas interface)
+[1;33m      SKIP[0m [   266.2us] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestEtas::test_timestamp_is_absolute[0m (skip testing of etas interface)
+[1;33m      SKIP[0m [   226.2us] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mBasicTestEtas::test_unique_message_instances[0m (skip testing of etas interface)
+[1;33m      SKIP[0m [   235.7us] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mSocketCanBroadcastChannel::test_broadcast_channel[0m (skip testing of socketcan)
+[1;32m      PASS[0m [   183.5ms] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mTestThreadSafeBus::test_concurrent_writes[0m
+[1;32m      PASS[0m [   1.333ms] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mTestThreadSafeBus::test_dlc_less_than_eight[0m
+[1;32m      PASS[0m [   1.895ms] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mTestThreadSafeBus::test_extended_message[0m
+[1;32m      PASS[0m [   2.443ms] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mTestThreadSafeBus::test_fd_message[0m
+[1;32m      PASS[0m [   1.892ms] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mTestThreadSafeBus::test_fd_message_with_brs[0m
+[1;32m      PASS[0m [   1.543ms] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mTestThreadSafeBus::test_fileno[0m
+[1;32m      PASS[0m [   143.1ms] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mTestThreadSafeBus::test_filtered_bus[0m
+[1;33m      SKIP[0m [   371.9us] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mTestThreadSafeBus::test_message_is_rx[0m (TODO: how shall this be treated if sending messages locally? should be done uniformly)
+[1;33m      SKIP[0m [   592.7us] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mTestThreadSafeBus::test_message_is_rx_receive_own_messages[0m (TODO: how shall this be treated if sending messages locally? should be done uniformly)
+[1;32m      PASS[0m [   1.005ms] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mTestThreadSafeBus::test_multiple_shutdown[0m
+[1;32m      PASS[0m [   101.4ms] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mTestThreadSafeBus::test_no_message[0m
+[1;32m      PASS[0m [   1.325ms] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mTestThreadSafeBus::test_remote_message[0m
+[1;32m      PASS[0m [    1.626s] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mTestThreadSafeBus::test_send_periodic_duration[0m
+[1;32m      PASS[0m [   1.392ms] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mTestThreadSafeBus::test_standard_message[0m
+[1;32m      PASS[0m [   11.50ms] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mTestThreadSafeBus::test_sub_second_timestamp_resolution[0m
+[1;32m      PASS[0m [    2.002s] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mTestThreadSafeBus::test_timestamp[0m
+[1;32m      PASS[0m [   1.182ms] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mTestThreadSafeBus::test_timestamp_is_absolute[0m
+[1;32m      PASS[0m [   1.418ms] [1;36mtest/back2back_test.py[0m[34m::[0m[1;34mTestThreadSafeBus::test_unique_message_instances[0m
+[1;32m      PASS[0m [   1.029ms] [1;36mtest/contextmanager_test.py[0m[34m::[0m[1;34mContextManagerTest::test_open_buses[0m
+[1;32m      PASS[0m [   1.006ms] [1;36mtest/contextmanager_test.py[0m[34m::[0m[1;34mContextManagerTest::test_use_closed_bus[0m
+[1;32m      PASS[0m [   258.8us] [1;36mtest/listener_test.py[0m[34m::[0m[1;34mListenerImportTest::testClassesImportable[0m
+[1;32m      PASS[0m [   101.9ms] [1;36mtest/listener_test.py[0m[34m::[0m[1;34mListenerTest::testAddListenerToNotifier[0m
+[1;32m      PASS[0m [   103.8ms] [1;36mtest/listener_test.py[0m[34m::[0m[1;34mListenerTest::testBasicListenerCanBeAddedToNotifier[0m
+[1;32m      PASS[0m [   1.005ms] [1;36mtest/listener_test.py[0m[34m::[0m[1;34mListenerTest::testBufferedListenerReceives[0m
+[1;32m      PASS[0m [   44.58ms] [1;36mtest/listener_test.py[0m[34m::[0m[1;34mListenerTest::testLoggerTypeResolution[0m
+[1;32m      PASS[0m [   12.87ms] [1;36mtest/listener_test.py[0m[34m::[0m[1;34mListenerTest::testLoggerTypeResolutionUnsupportedFileTypes[0m
+[1;32m      PASS[0m [   22.69ms] [1;36mtest/listener_test.py[0m[34m::[0m[1;34mListenerTest::testPlayerTypeResolution[0m
+[1;32m      PASS[0m [   13.05ms] [1;36mtest/listener_test.py[0m[34m::[0m[1;34mListenerTest::testPlayerTypeResolutionUnsupportedFileTypes[0m
+[1;32m      PASS[0m [   101.9ms] [1;36mtest/listener_test.py[0m[34m::[0m[1;34mListenerTest::testRemoveListenerFromNotifier[0m
+[1;32m      PASS[0m [   659.3us] [1;36mtest/listener_test.py[0m[34m::[0m[1;34mtest_deprecated_loop_arg[0m
+[1;32m      PASS[0m [   44.08ms] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mReaderWriterExtensionTest::test_extension_matching_asc[0m
+[1;32m      PASS[0m [   35.46ms] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mReaderWriterExtensionTest::test_extension_matching_blf[0m
+[1;32m      PASS[0m [   32.88ms] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mReaderWriterExtensionTest::test_extension_matching_csv[0m
+[1;32m      PASS[0m [   45.71ms] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mReaderWriterExtensionTest::test_extension_matching_db[0m
+[1;32m      PASS[0m [   33.19ms] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mReaderWriterExtensionTest::test_extension_matching_log[0m
+[1;32m      PASS[0m [   62.88ms] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mReaderWriterExtensionTest::test_extension_matching_mf4[0m
+[1;32m      PASS[0m [   16.20ms] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mReaderWriterExtensionTest::test_extension_matching_txt[0m
+[1;33m      SKIP[0m [   662.2us] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestAscFileFormat::test_append_mode[0m (do not test append mode)
+[1;32m      PASS[0m [   4.203ms] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestAscFileFormat::test_file_like_context_manager[0m
+[1;32m      PASS[0m [   4.173ms] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestAscFileFormat::test_file_like_explicit_stop[0m
+[1;32m      PASS[0m [   3.012ms] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestAscFileFormat::test_path_like_context_manager[0m
+[1;32m      PASS[0m [   3.680ms] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestAscFileFormat::test_path_like_explicit_stop[0m
+[1;32m      PASS[0m [   6.685ms] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestAscFileFormat::test_read_absolute_time[0m
+[1;32m      PASS[0m [   1.024ms] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestAscFileFormat::test_read_can_and_canfd_error_frames[0m
+[1;32m      PASS[0m [   1.002ms] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestAscFileFormat::test_read_can_dlc_greater_than_8[0m
+[1;32m      PASS[0m [   1.155ms] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestAscFileFormat::test_read_can_fd_message[0m
+[1;32m      PASS[0m [   1.077ms] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestAscFileFormat::test_read_can_fd_message_64[0m
+[1;32m      PASS[0m [   928.9us] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestAscFileFormat::test_read_can_fd_remote_message[0m
+[1;32m      PASS[0m [   1.072ms] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestAscFileFormat::test_read_can_message[0m
+[1;32m      PASS[0m [   1.000ms] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestAscFileFormat::test_read_can_remote_message[0m
+[1;32m      PASS[0m [   1.646ms] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestAscFileFormat::test_read_error_frame_channel[0m
+[1;32m      PASS[0m [   1.411ms] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestAscFileFormat::test_read_ignore_comments[0m
+[1;32m      PASS[0m [   29.91ms] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestAscFileFormat::test_read_no_triggerblock[0m
+[1;32m      PASS[0m [   3.775ms] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestAscFileFormat::test_write[0m
+[1;32m      PASS[0m [   2.235ms] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestAscFileFormat::test_write_millisecond_handling[0m
+[1;32m      PASS[0m [   3.971ms] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestBlfFileFormat::test_append_mode[0m
+[1;32m      PASS[0m [   864.2us] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestBlfFileFormat::test_can_error_frame_ext[0m
+[1;32m      PASS[0m [   866.3us] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestBlfFileFormat::test_can_fd_message[0m
+[1;32m      PASS[0m [   843.9us] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestBlfFileFormat::test_can_fd_message_64[0m
+[1;32m      PASS[0m [   800.7us] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestBlfFileFormat::test_can_message[0m
+[1;32m      PASS[0m [   831.5us] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestBlfFileFormat::test_can_message_2[0m
+[1;32m      PASS[0m [   3.185ms] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestBlfFileFormat::test_file_like_context_manager[0m
+[1;32m      PASS[0m [   3.115ms] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestBlfFileFormat::test_file_like_explicit_stop[0m
+[1;32m      PASS[0m [   1.183ms] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestBlfFileFormat::test_issue_1905[0m
+[1;32m      PASS[0m [   3.037ms] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestBlfFileFormat::test_path_like_context_manager[0m
+[1;32m      PASS[0m [   2.702ms] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestBlfFileFormat::test_path_like_explicit_stop[0m
+[1;32m      PASS[0m [   403.0us] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestBlfFileFormat::test_timestamp_to_systemtime[0m
+[1;32m      PASS[0m [   2.909ms] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestCanutilsFileFormat::test_append_mode[0m
+[1;32m      PASS[0m [   2.409ms] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestCanutilsFileFormat::test_file_like_context_manager[0m
+[1;32m      PASS[0m [   2.803ms] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestCanutilsFileFormat::test_file_like_explicit_stop[0m
+[1;32m      PASS[0m [   2.455ms] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestCanutilsFileFormat::test_path_like_context_manager[0m
+[1;32m      PASS[0m [   2.130ms] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestCanutilsFileFormat::test_path_like_explicit_stop[0m
+[1;32m      PASS[0m [   2.062ms] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestCsvFileFormat::test_append_mode[0m
+[1;32m      PASS[0m [   2.114ms] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestCsvFileFormat::test_file_like_context_manager[0m
+[1;32m      PASS[0m [   1.993ms] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestCsvFileFormat::test_file_like_explicit_stop[0m
+[1;32m      PASS[0m [   2.153ms] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestCsvFileFormat::test_path_like_context_manager[0m
+[1;32m      PASS[0m [   2.066ms] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestCsvFileFormat::test_path_like_explicit_stop[0m
+[1;33m      SKIP[0m [   613.0us] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestMF4FileFormat::test_append_mode[0m (do not test append mode)
+[1;32m      PASS[0m [   10.96ms] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestMF4FileFormat::test_file_like_context_manager[0m
+[1;32m      PASS[0m [   11.27ms] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestMF4FileFormat::test_file_like_explicit_stop[0m
+[1;32m      PASS[0m [   10.08ms] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestMF4FileFormat::test_path_like_context_manager[0m
+[1;32m      PASS[0m [   9.753ms] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestMF4FileFormat::test_path_like_explicit_stop[0m
+[1;32m      PASS[0m [   7.354ms] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestSqliteDatabaseFormat::test_append_mode[0m
+[1;33m      SKIP[0m [   378.6us] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestSqliteDatabaseFormat::test_file_like_context_manager[0m (not implemented)
+[1;33m      SKIP[0m [   326.7us] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestSqliteDatabaseFormat::test_file_like_explicit_stop[0m (not implemented)
+[1;32m      PASS[0m [   5.231ms] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestSqliteDatabaseFormat::test_path_like_context_manager[0m
+[1;32m      PASS[0m [   4.307ms] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestSqliteDatabaseFormat::test_path_like_explicit_stop[0m
+[1;32m      PASS[0m [   4.519ms] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestSqliteDatabaseFormat::test_read_all[0m
+[1;32m      PASS[0m [   662.6us] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestPrinter::test_not_crashes_with_file[0m
+[1;32m      PASS[0m [   495.5us] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestPrinter::test_not_crashes_with_stdout[0m
+[1;33m      SKIP[0m [   407.5us] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestTrcFileFormatGen::test_append_mode[0m (do not test append mode)
+[1;32m      PASS[0m [   727.3us] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestTrcFileFormatGen::test_can_message[0m
+[1;32m      PASS[0m [   757.4us] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestTrcFileFormatGen::test_can_message_versions_0_V1_0[0m
+[1;32m      PASS[0m [   748.2us] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestTrcFileFormatGen::test_can_message_versions_1_V1_1[0m
+[1;32m      PASS[0m [   790.5us] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestTrcFileFormatGen::test_can_message_versions_2_V1_3[0m
+[1;32m      PASS[0m [   706.8us] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestTrcFileFormatGen::test_can_message_versions_3_V2_0[0m
+[1;32m      PASS[0m [   693.1us] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestTrcFileFormatGen::test_can_message_versions_4_V2_1[0m
+[1;32m      PASS[0m [   2.607ms] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestTrcFileFormatGen::test_file_like_context_manager[0m
+[1;32m      PASS[0m [   2.698ms] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestTrcFileFormatGen::test_file_like_explicit_stop[0m
+[1;32m      PASS[0m [   555.2us] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestTrcFileFormatGen::test_not_supported_version[0m
+[1;32m      PASS[0m [   3.171ms] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestTrcFileFormatGen::test_path_like_context_manager[0m
+[1;32m      PASS[0m [   2.297ms] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestTrcFileFormatGen::test_path_like_explicit_stop[0m
+[1;33m      SKIP[0m [   492.8us] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestTrcFileFormatV1_0::test_append_mode[0m (do not test append mode)
+[1;32m      PASS[0m [   2.169ms] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestTrcFileFormatV1_0::test_file_like_context_manager[0m
+[1;32m      PASS[0m [   2.176ms] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestTrcFileFormatV1_0::test_file_like_explicit_stop[0m
+[1;32m      PASS[0m [   2.237ms] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestTrcFileFormatV1_0::test_path_like_context_manager[0m
+[1;32m      PASS[0m [   2.120ms] [1;36mtest/logformats_test.py[0m[34m::[0m[1;34mTestTrcFileFormatV1_0::test_path_like_explicit_stop[0m
+[1;32m      PASS[0m [   2.583ms] [1;36mtest/network_test.py[0m[34m::[0m[1;34mControllerAreaNetworkTestCase::testProducer[0m
+[1;32m      PASS[0m [   20.32ms] [1;36mtest/network_test.py[0m[34m::[0m[1;34mControllerAreaNetworkTestCase::testProducerConsumer[0m
+[1;32m      PASS[0m [   102.2ms] [1;36mtest/notifier_test.py[0m[34m::[0m[1;34mNotifierTest::test_context_manager[0m
+[1;32m      PASS[0m [   203.3ms] [1;36mtest/notifier_test.py[0m[34m::[0m[1;34mNotifierTest::test_multiple_bus[0m
+[1;32m      PASS[0m [   203.2ms] [1;36mtest/notifier_test.py[0m[34m::[0m[1;34mNotifierTest::test_registry[0m
+[1;32m      PASS[0m [   102.8ms] [1;36mtest/notifier_test.py[0m[34m::[0m[1;34mNotifierTest::test_single_bus[0m
+[1;32m      PASS[0m [   103.8ms] [1;36mtest/notifier_test.py[0m[34m::[0m[1;34mAsyncNotifierTest::test_asyncio_notifier[0m
+[1;32m      PASS[0m [   1.443ms] [1;36mtest/serial_test.py[0m[34m::[0m[1;34mSimpleSerialTest::test_can_protocol[0m
+[1;32m      PASS[0m [   1.925ms] [1;36mtest/serial_test.py[0m[34m::[0m[1;34mSimpleSerialTest::test_rx_tx_data_none[0m
+[1;32m      PASS[0m [   1.210ms] [1;36mtest/serial_test.py[0m[34m::[0m[1;34mSimpleSerialTest::test_rx_tx_err_frame[0m
+[1;32m      PASS[0m [   1.245ms] [1;36mtest/serial_test.py[0m[34m::[0m[1;34mSimpleSerialTest::test_rx_tx_max_ext_id[0m
+[1;32m      PASS[0m [   1.049ms] [1;36mtest/serial_test.py[0m[34m::[0m[1;34mSimpleSerialTest::test_rx_tx_max_std_id[0m
+[1;32m      PASS[0m [   1.039ms] [1;36mtest/serial_test.py[0m[34m::[0m[1;34mSimpleSerialTest::test_rx_tx_max_timestamp[0m
+[1;32m      PASS[0m [   1.017ms] [1;36mtest/serial_test.py[0m[34m::[0m[1;34mSimpleSerialTest::test_rx_tx_max_timestamp_error[0m
+[1;32m      PASS[0m [   1.048ms] [1;36mtest/serial_test.py[0m[34m::[0m[1;34mSimpleSerialTest::test_rx_tx_min_ext_id[0m
+[1;32m      PASS[0m [   6.072ms] [1;36mtest/serial_test.py[0m[34m::[0m[1;34mSimpleSerialTest::test_rx_tx_min_max_data[0m
+[1;32m      PASS[0m [   1.345ms] [1;36mtest/serial_test.py[0m[34m::[0m[1;34mSimpleSerialTest::test_rx_tx_min_max_dlc[0m
+[1;32m      PASS[0m [   984.2us] [1;36mtest/serial_test.py[0m[34m::[0m[1;34mSimpleSerialTest::test_rx_tx_min_std_id[0m
+[1;32m      PASS[0m [   1.006ms] [1;36mtest/serial_test.py[0m[34m::[0m[1;34mSimpleSerialTest::test_rx_tx_min_timestamp[0m
+[1;32m      PASS[0m [   1.537ms] [1;36mtest/serial_test.py[0m[34m::[0m[1;34mSimpleSerialTest::test_rx_tx_min_timestamp_error[0m
+[1;32m      PASS[0m [   1.033ms] [1;36mtest/serial_test.py[0m[34m::[0m[1;34mSimpleSerialTest::test_rx_tx_rtr_frame[0m
+[1;32m      PASS[0m [   1.689ms] [1;36mtest/serial_test.py[0m[34m::[0m[1;34mSimpleSerialTest::test_when_no_fileno[0m
+[1;32m      PASS[0m [   4.074ms] [1;36mtest/serial_test.py[0m[34m::[0m[1;34mSimpleSerialLoopTest::test_can_protocol[0m
+[1;32m      PASS[0m [   573.0us] [1;36mtest/serial_test.py[0m[34m::[0m[1;34mSimpleSerialLoopTest::test_rx_tx_data_none[0m
+[1;32m      PASS[0m [   483.8us] [1;36mtest/serial_test.py[0m[34m::[0m[1;34mSimpleSerialLoopTest::test_rx_tx_err_frame[0m
+[1;32m      PASS[0m [   491.6us] [1;36mtest/serial_test.py[0m[34m::[0m[1;34mSimpleSerialLoopTest::test_rx_tx_max_ext_id[0m
+[1;32m      PASS[0m [   891.6us] [1;36mtest/serial_test.py[0m[34m::[0m[1;34mSimpleSerialLoopTest::test_rx_tx_max_std_id[0m
+[1;32m      PASS[0m [   529.3us] [1;36mtest/serial_test.py[0m[34m::[0m[1;34mSimpleSerialLoopTest::test_rx_tx_max_timestamp[0m
+[1;32m      PASS[0m [   482.3us] [1;36mtest/serial_test.py[0m[34m::[0m[1;34mSimpleSerialLoopTest::test_rx_tx_max_timestamp_error[0m
+[1;32m      PASS[0m [   550.6us] [1;36mtest/serial_test.py[0m[34m::[0m[1;34mSimpleSerialLoopTest::test_rx_tx_min_ext_id[0m
+[1;32m      PASS[0m [   27.01ms] [1;36mtest/serial_test.py[0m[34m::[0m[1;34mSimpleSerialLoopTest::test_rx_tx_min_max_data[0m
+[1;32m      PASS[0m [   1.467ms] [1;36mtest/serial_test.py[0m[34m::[0m[1;34mSimpleSerialLoopTest::test_rx_tx_min_max_dlc[0m
+[1;32m      PASS[0m [   590.6us] [1;36mtest/serial_test.py[0m[34m::[0m[1;34mSimpleSerialLoopTest::test_rx_tx_min_std_id[0m
+[1;32m      PASS[0m [   495.8us] [1;36mtest/serial_test.py[0m[34m::[0m[1;34mSimpleSerialLoopTest::test_rx_tx_min_timestamp[0m
+[1;32m      PASS[0m [   460.4us] [1;36mtest/serial_test.py[0m[34m::[0m[1;34mSimpleSerialLoopTest::test_rx_tx_min_timestamp_error[0m
+[1;32m      PASS[0m [   487.7us] [1;36mtest/serial_test.py[0m[34m::[0m[1;34mSimpleSerialLoopTest::test_rx_tx_rtr_frame[0m
+[1;32m      PASS[0m [   369.9us] [1;36mtest/serial_test.py[0m[34m::[0m[1;34mSimpleSerialLoopTest::test_when_no_fileno[0m
+[1;32m      PASS[0m [    2.002s] [1;36mtest/simplecyclic_test.py[0m[34m::[0m[1;34mSimpleCyclicSendTaskTest::test_cycle_time[0m
+[1;32m      PASS[0m [    1.702s] [1;36mtest/simplecyclic_test.py[0m[34m::[0m[1;34mSimpleCyclicSendTaskTest::test_managed_tasks[0m
+[1;32m      PASS[0m [    1.203s] [1;36mtest/simplecyclic_test.py[0m[34m::[0m[1;34mSimpleCyclicSendTaskTest::test_modifier_callback[0m
+[1;32m      PASS[0m [   110.6ms] [1;36mtest/simplecyclic_test.py[0m[34m::[0m[1;34mSimpleCyclicSendTaskTest::test_removing_bus_tasks[0m
+[1;32m      PASS[0m [    1.057s] [1;36mtest/simplecyclic_test.py[0m[34m::[0m[1;34mSimpleCyclicSendTaskTest::test_restart_perodic_tasks[0m
+[1;32m      PASS[0m [   103.9ms] [1;36mtest/simplecyclic_test.py[0m[34m::[0m[1;34mSimpleCyclicSendTaskTest::test_stopping_perodic_tasks[0m
+[1;32m      PASS[0m [    3.006s] [1;36mtest/simplecyclic_test.py[0m[34m::[0m[1;34mSimpleCyclicSendTaskTest::test_thread_based_cyclic_send_task[0m
+[1;32m      PASS[0m [   505.3us] [1;36mtest/test_bit_timing.py[0m[34m::[0m[1;34mtest_sja1000[0m
+[1;32m      PASS[0m [   857.5us] [1;36mtest/test_bit_timing.py[0m[34m::[0m[1;34mtest_from_bitrate_and_segments[0m
+[1;32m      PASS[0m [   596.7us] [1;36mtest/test_bit_timing.py[0m[34m::[0m[1;34mtest_can_fd[0m
+[1;32m      PASS[0m [   309.5us] [1;36mtest/test_bit_timing.py[0m[34m::[0m[1;34mtest_from_btr[0m
+[1;32m      PASS[0m [   498.7us] [1;36mtest/test_bit_timing.py[0m[34m::[0m[1;34mtest_btr_persistence[0m
+[1;32m      PASS[0m [    5.520s] [1;36mtest/test_bit_timing.py[0m[34m::[0m[1;34mtest_from_sample_point[0m
+[1;32m      PASS[0m [    5.131s] [1;36mtest/test_bit_timing.py[0m[34m::[0m[1;34mtest_iterate_from_sample_point[0m
+[1;32m      PASS[0m [   1.102ms] [1;36mtest/test_bit_timing.py[0m[34m::[0m[1;34mtest_equality[0m
+[1;32m      PASS[0m [   365.6us] [1;36mtest/test_bit_timing.py[0m[34m::[0m[1;34mtest_string_representation[0m
+[1;32m      PASS[0m [   340.9us] [1;36mtest/test_bit_timing.py[0m[34m::[0m[1;34mtest_repr[0m
+[1;32m      PASS[0m [   282.8us] [1;36mtest/test_bit_timing.py[0m[34m::[0m[1;34mtest_hash[0m
+[1;32m      PASS[0m [   498.9us] [1;36mtest/test_bit_timing.py[0m[34m::[0m[1;34mtest_mapping[0m
+[1;32m      PASS[0m [   851.5us] [1;36mtest/test_bit_timing.py[0m[34m::[0m[1;34mtest_oscillator_tolerance[0m
+[1;32m      PASS[0m [   3.300ms] [1;36mtest/test_bit_timing.py[0m[34m::[0m[1;34mtest_recreate_with_f_clock[0m
+[1;32m      PASS[0m [    2.205s] [1;36mtest/test_bridge.py[0m[34m::[0m[1;34mTestBridgeScriptModule::test_bridge[0m
+[1;32m      PASS[0m [   1.277ms] [1;36mtest/test_bus.py[0m[34m::[0m[1;34mtest_bus_ignore_config[0m
+[1;32m      PASS[0m [   69.11ms] [1;36mtest/test_bus.py[0m[34m::[0m[1;34mtest_bus_attempts_self_cleanup[0m
+[1;32m      PASS[0m [   1.227ms] [1;36mtest/test_cantact.py[0m[34m::[0m[1;34mCantactTest::test_bus_creation[0m
+[1;32m      PASS[0m [   1.107ms] [1;36mtest/test_cantact.py[0m[34m::[0m[1;34mCantactTest::test_bus_creation_bittiming[0m
+[1;32m      PASS[0m [   895.8us] [1;36mtest/test_cantact.py[0m[34m::[0m[1;34mCantactTest::test_recv[0m
+[1;32m      PASS[0m [   876.8us] [1;36mtest/test_cantact.py[0m[34m::[0m[1;34mCantactTest::test_recv_timeout[0m
+[1;32m      PASS[0m [   1.585ms] [1;36mtest/test_cantact.py[0m[34m::[0m[1;34mCantactTest::test_shutdown[0m
+[1;32m      PASS[0m [   1.238ms] [1;36mtest/test_cantact.py[0m[34m::[0m[1;34mCantactTest::test_transmit[0m
+[1;32m      PASS[0m [   1.449ms] [1;36mtest/test_cli.py[0m[34m::[0m[1;34mTestCliUtils::test_add_bus_arguments[0m
+[1;32m      PASS[0m [   979.8us] [1;36mtest/test_cli.py[0m[34m::[0m[1;34mTestCliUtils::test_add_bus_arguments_no_prefix[0m
+[1;32m      PASS[0m [   938.2us] [1;36mtest/test_cli.py[0m[34m::[0m[1;34mTestCliUtils::test_create_bus_from_namespace[0m
+[1;32m      PASS[0m [   741.4us] [1;36mtest/test_cli.py[0m[34m::[0m[1;34mTestCliUtils::test_create_bus_from_namespace_no_prefix[0m
+[1;33m      SKIP[0m [   280.3us] [1;36mtest/test_cyclic_socketcan.py[0m[34m::[0m[1;34mCyclicSocketCan::test_create_same_id[0m (skip testing of socketcan)
+[1;33m      SKIP[0m [   286.2us] [1;36mtest/test_cyclic_socketcan.py[0m[34m::[0m[1;34mCyclicSocketCan::test_cyclic_initializer_different_arbitration_ids[0m (skip testing of socketcan)
+[1;33m      SKIP[0m [   288.5us] [1;36mtest/test_cyclic_socketcan.py[0m[34m::[0m[1;34mCyclicSocketCan::test_cyclic_initializer_invalid_empty_list[0m (skip testing of socketcan)
+[1;33m      SKIP[0m [   237.5us] [1;36mtest/test_cyclic_socketcan.py[0m[34m::[0m[1;34mCyclicSocketCan::test_cyclic_initializer_invalid_none[0m (skip testing of socketcan)
+[1;33m      SKIP[0m [   270.2us] [1;36mtest/test_cyclic_socketcan.py[0m[34m::[0m[1;34mCyclicSocketCan::test_cyclic_initializer_list[0m (skip testing of socketcan)
+[1;33m      SKIP[0m [   250.1us] [1;36mtest/test_cyclic_socketcan.py[0m[34m::[0m[1;34mCyclicSocketCan::test_cyclic_initializer_message[0m (skip testing of socketcan)
+[1;33m      SKIP[0m [   287.9us] [1;36mtest/test_cyclic_socketcan.py[0m[34m::[0m[1;34mCyclicSocketCan::test_cyclic_initializer_tuple[0m (skip testing of socketcan)
+[1;33m      SKIP[0m [   819.9us] [1;36mtest/test_cyclic_socketcan.py[0m[34m::[0m[1;34mCyclicSocketCan::test_modify_data_different_arbitration_id_than_original[0m (skip testing of socketcan)
+[1;33m      SKIP[0m [   266.5us] [1;36mtest/test_cyclic_socketcan.py[0m[34m::[0m[1;34mCyclicSocketCan::test_modify_data_invalid[0m (skip testing of socketcan)
+[1;33m      SKIP[0m [   253.6us] [1;36mtest/test_cyclic_socketcan.py[0m[34m::[0m[1;34mCyclicSocketCan::test_modify_data_list[0m (skip testing of socketcan)
+[1;33m      SKIP[0m [   261.3us] [1;36mtest/test_cyclic_socketcan.py[0m[34m::[0m[1;34mCyclicSocketCan::test_modify_data_message[0m (skip testing of socketcan)
+[1;33m      SKIP[0m [   250.6us] [1;36mtest/test_cyclic_socketcan.py[0m[34m::[0m[1;34mCyclicSocketCan::test_modify_data_unequal_lengths[0m (skip testing of socketcan)
+[1;33m      SKIP[0m [   274.9us] [1;36mtest/test_cyclic_socketcan.py[0m[34m::[0m[1;34mCyclicSocketCan::test_start_already_started_task[0m (skip testing of socketcan)
+[1;33m      SKIP[0m [   266.5us] [1;36mtest/test_cyclic_socketcan.py[0m[34m::[0m[1;34mCyclicSocketCan::test_stop_all_periodic_tasks_and_remove_task[0m (skip testing of socketcan)
+[1;32m      PASS[0m [   4.059ms] [1;36mtest/test_detect_available_configs.py[0m[34m::[0m[1;34mTestDetectAvailableConfigs::test_content_socketcan[0m
+[1;32m      PASS[0m [   752.1us] [1;36mtest/test_detect_available_configs.py[0m[34m::[0m[1;34mTestDetectAvailableConfigs::test_content_udp_multicast[0m
+[1;32m      PASS[0m [   761.4us] [1;36mtest/test_detect_available_configs.py[0m[34m::[0m[1;34mTestDetectAvailableConfigs::test_content_virtual[0m
+[1;32m      PASS[0m [    8.074s] [1;36mtest/test_detect_available_configs.py[0m[34m::[0m[1;34mTestDetectAvailableConfigs::test_count_returned[0m
+[1;32m      PASS[0m [   1.024ms] [1;36mtest/test_detect_available_configs.py[0m[34m::[0m[1;34mTestDetectAvailableConfigs::test_count_udp_multicast[0m
+[1;32m      PASS[0m [    4.017s] [1;36mtest/test_detect_available_configs.py[0m[34m::[0m[1;34mTestDetectAvailableConfigs::test_general_values[0m
+[1;33m      SKIP[0m [   370.1us] [1;36mtest/test_detect_available_configs.py[0m[34m::[0m[1;34mTestDetectAvailableConfigs::test_socketcan_on_ci_server[0m (this setup is very specific)
+[1;32m      PASS[0m [   852.8us] [1;36mtest/test_interface.py[0m[34m::[0m[1;34mtest_interface_calls_parent_shutdown[kvaser][0m
+[1;32m      PASS[0m [   712.7us] [1;36mtest/test_interface.py[0m[34m::[0m[1;34mtest_interface_calls_parent_shutdown[socketcan][0m
+[1;32m      PASS[0m [   606.8us] [1;36mtest/test_interface.py[0m[34m::[0m[1;34mtest_interface_calls_parent_shutdown[serial][0m
+[1;32m      PASS[0m [   1.452ms] [1;36mtest/test_interface.py[0m[34m::[0m[1;34mtest_interface_calls_parent_shutdown[pcan][0m
+[1;33m      SKIP[0m [   1.809ms] [1;36mtest/test_interface.py[0m[34m::[0m[1;34mtest_interface_calls_parent_shutdown[usb2can][0m (Unable to load interface)
+[1;33m      SKIP[0m [   1.461ms] [1;36mtest/test_interface.py[0m[34m::[0m[1;34mtest_interface_calls_parent_shutdown[ixxat][0m (Unable to load interface)
+[1;32m      PASS[0m [   660.2us] [1;36mtest/test_interface.py[0m[34m::[0m[1;34mtest_interface_calls_parent_shutdown[nican][0m
+[1;32m      PASS[0m [   604.3us] [1;36mtest/test_interface.py[0m[34m::[0m[1;34mtest_interface_calls_parent_shutdown[iscan][0m
+[1;32m      PASS[0m [   605.8us] [1;36mtest/test_interface.py[0m[34m::[0m[1;34mtest_interface_calls_parent_shutdown[virtual][0m
+[1;32m      PASS[0m [   569.4us] [1;36mtest/test_interface.py[0m[34m::[0m[1;34mtest_interface_calls_parent_shutdown[udp_multicast][0m
+[1;32m      PASS[0m [   611.0us] [1;36mtest/test_interface.py[0m[34m::[0m[1;34mtest_interface_calls_parent_shutdown[neovi][0m
+[1;32m      PASS[0m [   671.6us] [1;36mtest/test_interface.py[0m[34m::[0m[1;34mtest_interface_calls_parent_shutdown[vector][0m
+[1;32m      PASS[0m [   1.178ms] [1;36mtest/test_interface.py[0m[34m::[0m[1;34mtest_interface_calls_parent_shutdown[slcan][0m
+[1;32m      PASS[0m [   603.0us] [1;36mtest/test_interface.py[0m[34m::[0m[1;34mtest_interface_calls_parent_shutdown[robotell][0m
+[1;32m      PASS[0m [   765.5us] [1;36mtest/test_interface.py[0m[34m::[0m[1;34mtest_interface_calls_parent_shutdown[canalystii][0m
+[1;32m      PASS[0m [   790.4us] [1;36mtest/test_interface.py[0m[34m::[0m[1;34mtest_interface_calls_parent_shutdown[systec][0m
+[1;32m      PASS[0m [   613.5us] [1;36mtest/test_interface.py[0m[34m::[0m[1;34mtest_interface_calls_parent_shutdown[seeedstudio][0m
+[1;32m      PASS[0m [   593.8us] [1;36mtest/test_interface.py[0m[34m::[0m[1;34mtest_interface_calls_parent_shutdown[cantact][0m
+[1;33m      SKIP[0m [   1.026ms] [1;36mtest/test_interface.py[0m[34m::[0m[1;34mtest_interface_calls_parent_shutdown[gs_usb][0m (Unable to load interface)
+[1;32m      PASS[0m [   640.5us] [1;36mtest/test_interface.py[0m[34m::[0m[1;34mtest_interface_calls_parent_shutdown[nixnet][0m
+[1;32m      PASS[0m [   615.7us] [1;36mtest/test_interface.py[0m[34m::[0m[1;34mtest_interface_calls_parent_shutdown[neousys][0m
+[1;33m      SKIP[0m [   1.276ms] [1;36mtest/test_interface.py[0m[34m::[0m[1;34mtest_interface_calls_parent_shutdown[etas][0m (Unable to load interface)
+[1;32m      PASS[0m [   1.150ms] [1;36mtest/test_interface.py[0m[34m::[0m[1;34mtest_interface_calls_parent_shutdown[socketcand][0m
+[1;32m      PASS[0m [   1.707ms] [1;36mtest/test_interface_canalystii.py[0m[34m::[0m[1;34mCanalystIITest::test_initialize_from_constructor[0m
+[1;32m      PASS[0m [   2.347ms] [1;36mtest/test_interface_canalystii.py[0m[34m::[0m[1;34mCanalystIITest::test_initialize_single_channel_only[0m
+[1;32m      PASS[0m [   1.944ms] [1;36mtest/test_interface_canalystii.py[0m[34m::[0m[1;34mCanalystIITest::test_initialize_with_timing_registers[0m
+[1;32m      PASS[0m [   304.5us] [1;36mtest/test_interface_canalystii.py[0m[34m::[0m[1;34mCanalystIITest::test_missing_bitrate[0m
+[1;32m      PASS[0m [   1.643ms] [1;36mtest/test_interface_canalystii.py[0m[34m::[0m[1;34mCanalystIITest::test_receive_message[0m
+[1;32m      PASS[0m [   1.682ms] [1;36mtest/test_interface_canalystii.py[0m[34m::[0m[1;34mCanalystIITest::test_send_message[0m
+[1;33m      SKIP[0m [   1.900ms] [1;36mtest/test_interface_ixxat.py[0m[34m::[0m[1;34mSoftwareTestCase::test_bus_creation[0m (not available on this platform)
+[1;33m      SKIP[0m [   2.222ms] [1;36mtest/test_interface_ixxat.py[0m[34m::[0m[1;34mHardwareTestCase::test_bus_creation[0m (not available on this platform)
+[1;33m      SKIP[0m [   1.646ms] [1;36mtest/test_interface_ixxat.py[0m[34m::[0m[1;34mHardwareTestCase::test_bus_creation_incorrect_channel[0m (not available on this platform)
+[1;33m      SKIP[0m [   1.613ms] [1;36mtest/test_interface_ixxat.py[0m[34m::[0m[1;34mHardwareTestCase::test_send_after_shutdown[0m (not available on this platform)
+[1;33m      SKIP[0m [   1.607ms] [1;36mtest/test_interface_ixxat_fd.py[0m[34m::[0m[1;34mSoftwareTestCase::test_bus_creation[0m (not available on this platform)
+[1;33m      SKIP[0m [   1.645ms] [1;36mtest/test_interface_ixxat_fd.py[0m[34m::[0m[1;34mHardwareTestCase::test_bus_creation[0m (not available on this platform)
+[1;33m      SKIP[0m [   1.593ms] [1;36mtest/test_interface_ixxat_fd.py[0m[34m::[0m[1;34mHardwareTestCase::test_send_after_shutdown[0m (not available on this platform)
+[1;32m      PASS[0m [   1.022ms] [1;36mtest/test_interface_virtual.py[0m[34m::[0m[1;34mTestMessageFiltering::test_sendmsg[0m
+[1;32m      PASS[0m [   950.9us] [1;36mtest/test_interface_virtual.py[0m[34m::[0m[1;34mTestMessageFiltering::test_sendmsg_preserve_timestamp[0m
+[1;32m      PASS[0m [   2.678ms] [1;36mtest/test_kvaser.py[0m[34m::[0m[1;34mKvaserTest::test_available_configs[0m
+[1;32m      PASS[0m [   1.703ms] [1;36mtest/test_kvaser.py[0m[34m::[0m[1;34mKvaserTest::test_bus_creation[0m
+[1;32m      PASS[0m [   2.306ms] [1;36mtest/test_kvaser.py[0m[34m::[0m[1;34mKvaserTest::test_bus_creation_illegal_channel_name[0m
+[1;32m      PASS[0m [   1.834ms] [1;36mtest/test_kvaser.py[0m[34m::[0m[1;34mKvaserTest::test_bus_get_stats[0m
+[1;32m      PASS[0m [   2.936ms] [1;36mtest/test_kvaser.py[0m[34m::[0m[1;34mKvaserTest::test_bus_no_init_access[0m
+[1;32m      PASS[0m [   1.768ms] [1;36mtest/test_kvaser.py[0m[34m::[0m[1;34mKvaserTest::test_bus_shutdown[0m
+[1;32m      PASS[0m [   2.644ms] [1;36mtest/test_kvaser.py[0m[34m::[0m[1;34mKvaserTest::test_can_timing[0m
+[1;32m      PASS[0m [   2.728ms] [1;36mtest/test_kvaser.py[0m[34m::[0m[1;34mKvaserTest::test_canfd_custom_data_bitrate[0m
+[1;32m      PASS[0m [   3.192ms] [1;36mtest/test_kvaser.py[0m[34m::[0m[1;34mKvaserTest::test_canfd_default_data_bitrate[0m
+[1;32m      PASS[0m [   2.755ms] [1;36mtest/test_kvaser.py[0m[34m::[0m[1;34mKvaserTest::test_canfd_non_iso[0m
+[1;32m      PASS[0m [   2.549ms] [1;36mtest/test_kvaser.py[0m[34m::[0m[1;34mKvaserTest::test_canfd_nondefault_data_bitrate[0m
+[1;32m      PASS[0m [   2.711ms] [1;36mtest/test_kvaser.py[0m[34m::[0m[1;34mKvaserTest::test_canfd_timing[0m
+[1;32m      PASS[0m [   2.296ms] [1;36mtest/test_kvaser.py[0m[34m::[0m[1;34mKvaserTest::test_filter_setup[0m
+[1;32m      PASS[0m [   1.756ms] [1;36mtest/test_kvaser.py[0m[34m::[0m[1;34mKvaserTest::test_recv_extended[0m
+[1;32m      PASS[0m [   502.0ms] [1;36mtest/test_kvaser.py[0m[34m::[0m[1;34mKvaserTest::test_recv_no_message[0m
+[1;32m      PASS[0m [   2.055ms] [1;36mtest/test_kvaser.py[0m[34m::[0m[1;34mKvaserTest::test_recv_standard[0m
+[1;32m      PASS[0m [   1.852ms] [1;36mtest/test_kvaser.py[0m[34m::[0m[1;34mKvaserTest::test_send_extended[0m
+[1;32m      PASS[0m [   4.329ms] [1;36mtest/test_kvaser.py[0m[34m::[0m[1;34mKvaserTest::test_send_standard[0m
+[1;32m      PASS[0m [   2.141ms] [1;36mtest/test_load_config.py[0m[34m::[0m[1;34mLoadConfigTest::test_config_default[0m
+[1;32m      PASS[0m [   2.308ms] [1;36mtest/test_load_config.py[0m[34m::[0m[1;34mLoadConfigTest::test_config_merge_context[0m
+[1;32m      PASS[0m [   8.296ms] [1;36mtest/test_load_config.py[0m[34m::[0m[1;34mLoadConfigTest::test_config_merge_environment_to_context[0m
+[1;32m      PASS[0m [   1.728ms] [1;36mtest/test_load_config.py[0m[34m::[0m[1;34mLoadConfigTest::test_config_whole_context[0m
+[1;32m      PASS[0m [   1.851ms] [1;36mtest/test_load_config.py[0m[34m::[0m[1;34mLoadConfigTest::test_config_whole_default[0m
+[1;32m      PASS[0m [   5.472ms] [1;36mtest/test_load_config.py[0m[34m::[0m[1;34mLoadConfigTest::test_config_whole_environment[0m
+[1;32m      PASS[0m [   1.647ms] [1;36mtest/test_load_file_config.py[0m[34m::[0m[1;34mLoadFileConfigTest::test_config_file_extra[0m
+[1;32m      PASS[0m [   1.122ms] [1;36mtest/test_load_file_config.py[0m[34m::[0m[1;34mLoadFileConfigTest::test_config_file_with_default[0m
+[1;32m      PASS[0m [   1.397ms] [1;36mtest/test_load_file_config.py[0m[34m::[0m[1;34mLoadFileConfigTest::test_config_file_with_default_and_section[0m
+[1;32m      PASS[0m [   1.652ms] [1;36mtest/test_load_file_config.py[0m[34m::[0m[1;34mLoadFileConfigTest::test_config_file_with_non_existing_section[0m
+[1;32m      PASS[0m [   1.465ms] [1;36mtest/test_load_file_config.py[0m[34m::[0m[1;34mLoadFileConfigTest::test_config_file_with_section_and_key_in_default[0m
+[1;32m      PASS[0m [   1.283ms] [1;36mtest/test_load_file_config.py[0m[34m::[0m[1;34mLoadFileConfigTest::test_config_file_with_section_missing_interface[0m
+[1;32m      PASS[0m [   1.355ms] [1;36mtest/test_load_file_config.py[0m[34m::[0m[1;34mLoadFileConfigTest::test_config_file_with_section_only[0m
+[1;32m      PASS[0m [   8.293ms] [1;36mtest/test_logger.py[0m[34m::[0m[1;34mTestLoggerScriptModule::test_log_virtual[0m
+[1;32m      PASS[0m [   7.931ms] [1;36mtest/test_logger.py[0m[34m::[0m[1;34mTestLoggerScriptModule::test_log_virtual_active[0m
+[1;32m      PASS[0m [   7.142ms] [1;36mtest/test_logger.py[0m[34m::[0m[1;34mTestLoggerScriptModule::test_log_virtual_passive[0m
+[1;32m      PASS[0m [   8.056ms] [1;36mtest/test_logger.py[0m[34m::[0m[1;34mTestLoggerScriptModule::test_log_virtual_sizedlogger[0m
+[1;32m      PASS[0m [   7.158ms] [1;36mtest/test_logger.py[0m[34m::[0m[1;34mTestLoggerScriptModule::test_log_virtual_with_config[0m
+[1;32m      PASS[0m [   5.928ms] [1;36mtest/test_logger.py[0m[34m::[0m[1;34mTestLoggerScriptModule::test_parse_additional_config[0m
+[1;32m      PASS[0m [   6.160ms] [1;36mtest/test_logger.py[0m[34m::[0m[1;34mTestLoggerScriptModule::test_parse_can_filters[0m
+[1;32m      PASS[0m [   6.793ms] [1;36mtest/test_logger.py[0m[34m::[0m[1;34mTestLoggerScriptModule::test_parse_can_filters_list[0m
+[1;32m      PASS[0m [   5.893ms] [1;36mtest/test_logger.py[0m[34m::[0m[1;34mTestLoggerScriptModule::test_parse_logger_args[0m
+[1;32m      PASS[0m [   7.804ms] [1;36mtest/test_logger.py[0m[34m::[0m[1;34mTestLoggerScriptModule::test_parse_timing[0m
+[1;32m      PASS[0m [   9.883ms] [1;36mtest/test_logger.py[0m[34m::[0m[1;34mTestLoggerCompressedFile::test_compressed_logfile[0m
+[1;32m      PASS[0m [    8.334s] [1;36mtest/test_message_class.py[0m[34m::[0m[1;34mTestMessageClass::test_methods[0m
+[1;32m      PASS[0m [   393.9us] [1;36mtest/test_message_class.py[0m[34m::[0m[1;34mMessageSerialization::test_serialization[0m
+[1;32m      PASS[0m [   786.0us] [1;36mtest/test_message_filtering.py[0m[34m::[0m[1;34mTestMessageFiltering::test_match_all[0m
+[1;32m      PASS[0m [   635.3us] [1;36mtest/test_message_filtering.py[0m[34m::[0m[1;34mTestMessageFiltering::test_match_example_message[0m
+[1;32m      PASS[0m [   619.6us] [1;36mtest/test_message_filtering.py[0m[34m::[0m[1;34mTestMessageFiltering::test_match_filters_is_empty[0m
+[1;32m      PASS[0m [   130.8ms] [1;36mtest/test_message_sync.py[0m[34m::[0m[1;34mTestMessageSync::test_general[0m
+[1;32m      PASS[0m [   12.15ms] [1;36mtest/test_message_sync.py[0m[34m::[0m[1;34mTestMessageSync::test_skip[0m
+[1;32m      PASS[0m [   200.7ms] [1;36mtest/test_message_sync.py[0m[34m::[0m[1;34mtest_gap[0.0-0.0][0m
+[1;32m      PASS[0m [   200.7ms] [1;36mtest/test_message_sync.py[0m[34m::[0m[1;34mtest_gap[0.0-0.01][0m
+[1;32m      PASS[0m [   200.6ms] [1;36mtest/test_message_sync.py[0m[34m::[0m[1;34mtest_gap[0.01-1.5][0m
+[1;32m      PASS[0m [   1.536ms] [1;36mtest/test_neousys.py[0m[34m::[0m[1;34mTestNeousysBus::test_bus_creation[0m
+[1;32m      PASS[0m [   1.505ms] [1;36mtest/test_neousys.py[0m[34m::[0m[1;34mTestNeousysBus::test_bus_creation_bitrate[0m
+[1;32m      PASS[0m [   51.66ms] [1;36mtest/test_neousys.py[0m[34m::[0m[1;34mTestNeousysBus::test_receive[0m
+[1;32m      PASS[0m [   1.414ms] [1;36mtest/test_neousys.py[0m[34m::[0m[1;34mTestNeousysBus::test_send[0m
+[1;32m      PASS[0m [   1.319ms] [1;36mtest/test_neousys.py[0m[34m::[0m[1;34mTestNeousysBus::test_shutdown[0m
+[1;32m      PASS[0m [   323.2us] [1;36mtest/test_neovi.py[0m[34m::[0m[1;34mICSApiErrorTest::test_error_pickling[0m
+[1;32m      PASS[0m [   5.421ms] [1;36mtest/test_pcan.py[0m[34m::[0m[1;34mTestPCANBus::test_api_version_low[0m
+[1;32m      PASS[0m [   2.528ms] [1;36mtest/test_pcan.py[0m[34m::[0m[1;34mTestPCANBus::test_api_version_read_fail[0m
+[1;32m      PASS[0m [   3.720ms] [1;36mtest/test_pcan.py[0m[34m::[0m[1;34mTestPCANBus::test_auto_reset_init_fault[0m
+[1;32m      PASS[0m [   4.636ms] [1;36mtest/test_pcan.py[0m[34m::[0m[1;34mTestPCANBus::test_bus_creation[0m
+[1;32m      PASS[0m [   4.824ms] [1;36mtest/test_pcan.py[0m[34m::[0m[1;34mTestPCANBus::test_bus_creation_auto_reset[0m
+[1;32m      PASS[0m [   4.114ms] [1;36mtest/test_pcan.py[0m[34m::[0m[1;34mTestPCANBus::test_bus_creation_fd_0_f_clock[0m
+[1;32m      PASS[0m [   4.732ms] [1;36mtest/test_pcan.py[0m[34m::[0m[1;34mTestPCANBus::test_bus_creation_fd_1_f_clock_mhz[0m
+[1;32m      PASS[0m [   3.773ms] [1;36mtest/test_pcan.py[0m[34m::[0m[1;34mTestPCANBus::test_bus_creation_state_error[0m
+[1;32m      PASS[0m [   4.963ms] [1;36mtest/test_pcan.py[0m[34m::[0m[1;34mTestPCANBus::test_constructor_bit_timing[0m
+[1;32m      PASS[0m [   5.431ms] [1;36mtest/test_pcan.py[0m[34m::[0m[1;34mTestPCANBus::test_constructor_bit_timing_fd[0m
+[1;32m      PASS[0m [   6.210ms] [1;36mtest/test_pcan.py[0m[34m::[0m[1;34mTestPCANBus::test_constructor_with_device_id_0[0m
+[1;32m      PASS[0m [   6.521ms] [1;36mtest/test_pcan.py[0m[34m::[0m[1;34mTestPCANBus::test_constructor_with_device_id_1[0m
+[1;32m      PASS[0m [   3.671ms] [1;36mtest/test_pcan.py[0m[34m::[0m[1;34mTestPCANBus::test_detect_available_configs[0m
+[1;32m      PASS[0m [   4.833ms] [1;36mtest/test_pcan.py[0m[34m::[0m[1;34mTestPCANBus::test_flash_0_on[0m
+[1;32m      PASS[0m [   4.935ms] [1;36mtest/test_pcan.py[0m[34m::[0m[1;34mTestPCANBus::test_flash_1_off[0m
+[1;32m      PASS[0m [   4.936ms] [1;36mtest/test_pcan.py[0m[34m::[0m[1;34mTestPCANBus::test_get_device_number_0_no_error[0m
+[1;32m      PASS[0m [   5.545ms] [1;36mtest/test_pcan.py[0m[34m::[0m[1;34mTestPCANBus::test_get_device_number_1_error[0m
+[1;32m      PASS[0m [   3.061ms] [1;36mtest/test_pcan.py[0m[34m::[0m[1;34mTestPCANBus::test_get_formatted_error_0_no_error[0m
+[1;32m      PASS[0m [   3.013ms] [1;36mtest/test_pcan.py[0m[34m::[0m[1;34mTestPCANBus::test_get_formatted_error_1_one_error[0m
+[1;32m      PASS[0m [   2.996ms] [1;36mtest/test_pcan.py[0m[34m::[0m[1;34mTestPCANBus::test_get_formatted_error_2_both_errors[0m
+[1;32m      PASS[0m [   5.892ms] [1;36mtest/test_pcan.py[0m[34m::[0m[1;34mTestPCANBus::test_issue1642[0m
+[1;32m      PASS[0m [   3.204ms] [1;36mtest/test_pcan.py[0m[34m::[0m[1;34mTestPCANBus::test_peak_fd_bus_constructor_regression[0m
+[1;32m      PASS[0m [   3.034ms] [1;36mtest/test_pcan.py[0m[34m::[0m[1;34mTestPCANBus::test_recv[0m
+[1;32m      PASS[0m [   3.048ms] [1;36mtest/test_pcan.py[0m[34m::[0m[1;34mTestPCANBus::test_recv_fd[0m
+[1;32m      PASS[0m [   680.7ms] [1;36mtest/test_pcan.py[0m[34m::[0m[1;34mTestPCANBus::test_recv_no_message[0m
+[1;32m      PASS[0m [   3.153ms] [1;36mtest/test_pcan.py[0m[34m::[0m[1;34mTestPCANBus::test_reset_0_no_error[0m
+[1;32m      PASS[0m [   2.966ms] [1;36mtest/test_pcan.py[0m[34m::[0m[1;34mTestPCANBus::test_reset_1_error[0m
+[1;32m      PASS[0m [   3.062ms] [1;36mtest/test_pcan.py[0m[34m::[0m[1;34mTestPCANBus::test_send[0m
+[1;32m      PASS[0m [   4.884ms] [1;36mtest/test_pcan.py[0m[34m::[0m[1;34mTestPCANBus::test_send_error[0m
+[1;32m      PASS[0m [   3.074ms] [1;36mtest/test_pcan.py[0m[34m::[0m[1;34mTestPCANBus::test_send_fd[0m
+[1;32m      PASS[0m [   2.899ms] [1;36mtest/test_pcan.py[0m[34m::[0m[1;34mTestPCANBus::test_send_type_0_standart[0m
+[1;32m      PASS[0m [   3.189ms] [1;36mtest/test_pcan.py[0m[34m::[0m[1;34mTestPCANBus::test_send_type_1_extended[0m
+[1;32m      PASS[0m [   2.837ms] [1;36mtest/test_pcan.py[0m[34m::[0m[1;34mTestPCANBus::test_send_type_2_remote[0m
+[1;32m      PASS[0m [   2.891ms] [1;36mtest/test_pcan.py[0m[34m::[0m[1;34mTestPCANBus::test_send_type_3_error[0m
+[1;32m      PASS[0m [   3.081ms] [1;36mtest/test_pcan.py[0m[34m::[0m[1;34mTestPCANBus::test_send_type_4_fd[0m
+[1;32m      PASS[0m [   3.233ms] [1;36mtest/test_pcan.py[0m[34m::[0m[1;34mTestPCANBus::test_send_type_5_bitrate_switch[0m
+[1;32m      PASS[0m [   2.915ms] [1;36mtest/test_pcan.py[0m[34m::[0m[1;34mTestPCANBus::test_send_type_6_error_state_indicator[0m
+[1;32m      PASS[0m [   2.928ms] [1;36mtest/test_pcan.py[0m[34m::[0m[1;34mTestPCANBus::test_set_device_number_0_no_error[0m
+[1;32m      PASS[0m [   3.128ms] [1;36mtest/test_pcan.py[0m[34m::[0m[1;34mTestPCANBus::test_set_device_number_1_error[0m
+[1;32m      PASS[0m [   3.213ms] [1;36mtest/test_pcan.py[0m[34m::[0m[1;34mTestPCANBus::test_shutdown[0m
+[1;32m      PASS[0m [   2.857ms] [1;36mtest/test_pcan.py[0m[34m::[0m[1;34mTestPCANBus::test_state_0_active[0m
+[1;32m      PASS[0m [   2.881ms] [1;36mtest/test_pcan.py[0m[34m::[0m[1;34mTestPCANBus::test_state_1_passive[0m
+[1;32m      PASS[0m [   3.628ms] [1;36mtest/test_pcan.py[0m[34m::[0m[1;34mTestPCANBus::test_state_constructor[0m
+[1;32m      PASS[0m [   3.392ms] [1;36mtest/test_pcan.py[0m[34m::[0m[1;34mTestPCANBus::test_status[0m
+[1;32m      PASS[0m [   2.907ms] [1;36mtest/test_pcan.py[0m[34m::[0m[1;34mTestPCANBus::test_status_is_ok_0_no_error[0m
+[1;32m      PASS[0m [   2.923ms] [1;36mtest/test_pcan.py[0m[34m::[0m[1;34mTestPCANBus::test_status_is_ok_1_error[0m
+[1;32m      PASS[0m [   3.265ms] [1;36mtest/test_pcan.py[0m[34m::[0m[1;34mTestPCANBus::test_status_string_0_valid[0m
+[1;32m      PASS[0m [   3.066ms] [1;36mtest/test_pcan.py[0m[34m::[0m[1;34mTestPCANBus::test_status_string_1_invalid[0m
+[1;32m      PASS[0m [   10.72ms] [1;36mtest/test_player.py[0m[34m::[0m[1;34mTestPlayerScriptModule::test_play_error_frame[0m
+[1;32m      PASS[0m [   10.53ms] [1;36mtest/test_player.py[0m[34m::[0m[1;34mTestPlayerScriptModule::test_play_skip_error_frame[0m
+[1;32m      PASS[0m [   9.051ms] [1;36mtest/test_player.py[0m[34m::[0m[1;34mTestPlayerScriptModule::test_play_virtual[0m
+[1;32m      PASS[0m [   8.815ms] [1;36mtest/test_player.py[0m[34m::[0m[1;34mTestPlayerScriptModule::test_play_virtual_exit[0m
+[1;32m      PASS[0m [   9.592ms] [1;36mtest/test_player.py[0m[34m::[0m[1;34mTestPlayerScriptModule::test_play_virtual_verbose[0m
+[1;32m      PASS[0m [   9.743ms] [1;36mtest/test_player.py[0m[34m::[0m[1;34mTestPlayerCompressedFile::test_play_error_frame[0m
+[1;32m      PASS[0m [   9.491ms] [1;36mtest/test_player.py[0m[34m::[0m[1;34mTestPlayerCompressedFile::test_play_skip_error_frame[0m
+[1;32m      PASS[0m [   10.64ms] [1;36mtest/test_player.py[0m[34m::[0m[1;34mTestPlayerCompressedFile::test_play_virtual[0m
+[1;32m      PASS[0m [   8.930ms] [1;36mtest/test_player.py[0m[34m::[0m[1;34mTestPlayerCompressedFile::test_play_virtual_exit[0m
+[1;32m      PASS[0m [   9.172ms] [1;36mtest/test_player.py[0m[34m::[0m[1;34mTestPlayerCompressedFile::test_play_virtual_verbose[0m
+[1;32m      PASS[0m [    2.004s] [1;36mtest/test_robotell.py[0m[34m::[0m[1;34mrobotellTestCase::test_partial_recv[0m
+[1;32m      PASS[0m [   2.026ms] [1;36mtest/test_robotell.py[0m[34m::[0m[1;34mrobotellTestCase::test_protocol[0m
+[1;32m      PASS[0m [   3.068ms] [1;36mtest/test_robotell.py[0m[34m::[0m[1;34mrobotellTestCase::test_recv_extended[0m
+[1;32m      PASS[0m [   3.377ms] [1;36mtest/test_robotell.py[0m[34m::[0m[1;34mrobotellTestCase::test_recv_extended_remote[0m
+[1;32m      PASS[0m [   2.093ms] [1;36mtest/test_robotell.py[0m[34m::[0m[1;34mrobotellTestCase::test_recv_standard[0m
+[1;32m      PASS[0m [   2.861ms] [1;36mtest/test_robotell.py[0m[34m::[0m[1;34mrobotellTestCase::test_send_extended[0m
+[1;32m      PASS[0m [   1.871ms] [1;36mtest/test_robotell.py[0m[34m::[0m[1;34mrobotellTestCase::test_send_extended_remote[0m
+[1;32m      PASS[0m [   1.793ms] [1;36mtest/test_robotell.py[0m[34m::[0m[1;34mrobotellTestCase::test_send_standard[0m
+[1;32m      PASS[0m [   2.715ms] [1;36mtest/test_robotell.py[0m[34m::[0m[1;34mrobotellTestCase::test_serial_number[0m
+[1;32m      PASS[0m [   2.502ms] [1;36mtest/test_robotell.py[0m[34m::[0m[1;34mrobotellTestCase::test_set_auto_bus_management[0m
+[1;32m      PASS[0m [   2.824ms] [1;36mtest/test_robotell.py[0m[34m::[0m[1;34mrobotellTestCase::test_set_auto_retransmit[0m
+[1;32m      PASS[0m [   3.601ms] [1;36mtest/test_robotell.py[0m[34m::[0m[1;34mrobotellTestCase::test_set_bitrate[0m
+[1;32m      PASS[0m [   4.922ms] [1;36mtest/test_robotell.py[0m[34m::[0m[1;34mrobotellTestCase::test_set_hw_filter[0m
+[1;32m      PASS[0m [   2.198ms] [1;36mtest/test_robotell.py[0m[34m::[0m[1;34mrobotellTestCase::test_set_serial_rate[0m
+[1;32m      PASS[0m [   1.763ms] [1;36mtest/test_robotell.py[0m[34m::[0m[1;34mrobotellTestCase::test_when_no_fileno[0m
+[1;32m      PASS[0m [   247.8us] [1;36mtest/test_rotating_loggers.py[0m[34m::[0m[1;34mTestBaseRotatingLogger::test_import[0m
+[1;32m      PASS[0m [   320.3us] [1;36mtest/test_rotating_loggers.py[0m[34m::[0m[1;34mTestBaseRotatingLogger::test_attributes[0m
+[1;32m      PASS[0m [   23.67ms] [1;36mtest/test_rotating_loggers.py[0m[34m::[0m[1;34mTestBaseRotatingLogger::test_get_new_writer[0m
+[1;32m      PASS[0m [   6.680ms] [1;36mtest/test_rotating_loggers.py[0m[34m::[0m[1;34mTestBaseRotatingLogger::test_rotation_filename[0m
+[1;32m      PASS[0m [   4.971ms] [1;36mtest/test_rotating_loggers.py[0m[34m::[0m[1;34mTestBaseRotatingLogger::test_rotate_without_rotator[0m
+[1;32m      PASS[0m [   13.13ms] [1;36mtest/test_rotating_loggers.py[0m[34m::[0m[1;34mTestBaseRotatingLogger::test_rotate_with_rotator[0m
+[1;32m      PASS[0m [   4.479ms] [1;36mtest/test_rotating_loggers.py[0m[34m::[0m[1;34mTestBaseRotatingLogger::test_stop[0m
+[1;32m      PASS[0m [   5.057ms] [1;36mtest/test_rotating_loggers.py[0m[34m::[0m[1;34mTestBaseRotatingLogger::test_on_message_received[0m
+[1;32m      PASS[0m [   7.399ms] [1;36mtest/test_rotating_loggers.py[0m[34m::[0m[1;34mTestBaseRotatingLogger::test_issue_1792[0m
+[1;32m      PASS[0m [   229.9us] [1;36mtest/test_rotating_loggers.py[0m[34m::[0m[1;34mTestSizedRotatingLogger::test_import[0m
+[1;32m      PASS[0m [   250.9us] [1;36mtest/test_rotating_loggers.py[0m[34m::[0m[1;34mTestSizedRotatingLogger::test_attributes[0m
+[1;32m      PASS[0m [   4.791ms] [1;36mtest/test_rotating_loggers.py[0m[34m::[0m[1;34mTestSizedRotatingLogger::test_create_instance[0m
+[1;32m      PASS[0m [   5.118ms] [1;36mtest/test_rotating_loggers.py[0m[34m::[0m[1;34mTestSizedRotatingLogger::test_should_rollover[0m
+[1;32m      PASS[0m [   49.80ms] [1;36mtest/test_rotating_loggers.py[0m[34m::[0m[1;34mTestSizedRotatingLogger::test_logfile_size[0m
+[1;32m      PASS[0m [   39.64ms] [1;36mtest/test_rotating_loggers.py[0m[34m::[0m[1;34mTestSizedRotatingLogger::test_logfile_size_context_manager[0m
+[1;32m      PASS[0m [    1.732s] [1;36mtest/test_scripts.py[0m[34m::[0m[1;34mTestLoggerScript::test_do_commands_exist[0m
+[1;32m      PASS[0m [   2.774ms] [1;36mtest/test_scripts.py[0m[34m::[0m[1;34mTestLoggerScript::test_does_not_crash[0m
+[1;32m      PASS[0m [    1.696s] [1;36mtest/test_scripts.py[0m[34m::[0m[1;34mTestPlayerScript::test_do_commands_exist[0m
+[1;32m      PASS[0m [   5.408ms] [1;36mtest/test_scripts.py[0m[34m::[0m[1;34mTestPlayerScript::test_does_not_crash[0m
+[1;32m      PASS[0m [    1.533s] [1;36mtest/test_scripts.py[0m[34m::[0m[1;34mTestBridgeScript::test_do_commands_exist[0m
+[1;32m      PASS[0m [   2.668ms] [1;36mtest/test_scripts.py[0m[34m::[0m[1;34mTestBridgeScript::test_does_not_crash[0m
+[1;32m      PASS[0m [    1.560s] [1;36mtest/test_scripts.py[0m[34m::[0m[1;34mTestLogconvertScript::test_do_commands_exist[0m
+[1;32m      PASS[0m [   3.184ms] [1;36mtest/test_scripts.py[0m[34m::[0m[1;34mTestLogconvertScript::test_does_not_crash[0m
+[1;32m      PASS[0m [   21.77ms] [1;36mtest/test_slcan.py[0m[34m::[0m[1;34mslcanTestCase::test_partial_recv[0m
+[1;32m      PASS[0m [   1.168ms] [1;36mtest/test_slcan.py[0m[34m::[0m[1;34mslcanTestCase::test_recv_extended[0m
+[1;32m      PASS[0m [   1.036ms] [1;36mtest/test_slcan.py[0m[34m::[0m[1;34mslcanTestCase::test_recv_extended_remote[0m
+[1;32m      PASS[0m [   940.9us] [1;36mtest/test_slcan.py[0m[34m::[0m[1;34mslcanTestCase::test_recv_fd[0m
+[1;32m      PASS[0m [   948.9us] [1;36mtest/test_slcan.py[0m[34m::[0m[1;34mslcanTestCase::test_recv_fd_brs[0m
+[1;32m      PASS[0m [   1.037ms] [1;36mtest/test_slcan.py[0m[34m::[0m[1;34mslcanTestCase::test_recv_fd_brs_extended[0m
+[1;32m      PASS[0m [   983.4us] [1;36mtest/test_slcan.py[0m[34m::[0m[1;34mslcanTestCase::test_recv_fd_extended[0m
+[1;32m      PASS[0m [   906.1us] [1;36mtest/test_slcan.py[0m[34m::[0m[1;34mslcanTestCase::test_recv_standard[0m
+[1;32m      PASS[0m [   900.7us] [1;36mtest/test_slcan.py[0m[34m::[0m[1;34mslcanTestCase::test_recv_standard_remote[0m
+[1;32m      PASS[0m [   1.015ms] [1;36mtest/test_slcan.py[0m[34m::[0m[1;34mslcanTestCase::test_send_extended[0m
+[1;32m      PASS[0m [   918.3us] [1;36mtest/test_slcan.py[0m[34m::[0m[1;34mslcanTestCase::test_send_extended_remote[0m
+[1;32m      PASS[0m [   923.0us] [1;36mtest/test_slcan.py[0m[34m::[0m[1;34mslcanTestCase::test_send_fd[0m
+[1;32m      PASS[0m [   1.002ms] [1;36mtest/test_slcan.py[0m[34m::[0m[1;34mslcanTestCase::test_send_fd_brs[0m
+[1;32m      PASS[0m [   935.8us] [1;36mtest/test_slcan.py[0m[34m::[0m[1;34mslcanTestCase::test_send_fd_brs_extended[0m
+[1;32m      PASS[0m [   922.9us] [1;36mtest/test_slcan.py[0m[34m::[0m[1;34mslcanTestCase::test_send_fd_extended[0m
+[1;32m      PASS[0m [   869.3us] [1;36mtest/test_slcan.py[0m[34m::[0m[1;34mslcanTestCase::test_send_standard[0m
+[1;32m      PASS[0m [   972.4us] [1;36mtest/test_slcan.py[0m[34m::[0m[1;34mslcanTestCase::test_send_standard_remote[0m
+[1;32m      PASS[0m [   940.3us] [1;36mtest/test_slcan.py[0m[34m::[0m[1;34mslcanTestCase::test_serial_number[0m
+[1;32m      PASS[0m [   870.8us] [1;36mtest/test_slcan.py[0m[34m::[0m[1;34mslcanTestCase::test_version[0m
+[1;32m      PASS[0m [   1.122ms] [1;36mtest/test_socketcan.py[0m[34m::[0m[1;34mSocketCANTest::test_bcm_header_factory_32_bit_sizeof_long_4_alignof_long_4[0m
+[1;32m      PASS[0m [   1.677ms] [1;36mtest/test_socketcan.py[0m[34m::[0m[1;34mSocketCANTest::test_bcm_header_factory_32_bit_sizeof_long_4_alignof_long_long_8[0m
+[1;32m      PASS[0m [   1.067ms] [1;36mtest/test_socketcan.py[0m[34m::[0m[1;34mSocketCANTest::test_bcm_header_factory_64_bit_sizeof_long_8_alignof_long_8[0m
+[1;32m      PASS[0m [   393.3us] [1;36mtest/test_socketcan.py[0m[34m::[0m[1;34mSocketCANTest::test_build_bcm_header[0m
+[1;32m      PASS[0m [   351.6us] [1;36mtest/test_socketcan.py[0m[34m::[0m[1;34mSocketCANTest::test_build_bcm_transmit_header_initial_period_0[0m
+[1;32m      PASS[0m [   299.0us] [1;36mtest/test_socketcan.py[0m[34m::[0m[1;34mSocketCANTest::test_build_bcm_transmit_header_initial_period_1_24[0m
+[1;32m      PASS[0m [   285.7us] [1;36mtest/test_socketcan.py[0m[34m::[0m[1;34mSocketCANTest::test_build_bcm_tx_delete_header[0m
+[1;32m      PASS[0m [   278.3us] [1;36mtest/test_socketcan.py[0m[34m::[0m[1;34mSocketCANTest::test_build_bcm_update_header[0m
+[1;33m      SKIP[0m [   295.1us] [1;36mtest/test_socketcan.py[0m[34m::[0m[1;34mSocketCANTest::test_bus_creation_can[0m (Only run when vcan0 is available)
+[1;33m      SKIP[0m [   238.1us] [1;36mtest/test_socketcan.py[0m[34m::[0m[1;34mSocketCANTest::test_bus_creation_can_fd[0m (Only run when vcan0 is available)
+[1;33m      SKIP[0m [   246.2us] [1;36mtest/test_socketcan.py[0m[34m::[0m[1;34mSocketCANTest::test_pypy_socketcan_support[0m (Only test when run on Linux with PyPy)
+[1;32m      PASS[0m [   692.1us] [1;36mtest/test_socketcan_helpers.py[0m[34m::[0m[1;34mTestSocketCanHelpers::test_error_code_to_str[0m
+[1;33m      SKIP[0m [   243.1us] [1;36mtest/test_socketcan_helpers.py[0m[34m::[0m[1;34mTestSocketCanHelpers::test_find_available_interfaces[0m (socketcan is only available on Linux)
+[1;32m      PASS[0m [   3.077ms] [1;36mtest/test_socketcan_helpers.py[0m[34m::[0m[1;34mTestSocketCanHelpers::test_find_available_interfaces_exception[0m
+[1;32m      PASS[0m [   837.3us] [1;36mtest/test_socketcan_helpers.py[0m[34m::[0m[1;34mTestSocketCanHelpers::test_find_available_interfaces_w_patch[0m
+[1;33m      SKIP[0m [   415.8us] [1;36mtest/test_socketcan_loopback.py[0m[34m::[0m[1;34mLocalLoopbackSocketCan::test_sending_message_with_loopback_enabled[0m (skip testing of socketcan)
+[1;33m      SKIP[0m [   350.8us] [1;36mtest/test_socketcan_loopback.py[0m[34m::[0m[1;34mLocalLoopbackSocketCan::test_sending_message_without_loopback_enabled[0m (skip testing of socketcan)
+[1;32m      PASS[0m [   495.1us] [1;36mtest/test_socketcand.py[0m[34m::[0m[1;34mTestConvertAsciiMessageToCanMessage::test_invalid_message[0m
+[1;32m      PASS[0m [   378.3us] [1;36mtest/test_socketcand.py[0m[34m::[0m[1;34mTestConvertAsciiMessageToCanMessage::test_missing_ending_character[0m
+[1;32m      PASS[0m [   280.8us] [1;36mtest/test_socketcand.py[0m[34m::[0m[1;34mTestConvertAsciiMessageToCanMessage::test_valid_error_message[0m
+[1;32m      PASS[0m [   283.3us] [1;36mtest/test_socketcand.py[0m[34m::[0m[1;34mTestConvertAsciiMessageToCanMessage::test_valid_frame_message[0m
+[1;32m      PASS[0m [   2.618ms] [1;36mtest/test_systec.py[0m[34m::[0m[1;34mSystecTest::test_bus_bitrate[0m
+[1;32m      PASS[0m [   2.788ms] [1;36mtest/test_systec.py[0m[34m::[0m[1;34mSystecTest::test_bus_channel[0m
+[1;32m      PASS[0m [   1.274ms] [1;36mtest/test_systec.py[0m[34m::[0m[1;34mSystecTest::test_bus_creation[0m
+[1;32m      PASS[0m [   1.587ms] [1;36mtest/test_systec.py[0m[34m::[0m[1;34mSystecTest::test_bus_custom_bitrate[0m
+[1;32m      PASS[0m [   1.978ms] [1;36mtest/test_systec.py[0m[34m::[0m[1;34mSystecTest::test_bus_defaults[0m
+[1;32m      PASS[0m [   2.033ms] [1;36mtest/test_systec.py[0m[34m::[0m[1;34mSystecTest::test_bus_passive_state[0m
+[1;32m      PASS[0m [   1.306ms] [1;36mtest/test_systec.py[0m[34m::[0m[1;34mSystecTest::test_bus_shutdown[0m
+[1;32m      PASS[0m [   2.054ms] [1;36mtest/test_systec.py[0m[34m::[0m[1;34mSystecTest::test_filter_setup[0m
+[1;32m      PASS[0m [   1.469ms] [1;36mtest/test_systec.py[0m[34m::[0m[1;34mSystecTest::test_flush_tx_buffer[0m
+[1;32m      PASS[0m [   2.148ms] [1;36mtest/test_systec.py[0m[34m::[0m[1;34mSystecTest::test_receive_own_messages[0m
+[1;32m      PASS[0m [   2.159ms] [1;36mtest/test_systec.py[0m[34m::[0m[1;34mSystecTest::test_recv_extended[0m
+[1;32m      PASS[0m [   502.1ms] [1;36mtest/test_systec.py[0m[34m::[0m[1;34mSystecTest::test_recv_no_message[0m
+[1;32m      PASS[0m [   2.377ms] [1;36mtest/test_systec.py[0m[34m::[0m[1;34mSystecTest::test_recv_standard[0m
+[1;32m      PASS[0m [   2.728ms] [1;36mtest/test_systec.py[0m[34m::[0m[1;34mSystecTest::test_rx_buffer_entries[0m
+[1;32m      PASS[0m [   1.922ms] [1;36mtest/test_systec.py[0m[34m::[0m[1;34mSystecTest::test_send_extended[0m
+[1;32m      PASS[0m [   1.779ms] [1;36mtest/test_systec.py[0m[34m::[0m[1;34mSystecTest::test_send_standard[0m
+[1;32m      PASS[0m [   1.977ms] [1;36mtest/test_systec.py[0m[34m::[0m[1;34mSystecTest::test_tx_buffer_entries[0m
+[1;32m      PASS[0m [   1.866ms] [1;36mtest/test_util.py[0m[34m::[0m[1;34mRenameKwargsTest::test_obsolete[0m
+[1;32m      PASS[0m [   1.253ms] [1;36mtest/test_util.py[0m[34m::[0m[1;34mRenameKwargsTest::test_rename[0m
+[1;32m      PASS[0m [   910.4us] [1;36mtest/test_util.py[0m[34m::[0m[1;34mRenameKwargsTest::test_rename_and_obsolete[0m
+[1;32m      PASS[0m [   834.6us] [1;36mtest/test_util.py[0m[34m::[0m[1;34mRenameKwargsTest::test_with_new_and_alias_present[0m
+[1;32m      PASS[0m [   596.5us] [1;36mtest/test_util.py[0m[34m::[0m[1;34mDeprecatedArgsAliasTest::test_decorator[0m
+[1;32m      PASS[0m [   322.5us] [1;36mtest/test_util.py[0m[34m::[0m[1;34mTestBusConfig::test_bit_timing_cfg[0m
+[1;32m      PASS[0m [   620.0us] [1;36mtest/test_util.py[0m[34m::[0m[1;34mTestBusConfig::test_bit_timing_fd_cfg[0m
+[1;32m      PASS[0m [   366.2us] [1;36mtest/test_util.py[0m[34m::[0m[1;34mTestBusConfig::test_port_datatype[0m
+[1;32m      PASS[0m [   311.6us] [1;36mtest/test_util.py[0m[34m::[0m[1;34mTestBusConfig::test_state_with_enum[0m
+[1;32m      PASS[0m [   260.6us] [1;36mtest/test_util.py[0m[34m::[0m[1;34mTestBusConfig::test_state_with_str[0m
+[1;32m      PASS[0m [   307.6us] [1;36mtest/test_util.py[0m[34m::[0m[1;34mTestBusConfig::test_timing_can_use_int[0m
+[1;32m      PASS[0m [   418.6us] [1;36mtest/test_util.py[0m[34m::[0m[1;34mTestChannel2Int::test_channel2int[0m
+[1;32m      PASS[0m [   779.4us] [1;36mtest/test_util.py[0m[34m::[0m[1;34mTestCheckAdjustTimingClock::test_adjust_timing[0m
+[1;32m      PASS[0m [   2.855ms] [1;36mtest/test_util.py[0m[34m::[0m[1;34mTestCheckAdjustTimingClock::test_adjust_timing_fd[0m
+[1;32m      PASS[0m [   435.5us] [1;36mtest/test_util.py[0m[34m::[0m[1;34mTestCastFromString::test_cast_from_string[0m
+[1;32m      PASS[0m [   2.340ms] [1;36mtest/test_vector.py[0m[34m::[0m[1;34mtest_listen_only_mocked[0m
+[1;33m      SKIP[0m [   157.4us] [1;36mtest/test_vector.py[0m[34m::[0m[1;34mtest_listen_only[0m (Vector XL API is unavailable)
+[1;32m      PASS[0m [   1.449ms] [1;36mtest/test_vector.py[0m[34m::[0m[1;34mtest_bus_creation_mocked[0m
+[1;33m      SKIP[0m [   177.8us] [1;36mtest/test_vector.py[0m[34m::[0m[1;34mtest_bus_creation[0m (Vector XL API is unavailable)
+[1;33m      SKIP[0m [   139.2us] [1;36mtest/test_vector.py[0m[34m::[0m[1;34mtest_bus_creation_channel_index[0m (Vector XL API is unavailable)
+[1;33m      SKIP[0m [   177.5us] [1;36mtest/test_vector.py[0m[34m::[0m[1;34mtest_bus_creation_multiple_channels[0m (Vector XL API is unavailable)
+[1;32m      PASS[0m [   1.516ms] [1;36mtest/test_vector.py[0m[34m::[0m[1;34mtest_bus_creation_bitrate_mocked[0m
+[1;33m      SKIP[0m [   131.9us] [1;36mtest/test_vector.py[0m[34m::[0m[1;34mtest_bus_creation_bitrate[0m (Vector XL API is unavailable)
+[1;32m      PASS[0m [   1.694ms] [1;36mtest/test_vector.py[0m[34m::[0m[1;34mtest_bus_creation_fd_mocked[0m
+[1;33m      SKIP[0m [   123.1us] [1;36mtest/test_vector.py[0m[34m::[0m[1;34mtest_bus_creation_fd[0m (Vector XL API is unavailable)
+[1;32m      PASS[0m [   1.727ms] [1;36mtest/test_vector.py[0m[34m::[0m[1;34mtest_bus_creation_fd_bitrate_timings_mocked[0m
+[1;33m      SKIP[0m [   138.6us] [1;36mtest/test_vector.py[0m[34m::[0m[1;34mtest_bus_creation_fd_bitrate_timings[0m (Vector XL API is unavailable)
+[1;32m      PASS[0m [   1.608ms] [1;36mtest/test_vector.py[0m[34m::[0m[1;34mtest_bus_creation_timing_8mhz_mocked[0m
+[1;32m      PASS[0m [   1.661ms] [1;36mtest/test_vector.py[0m[34m::[0m[1;34mtest_bus_creation_timing_16mhz_mocked[0m
+[1;33m      SKIP[0m [   131.2us] [1;36mtest/test_vector.py[0m[34m::[0m[1;34mtest_bus_creation_timing[0m (Vector XL API is unavailable)
+[1;32m      PASS[0m [   1.717ms] [1;36mtest/test_vector.py[0m[34m::[0m[1;34mtest_bus_creation_timingfd_mocked[0m
+[1;33m      SKIP[0m [   124.4us] [1;36mtest/test_vector.py[0m[34m::[0m[1;34mtest_bus_creation_timingfd[0m (Vector XL API is unavailable)
+[1;32m      PASS[0m [   1.619ms] [1;36mtest/test_vector.py[0m[34m::[0m[1;34mtest_send_mocked[0m
+[1;32m      PASS[0m [   1.745ms] [1;36mtest/test_vector.py[0m[34m::[0m[1;34mtest_send_fd_mocked[0m
+[1;32m      PASS[0m [   1.514ms] [1;36mtest/test_vector.py[0m[34m::[0m[1;34mtest_receive_mocked[0m
+[1;32m      PASS[0m [   1.667ms] [1;36mtest/test_vector.py[0m[34m::[0m[1;34mtest_receive_fd_mocked[0m
+[1;33m      SKIP[0m [   143.8us] [1;36mtest/test_vector.py[0m[34m::[0m[1;34mtest_send_and_receive[0m (Vector XL API is unavailable)
+[1;33m      SKIP[0m [   149.8us] [1;36mtest/test_vector.py[0m[34m::[0m[1;34mtest_send_and_receive_fd[0m (Vector XL API is unavailable)
+[1;32m      PASS[0m [   53.62ms] [1;36mtest/test_vector.py[0m[34m::[0m[1;34mtest_receive_non_msg_event_mocked[0m
+[1;33m      SKIP[0m [   176.8us] [1;36mtest/test_vector.py[0m[34m::[0m[1;34mtest_receive_non_msg_event[0m (Vector XL API is unavailable)
+[1;32m      PASS[0m [   53.98ms] [1;36mtest/test_vector.py[0m[34m::[0m[1;34mtest_receive_fd_non_msg_event_mocked[0m
+[1;33m      SKIP[0m [   171.0us] [1;36mtest/test_vector.py[0m[34m::[0m[1;34mtest_receive_fd_non_msg_event[0m (Vector XL API is unavailable)
+[1;32m      PASS[0m [   1.866ms] [1;36mtest/test_vector.py[0m[34m::[0m[1;34mtest_flush_tx_buffer_mocked[0m
+[1;32m      PASS[0m [   2.581ms] [1;36mtest/test_vector.py[0m[34m::[0m[1;34mtest_flush_tx_buffer_fd_mocked[0m
+[1;33m      SKIP[0m [   141.3us] [1;36mtest/test_vector.py[0m[34m::[0m[1;34mtest_flush_tx_buffer[0m (Vector XL API is unavailable)
+[1;32m      PASS[0m [   1.562ms] [1;36mtest/test_vector.py[0m[34m::[0m[1;34mtest_shutdown_mocked[0m
+[1;33m      SKIP[0m [   171.8us] [1;36mtest/test_vector.py[0m[34m::[0m[1;34mtest_shutdown[0m (Vector XL API is unavailable)
+[1;32m      PASS[0m [   1.030ms] [1;36mtest/test_vector.py[0m[34m::[0m[1;34mtest_reset_mocked[0m
+[1;33m      SKIP[0m [   124.8us] [1;36mtest/test_vector.py[0m[34m::[0m[1;34mtest_reset[0m (Vector XL API is unavailable)
+[1;32m      PASS[0m [   406.1us] [1;36mtest/test_vector.py[0m[34m::[0m[1;34mtest_popup_hw_cfg_mocked[0m
+[1;33m      SKIP[0m [   176.9us] [1;36mtest/test_vector.py[0m[34m::[0m[1;34mtest_popup_hw_cfg[0m (Vector XL API is unavailable)
+[1;32m      PASS[0m [   323.8us] [1;36mtest/test_vector.py[0m[34m::[0m[1;34mtest_get_application_config_mocked[0m
+[1;32m      PASS[0m [   966.4us] [1;36mtest/test_vector.py[0m[34m::[0m[1;34mtest_set_application_config_mocked[0m
+[1;33m      SKIP[0m [   133.8us] [1;36mtest/test_vector.py[0m[34m::[0m[1;34mtest_set_and_get_application_config[0m (Vector XL API is unavailable)
+[1;32m      PASS[0m [   1.398ms] [1;36mtest/test_vector.py[0m[34m::[0m[1;34mtest_set_timer_mocked[0m
+[1;33m      SKIP[0m [   159.9us] [1;36mtest/test_vector.py[0m[34m::[0m[1;34mtest_set_timer[0m (Vector XL API is unavailable)
+[1;32m      PASS[0m [   747.0us] [1;36mtest/test_vector.py[0m[34m::[0m[1;34mtest_called_without_testing_argument[0m
+[1;32m      PASS[0m [   366.1us] [1;36mtest/test_vector.py[0m[34m::[0m[1;34mtest_vector_error_pickle[0m
+[1;32m      PASS[0m [   347.7us] [1;36mtest/test_vector.py[0m[34m::[0m[1;34mtest_vector_subtype_error_from_generic[0m
+[1;32m      PASS[0m [   293.4us] [1;36mtest/test_vector.py[0m[34m::[0m[1;34mtest_iterate_channel_index[0m
+[1;32m      PASS[0m [   801.0us] [1;36mtest/test_vector.py[0m[34m::[0m[1;34mtest_get_channel_configs[0m
+[1;32m      PASS[0m [   1.004ms] [1;36mtest/test_vector.py[0m[34m::[0m[1;34mtest_detect_available_configs[0m
+[1;33m      SKIP[0m [   174.3us] [1;36mtest/test_vector.py[0m[34m::[0m[1;34mtest_winapi_availability[0m (Windows specific test)
+[1;32m      PASS[0m [   262.5us] [1;36mtest/test_vector.py[0m[34m::[0m[1;34mtest_vector_channel_config_attributes[0m
+[1;32m      PASS[0m [   317.5us] [1;36mtest/test_vector.py[0m[34m::[0m[1;34mtest_vector_bus_params_attributes[0m
+[1;32m      PASS[0m [   236.1us] [1;36mtest/test_vector.py[0m[34m::[0m[1;34mtest_vector_can_params_attributes[0m
+[1;32m      PASS[0m [   314.0us] [1;36mtest/test_vector.py[0m[34m::[0m[1;34mtest_vector_canfd_params_attributes[0m
+[1;32m      PASS[0m [   244.5ms] [1;36mtest/test_viewer.py[0m[34m::[0m[1;34mCanViewerTest::test_pack_unpack[0m
+[1;32m      PASS[0m [   259.0ms] [1;36mtest/test_viewer.py[0m[34m::[0m[1;34mCanViewerTest::test_parse_args[0m
+[1;32m      PASS[0m [   345.7ms] [1;36mtest/test_viewer.py[0m[34m::[0m[1;34mCanViewerTest::test_receive[0m
+[1;32m      PASS[0m [   381.3ms] [1;36mtest/test_viewer.py[0m[34m::[0m[1;34mCanViewerTest::test_send[0m
+[1;32m      PASS[0m [   1.974ms] [1;36mtest/zero_dlc_test.py[0m[34m::[0m[1;34mZeroDLCTest::test_recv_non_zero_dlc[0m
+[1;32m      PASS[0m [   1.149ms] [1;36mtest/zero_dlc_test.py[0m[34m::[0m[1;34mZeroDLCTest::test_recv_none[0m
+[1;32m      PASS[0m [   1.659ms] [1;36mtest/zero_dlc_test.py[0m[34m::[0m[1;34mZeroDLCTest::test_recv_zero_dlc[0m
+──────────
+[1;32m  Coverage[0m
+
+ [1m  [0m[1;2mName                                             [0m[1m  [0m [1m  [0m[1;2mStmts[0m[1m  [0m [1m  [0m[1;2mMiss[0m[1m  [0m [1m  [0m[1;2m   Cover[0m[1m  [0m
+ ─────────────────────────────────────────────────────────────────────────────────────
+   [2;33mcan/[0m[1;33m__init__.py[0m[33m                                  [0m        24     [31m   0[0m     100.000%
+   [2;33mcan/[0m[1;33m_entry_points.py[0m[33m                             [0m        18     [31m   4[0m      77.778%
+   [2;33mcan/[0m[1;33mbit_timing.py[0m[33m                                [0m       379     [31m  41[0m      89.182%
+   [2;33mcan/[0m[1;33mbridge.py[0m[33m                                    [0m        34     [31m   0[0m     100.000%
+   [2;33mcan/[0m[1;33mbroadcastmanager.py[0m[33m                          [0m       154     [31m  41[0m      73.377%
+   [2;33mcan/[0m[1;33mbus.py[0m[33m                                       [0m       142     [31m  14[0m      90.141%
+   [2;33mcan/[0m[1;33mcli.py[0m[33m                                       [0m       118     [31m  11[0m      90.678%
+   [2;33mcan/[0m[1;33mctypesutil.py[0m[33m                                [0m        39     [31m  22[0m      43.590%
+   [2;33mcan/[0m[1;33mexceptions.py[0m[33m                                [0m        19     [31m   1[0m      94.737%
+   [2;33mcan/[0m[1;33minterface.py[0m[33m                                 [0m        71     [31m   4[0m      94.366%
+   [2;33mcan/interfaces/[0m[1;33m__init__.py[0m[33m                       [0m         5     [31m   0[0m     100.000%
+   [2;33mcan/interfaces/[0m[1;33mcanalystii.py[0m[33m                     [0m        74     [31m  12[0m      83.784%
+   [2;33mcan/interfaces/[0m[1;33mcantact.py[0m[33m                        [0m        78     [31m   9[0m      88.462%
+   [2;33mcan/interfaces/etas/[0m[1;33m__init__.py[0m[33m                  [0m       171     [31m 166[0m       2.924%
+   [2;33mcan/interfaces/etas/[0m[1;33mboa.py[0m[33m                       [0m       260     [31m 255[0m       1.923%
+   [2;33mcan/interfaces/[0m[1;33mgs_usb.py[0m[33m                         [0m        76     [31m  72[0m       5.263%
+   [2;33mcan/interfaces/ics_neovi/[0m[1;33m__init__.py[0m[33m             [0m         2     [31m   0[0m     100.000%
+   [2;33mcan/interfaces/ics_neovi/[0m[1;33mneovi_bus.py[0m[33m            [0m       250     [31m 172[0m      31.200%
+   [2;33mcan/interfaces/[0m[1;33miscan.py[0m[33m                          [0m        80     [31m  49[0m      38.750%
+   [2;33mcan/interfaces/ixxat/[0m[1;33m__init__.py[0m[33m                 [0m         3     [31m   1[0m      66.667%
+   [2;33mcan/interfaces/ixxat/[0m[1;33mcanlib.py[0m[33m                   [0m        37     [31m  34[0m       8.108%
+   [2;33mcan/interfaces/ixxat/[0m[1;33mcanlib_vcinpl2.py[0m[33m           [0m       354     [31m 354[0m       0.000%
+   [2;33mcan/interfaces/ixxat/[0m[1;33mcanlib_vcinpl.py[0m[33m            [0m       359     [31m 348[0m       3.064%
+   [2;33mcan/interfaces/ixxat/[0m[1;33mconstants.py[0m[33m                [0m       160     [31m 160[0m       0.000%
+   [2;33mcan/interfaces/ixxat/[0m[1;33mexceptions.py[0m[33m               [0m        12     [31m  12[0m       0.000%
+   [2;33mcan/interfaces/ixxat/[0m[1;33mstructures.py[0m[33m               [0m        57     [31m  57[0m       0.000%
+   [2;33mcan/interfaces/kvaser/[0m[1;33m__init__.py[0m[33m                [0m         2     [31m   0[0m     100.000%
+   [2;33mcan/interfaces/kvaser/[0m[1;33mcanlib.py[0m[33m                  [0m       334     [31m 106[0m      68.263%
+   [2;33mcan/interfaces/kvaser/[0m[1;33mconstants.py[0m[33m               [0m       194     [31m   1[0m      99.485%
+   [2;33mcan/interfaces/kvaser/[0m[1;33mstructures.py[0m[33m              [0m        26     [31m   8[0m      69.231%
+   [2;33mcan/interfaces/neousys/[0m[1;33m__init__.py[0m[33m               [0m         2     [31m   0[0m     100.000%
+   [2;33mcan/interfaces/neousys/[0m[1;33mneousys.py[0m[33m                [0m        95     [31m  13[0m      86.316%
+   [2;33mcan/interfaces/[0m[1;33mnican.py[0m[33m                          [0m       139     [31m  83[0m      40.288%
+   [2;33mcan/interfaces/[0m[1;33mnixnet.py[0m[33m                         [0m       131     [31m  94[0m      28.244%
+   [2;33mcan/interfaces/pcan/[0m[1;33m__init__.py[0m[33m                  [0m         2     [31m   0[0m     100.000%
+   [2;33mcan/interfaces/pcan/[0m[1;33mbasic.py[0m[33m                     [0m       391     [31m 115[0m      70.588%
+   [2;33mcan/interfaces/pcan/[0m[1;33mpcan.py[0m[33m                      [0m       301     [31m  59[0m      80.399%
+   [2;33mcan/interfaces/[0m[1;33mrobotell.py[0m[33m                       [0m       223     [31m  27[0m      87.892%
+   [2;33mcan/interfaces/seeedstudio/[0m[1;33m__init__.py[0m[33m           [0m         2     [31m   0[0m     100.000%
+   [2;33mcan/interfaces/seeedstudio/[0m[1;33mseeedstudio.py[0m[33m        [0m       136     [31m 112[0m      17.647%
+   [2;33mcan/interfaces/serial/[0m[1;33m__init__.py[0m[33m                [0m         2     [31m   0[0m     100.000%
+   [2;33mcan/interfaces/serial/[0m[1;33mserial_can.py[0m[33m              [0m       101     [31m  19[0m      81.188%
+   [2;33mcan/interfaces/[0m[1;33mslcan.py[0m[33m                          [0m       224     [31m  39[0m      82.589%
+   [2;33mcan/interfaces/socketcan/[0m[1;33m__init__.py[0m[33m             [0m         2     [31m   0[0m     100.000%
+   [2;33mcan/interfaces/socketcan/[0m[1;33mconstants.py[0m[33m            [0m        51     [31m   0[0m     100.000%
+   [2;33mcan/interfaces/socketcan/[0m[1;33msocketcan.py[0m[33m            [0m       335     [31m 235[0m      29.851%
+   [2;33mcan/interfaces/socketcan/[0m[1;33mutils.py[0m[33m                [0m        47     [31m  15[0m      68.085%
+   [2;33mcan/interfaces/socketcand/[0m[1;33m__init__.py[0m[33m            [0m         2     [31m   0[0m     100.000%
+   [2;33mcan/interfaces/socketcand/[0m[1;33msocketcand.py[0m[33m          [0m       199     [31m 134[0m      32.663%
+   [2;33mcan/interfaces/systec/[0m[1;33m__init__.py[0m[33m                [0m         2     [31m   0[0m     100.000%
+   [2;33mcan/interfaces/systec/[0m[1;33mconstants.py[0m[33m               [0m       247     [31m   0[0m     100.000%
+   [2;33mcan/interfaces/systec/[0m[1;33mexceptions.py[0m[33m              [0m        28     [31m   8[0m      71.429%
+   [2;33mcan/interfaces/systec/[0m[1;33mstructures.py[0m[33m              [0m       183     [31m  38[0m      79.235%
+   [2;33mcan/interfaces/systec/[0m[1;33mucan.py[0m[33m                    [0m       351     [31m 204[0m      41.880%
+   [2;33mcan/interfaces/systec/[0m[1;33mucanbus.py[0m[33m                 [0m       123     [31m  30[0m      75.610%
+   [2;33mcan/interfaces/udp_multicast/[0m[1;33m__init__.py[0m[33m         [0m         2     [31m   0[0m     100.000%
+   [2;33mcan/interfaces/udp_multicast/[0m[1;33mbus.py[0m[33m              [0m       170     [31m  46[0m      72.941%
+   [2;33mcan/interfaces/udp_multicast/[0m[1;33mutils.py[0m[33m            [0m        23     [31m   5[0m      78.261%
+   [2;33mcan/interfaces/usb2can/[0m[1;33m__init__.py[0m[33m               [0m         3     [31m   0[0m     100.000%
+   [2;33mcan/interfaces/usb2can/[0m[1;33mserial_selector.py[0m[33m        [0m        28     [31m  21[0m      25.000%
+   [2;33mcan/interfaces/usb2can/[0m[1;33musb2canInterface.py[0m[33m       [0m        80     [31m  74[0m       7.500%
+   [2;33mcan/interfaces/usb2can/[0m[1;33musb2canabstractionlayer.py[0m       109     [31m  35[0m      67.890%
+   [2;33mcan/interfaces/vector/[0m[1;33m__init__.py[0m[33m                [0m         3     [31m   0[0m     100.000%
+   [2;33mcan/interfaces/vector/[0m[1;33mcanlib.py[0m[33m                  [0m       505     [31m 123[0m      75.644%
+   [2;33mcan/interfaces/vector/[0m[1;33mexceptions.py[0m[33m              [0m        16     [31m   0[0m     100.000%
+   [2;33mcan/interfaces/vector/[0m[1;33mxlclass.py[0m[33m                 [0m        56     [31m   0[0m     100.000%
+   [2;33mcan/interfaces/vector/[0m[1;33mxldefine.py[0m[33m                [0m       273     [31m   0[0m     100.000%
+   [2;33mcan/interfaces/vector/[0m[1;33mxldriver.py[0m[33m                [0m       158     [31m 148[0m       6.329%
+   [2;33mcan/interfaces/[0m[1;33mvirtual.py[0m[33m                        [0m        75     [31m   4[0m      94.667%
+   [2;33mcan/io/[0m[1;33m__init__.py[0m[33m                               [0m        11     [31m   0[0m     100.000%
+   [2;33mcan/io/[0m[1;33masc.py[0m[33m                                    [0m       226     [31m  10[0m      95.575%
+   [2;33mcan/io/[0m[1;33mblf.py[0m[33m                                    [0m       293     [31m  38[0m      87.031%
+   [2;33mcan/io/[0m[1;33mcanutils.py[0m[33m                               [0m        92     [31m   4[0m      95.652%
+   [2;33mcan/io/[0m[1;33mcsv.py[0m[33m                                    [0m        27     [31m   2[0m      92.593%
+   [2;33mcan/io/[0m[1;33mgeneric.py[0m[33m                                [0m        79     [31m   5[0m      93.671%
+   [2;33mcan/io/[0m[1;33mlogger.py[0m[33m                                 [0m       133     [31m  14[0m      89.474%
+   [2;33mcan/io/[0m[1;33mmf4.py[0m[33m                                    [0m       250     [31m  28[0m      88.800%
+   [2;33mcan/io/[0m[1;33mplayer.py[0m[33m                                 [0m        70     [31m   9[0m      87.143%
+   [2;33mcan/io/[0m[1;33mprinter.py[0m[33m                                [0m        20     [31m   3[0m      85.000%
+   [2;33mcan/io/[0m[1;33msqlite.py[0m[33m                                 [0m        85     [31m   1[0m      98.824%
+   [2;33mcan/io/[0m[1;33mtrc.py[0m[33m                                    [0m       269     [31m  28[0m      89.591%
+   [2;33mcan/[0m[1;33mlistener.py[0m[33m                                  [0m        60     [31m   5[0m      91.667%
+   [2;33mcan/[0m[1;33mlogconvert.py[0m[33m                                [0m        27     [31m  11[0m      59.259%
+   [2;33mcan/[0m[1;33mlogger.py[0m[33m                                    [0m        51     [31m   2[0m      96.078%
+   [2;33mcan/[0m[1;33mmessage.py[0m[33m                                   [0m       123     [31m  15[0m      87.805%
+   [2;33mcan/[0m[1;33mnotifier.py[0m[33m                                  [0m       139     [31m  27[0m      80.576%
+   [2;33mcan/[0m[1;33mplayer.py[0m[33m                                    [0m        43     [31m   4[0m      90.698%
+   [2;33mcan/[0m[1;33mthread_safe_bus.py[0m[33m                           [0m        57     [31m  16[0m      71.930%
+   [2;33mcan/[0m[1;33mtypechecking.py[0m[33m                              [0m        49     [31m   4[0m      91.837%
+   [2;33mcan/[0m[1;33mutil.py[0m[33m                                      [0m       177     [31m  20[0m      88.701%
+   [2;33mcan/[0m[1;33mviewer.py[0m[33m                                    [0m       243     [31m  12[0m      95.062%
+ ─────────────────────────────────────────────────────────────────────────────────────
+ [1m  [0m[1mTOTAL                                            [0m[1m  [0m [1m  [0m[1m10876[0m[1m  [0m [1m  [0m[1;31m3893[0m[1m  [0m [1m  [0m[1m 64.206%[0m[1m  [0m
+
+──────────
+   [1;31mSummary[0m [     1m 9s] [1m603[0m tests run: [1m490[0m [1;32mpassed[0m, [1m99[0m [1;33mskipped[0m, [1m14[0m [1;31mfailed[0m
+[1;31m      FAIL[0m [   1.190ms] [1;31mtest/back2back_test.py::BasicTestUdpMulticastBusIPv6::test_dlc_less_than_eight[0m can.exceptions.CanInitializationError: could [95mnot[0m connect to a multicast IP network
+[1;31m      FAIL[0m [   902.3us] [1;31mtest/back2back_test.py::BasicTestUdpMulticastBusIPv6::test_extended_message[0m can.exceptions.CanInitializationError: could [95mnot[0m connect to a multicast IP network
+[1;31m      FAIL[0m [   968.4us] [1;31mtest/back2back_test.py::BasicTestUdpMulticastBusIPv6::test_fd_message[0m can.exceptions.CanInitializationError: could [95mnot[0m connect to a multicast IP network
+[1;31m      FAIL[0m [   848.2us] [1;31mtest/back2back_test.py::BasicTestUdpMulticastBusIPv6::test_fd_message_with_brs[0m can.exceptions.CanInitializationError: could [95mnot[0m connect to a multicast IP network
+[1;31m      FAIL[0m [   1.331ms] [1;31mtest/back2back_test.py::BasicTestUdpMulticastBusIPv6::test_fileno[0m can.exceptions.CanInitializationError: could [95mnot[0m connect to a multicast IP network
+[1;31m      FAIL[0m [   1.366ms] [1;31mtest/back2back_test.py::BasicTestUdpMulticastBusIPv6::test_multiple_shutdown[0m can.exceptions.CanInitializationError: could [95mnot[0m connect to a multicast IP network
+[1;31m      FAIL[0m [   849.6us] [1;31mtest/back2back_test.py::BasicTestUdpMulticastBusIPv6::test_no_message[0m can.exceptions.CanInitializationError: could [95mnot[0m connect to a multicast IP network
+[1;31m      FAIL[0m [   1.022ms] [1;31mtest/back2back_test.py::BasicTestUdpMulticastBusIPv6::test_remote_message[0m can.exceptions.CanInitializationError: could [95mnot[0m connect to a multicast IP network
+[1;31m      FAIL[0m [   949.9us] [1;31mtest/back2back_test.py::BasicTestUdpMulticastBusIPv6::test_send_periodic_duration[0m can.exceptions.CanInitializationError: could [95mnot[0m connect to a multicast IP network
+[1;31m      FAIL[0m [   860.5us] [1;31mtest/back2back_test.py::BasicTestUdpMulticastBusIPv6::test_standard_message[0m can.exceptions.CanInitializationError: could [95mnot[0m connect to a multicast IP network
+[1;31m      FAIL[0m [   838.5us] [1;31mtest/back2back_test.py::BasicTestUdpMulticastBusIPv6::test_sub_second_timestamp_resolution[0m can.exceptions.CanInitializationError: could [95mnot[0m connect to a multicast IP network
+[1;31m      FAIL[0m [   876.5us] [1;31mtest/back2back_test.py::BasicTestUdpMulticastBusIPv6::test_timestamp[0m can.exceptions.CanInitializationError: could [95mnot[0m connect to a multicast IP network
+[1;31m      FAIL[0m [   836.7us] [1;31mtest/back2back_test.py::BasicTestUdpMulticastBusIPv6::test_timestamp_is_absolute[0m can.exceptions.CanInitializationError: could [95mnot[0m connect to a multicast IP network
+[1;31m      FAIL[0m [   970.4us] [1;31mtest/back2back_test.py::BasicTestUdpMulticastBusIPv6::test_unique_message_instances[0m can.exceptions.CanInitializationError: could [95mnot[0m connect to a multicast IP network

@@ -1,0 +1,681 @@
+# rbpo-pipeline build-run (rebuild) 2026-12-07T19:56:13Z
+# command: python -m pip install build==1.6.1 && python -m build --outdir dist .
+# SOURCE_DATE_EPOCH=1754983921
+Collecting build==1.6.1
+  Using cached build-1.6.1-py3-none-any.whl.metadata (5.6 kB)
+Collecting packaging>=24.0 (from build==1.6.1)
+  Using cached packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Collecting pyproject_hooks (from build==1.6.1)
+  Using cached pyproject_hooks-1.3.3-py3-none-any.whl.metadata (1.3 kB)
+Using cached build-1.6.1-py3-none-any.whl (31 kB)
+Using cached packaging-26.4-py3-none-any.whl (140 kB)
+Using cached pyproject_hooks-1.3.3-py3-none-any.whl (10 kB)
+Installing collected packages: pyproject_hooks, packaging, build
+
+Successfully installed build-1.6.1 packaging-26.4 pyproject_hooks-1.3.3
+* Creating isolated environment: venv+pip...
+* Installing packages in isolated environment:
+  - setuptools >= 77.0
+  - setuptools_scm>=8
+* Getting build dependencies for sdist...
+running egg_info
+creating python_can.egg-info
+writing python_can.egg-info/PKG-INFO
+writing dependency_links to python_can.egg-info/dependency_links.txt
+writing entry points to python_can.egg-info/entry_points.txt
+writing requirements to python_can.egg-info/requires.txt
+writing top-level names to python_can.egg-info/top_level.txt
+writing manifest file 'python_can.egg-info/SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+adding license file 'LICENSE.txt'
+writing manifest file 'python_can.egg-info/SOURCES.txt'
+* Installed build dependency versions:
+  - setuptools==84.2.1
+  - setuptools-scm==10.3.4
+* Building sdist...
+running sdist
+running egg_info
+writing python_can.egg-info/PKG-INFO
+writing dependency_links to python_can.egg-info/dependency_links.txt
+writing entry points to python_can.egg-info/entry_points.txt
+writing requirements to python_can.egg-info/requires.txt
+writing top-level names to python_can.egg-info/top_level.txt
+reading manifest template 'MANIFEST.in'
+adding license file 'LICENSE.txt'
+writing manifest file 'python_can.egg-info/SOURCES.txt'
+running check
+creating python_can-4.6.1
+creating python_can-4.6.1/can
+creating python_can-4.6.1/can/interfaces
+creating python_can-4.6.1/can/interfaces/etas
+creating python_can-4.6.1/can/interfaces/ics_neovi
+creating python_can-4.6.1/can/interfaces/ixxat
+creating python_can-4.6.1/can/interfaces/kvaser
+creating python_can-4.6.1/can/interfaces/neousys
+creating python_can-4.6.1/can/interfaces/pcan
+creating python_can-4.6.1/can/interfaces/seeedstudio
+creating python_can-4.6.1/can/interfaces/serial
+creating python_can-4.6.1/can/interfaces/socketcan
+creating python_can-4.6.1/can/interfaces/socketcand
+creating python_can-4.6.1/can/interfaces/systec
+creating python_can-4.6.1/can/interfaces/udp_multicast
+creating python_can-4.6.1/can/interfaces/usb2can
+creating python_can-4.6.1/can/interfaces/vector
+creating python_can-4.6.1/can/io
+creating python_can-4.6.1/doc
+creating python_can-4.6.1/doc/images
+creating python_can-4.6.1/doc/interfaces
+creating python_can-4.6.1/examples
+creating python_can-4.6.1/python_can.egg-info
+creating python_can-4.6.1/test
+creating python_can-4.6.1/test/data
+copying files to python_can-4.6.1...
+copying CHANGELOG.md -> python_can-4.6.1
+copying CONTRIBUTING.md -> python_can-4.6.1
+copying CONTRIBUTORS.txt -> python_can-4.6.1
+copying LICENSE.txt -> python_can-4.6.1
+copying MANIFEST.in -> python_can-4.6.1
+copying README.rst -> python_can-4.6.1
+copying pyproject.toml -> python_can-4.6.1
+copying tox.ini -> python_can-4.6.1
+copying can/__init__.py -> python_can-4.6.1/can
+copying can/_entry_points.py -> python_can-4.6.1/can
+copying can/bit_timing.py -> python_can-4.6.1/can
+copying can/bridge.py -> python_can-4.6.1/can
+copying can/broadcastmanager.py -> python_can-4.6.1/can
+copying can/bus.py -> python_can-4.6.1/can
+copying can/cli.py -> python_can-4.6.1/can
+copying can/ctypesutil.py -> python_can-4.6.1/can
+copying can/exceptions.py -> python_can-4.6.1/can
+copying can/interface.py -> python_can-4.6.1/can
+copying can/listener.py -> python_can-4.6.1/can
+copying can/logconvert.py -> python_can-4.6.1/can
+copying can/logger.py -> python_can-4.6.1/can
+copying can/message.py -> python_can-4.6.1/can
+copying can/notifier.py -> python_can-4.6.1/can
+copying can/player.py -> python_can-4.6.1/can
+copying can/py.typed -> python_can-4.6.1/can
+copying can/thread_safe_bus.py -> python_can-4.6.1/can
+copying can/typechecking.py -> python_can-4.6.1/can
+copying can/util.py -> python_can-4.6.1/can
+copying can/viewer.py -> python_can-4.6.1/can
+copying can/interfaces/__init__.py -> python_can-4.6.1/can/interfaces
+copying can/interfaces/canalystii.py -> python_can-4.6.1/can/interfaces
+copying can/interfaces/cantact.py -> python_can-4.6.1/can/interfaces
+copying can/interfaces/gs_usb.py -> python_can-4.6.1/can/interfaces
+copying can/interfaces/iscan.py -> python_can-4.6.1/can/interfaces
+copying can/interfaces/nican.py -> python_can-4.6.1/can/interfaces
+copying can/interfaces/nixnet.py -> python_can-4.6.1/can/interfaces
+copying can/interfaces/robotell.py -> python_can-4.6.1/can/interfaces
+copying can/interfaces/slcan.py -> python_can-4.6.1/can/interfaces
+copying can/interfaces/virtual.py -> python_can-4.6.1/can/interfaces
+copying can/interfaces/etas/__init__.py -> python_can-4.6.1/can/interfaces/etas
+copying can/interfaces/etas/boa.py -> python_can-4.6.1/can/interfaces/etas
+copying can/interfaces/ics_neovi/__init__.py -> python_can-4.6.1/can/interfaces/ics_neovi
+copying can/interfaces/ics_neovi/neovi_bus.py -> python_can-4.6.1/can/interfaces/ics_neovi
+copying can/interfaces/ixxat/__init__.py -> python_can-4.6.1/can/interfaces/ixxat
+copying can/interfaces/ixxat/canlib.py -> python_can-4.6.1/can/interfaces/ixxat
+copying can/interfaces/ixxat/canlib_vcinpl.py -> python_can-4.6.1/can/interfaces/ixxat
+copying can/interfaces/ixxat/canlib_vcinpl2.py -> python_can-4.6.1/can/interfaces/ixxat
+copying can/interfaces/ixxat/constants.py -> python_can-4.6.1/can/interfaces/ixxat
+copying can/interfaces/ixxat/exceptions.py -> python_can-4.6.1/can/interfaces/ixxat
+copying can/interfaces/ixxat/structures.py -> python_can-4.6.1/can/interfaces/ixxat
+copying can/interfaces/kvaser/__init__.py -> python_can-4.6.1/can/interfaces/kvaser
+copying can/interfaces/kvaser/canlib.py -> python_can-4.6.1/can/interfaces/kvaser
+copying can/interfaces/kvaser/constants.py -> python_can-4.6.1/can/interfaces/kvaser
+copying can/interfaces/kvaser/structures.py -> python_can-4.6.1/can/interfaces/kvaser
+copying can/interfaces/neousys/__init__.py -> python_can-4.6.1/can/interfaces/neousys
+copying can/interfaces/neousys/neousys.py -> python_can-4.6.1/can/interfaces/neousys
+copying can/interfaces/pcan/__init__.py -> python_can-4.6.1/can/interfaces/pcan
+copying can/interfaces/pcan/basic.py -> python_can-4.6.1/can/interfaces/pcan
+copying can/interfaces/pcan/pcan.py -> python_can-4.6.1/can/interfaces/pcan
+copying can/interfaces/seeedstudio/__init__.py -> python_can-4.6.1/can/interfaces/seeedstudio
+copying can/interfaces/seeedstudio/seeedstudio.py -> python_can-4.6.1/can/interfaces/seeedstudio
+copying can/interfaces/serial/__init__.py -> python_can-4.6.1/can/interfaces/serial
+copying can/interfaces/serial/serial_can.py -> python_can-4.6.1/can/interfaces/serial
+copying can/interfaces/socketcan/__init__.py -> python_can-4.6.1/can/interfaces/socketcan
+copying can/interfaces/socketcan/constants.py -> python_can-4.6.1/can/interfaces/socketcan
+copying can/interfaces/socketcan/socketcan.py -> python_can-4.6.1/can/interfaces/socketcan
+copying can/interfaces/socketcan/utils.py -> python_can-4.6.1/can/interfaces/socketcan
+copying can/interfaces/socketcand/__init__.py -> python_can-4.6.1/can/interfaces/socketcand
+copying can/interfaces/socketcand/socketcand.py -> python_can-4.6.1/can/interfaces/socketcand
+copying can/interfaces/systec/__init__.py -> python_can-4.6.1/can/interfaces/systec
+copying can/interfaces/systec/constants.py -> python_can-4.6.1/can/interfaces/systec
+copying can/interfaces/systec/exceptions.py -> python_can-4.6.1/can/interfaces/systec
+copying can/interfaces/systec/structures.py -> python_can-4.6.1/can/interfaces/systec
+copying can/interfaces/systec/ucan.py -> python_can-4.6.1/can/interfaces/systec
+copying can/interfaces/systec/ucanbus.py -> python_can-4.6.1/can/interfaces/systec
+copying can/interfaces/udp_multicast/__init__.py -> python_can-4.6.1/can/interfaces/udp_multicast
+copying can/interfaces/udp_multicast/bus.py -> python_can-4.6.1/can/interfaces/udp_multicast
+copying can/interfaces/udp_multicast/utils.py -> python_can-4.6.1/can/interfaces/udp_multicast
+copying can/interfaces/usb2can/__init__.py -> python_can-4.6.1/can/interfaces/usb2can
+copying can/interfaces/usb2can/serial_selector.py -> python_can-4.6.1/can/interfaces/usb2can
+copying can/interfaces/usb2can/usb2canInterface.py -> python_can-4.6.1/can/interfaces/usb2can
+copying can/interfaces/usb2can/usb2canabstractionlayer.py -> python_can-4.6.1/can/interfaces/usb2can
+copying can/interfaces/vector/__init__.py -> python_can-4.6.1/can/interfaces/vector
+copying can/interfaces/vector/canlib.py -> python_can-4.6.1/can/interfaces/vector
+copying can/interfaces/vector/exceptions.py -> python_can-4.6.1/can/interfaces/vector
+copying can/interfaces/vector/xlclass.py -> python_can-4.6.1/can/interfaces/vector
+copying can/interfaces/vector/xldefine.py -> python_can-4.6.1/can/interfaces/vector
+copying can/interfaces/vector/xldriver.py -> python_can-4.6.1/can/interfaces/vector
+copying can/io/__init__.py -> python_can-4.6.1/can/io
+copying can/io/asc.py -> python_can-4.6.1/can/io
+copying can/io/blf.py -> python_can-4.6.1/can/io
+copying can/io/canutils.py -> python_can-4.6.1/can/io
+copying can/io/csv.py -> python_can-4.6.1/can/io
+copying can/io/generic.py -> python_can-4.6.1/can/io
+copying can/io/logger.py -> python_can-4.6.1/can/io
+copying can/io/mf4.py -> python_can-4.6.1/can/io
+copying can/io/player.py -> python_can-4.6.1/can/io
+copying can/io/printer.py -> python_can-4.6.1/can/io
+copying can/io/sqlite.py -> python_can-4.6.1/can/io
+copying can/io/trc.py -> python_can-4.6.1/can/io
+copying doc/api.rst -> python_can-4.6.1/doc
+copying doc/asyncio.rst -> python_can-4.6.1/doc
+copying doc/bcm.rst -> python_can-4.6.1/doc
+copying doc/bit_timing.rst -> python_can-4.6.1/doc
+copying doc/bus.rst -> python_can-4.6.1/doc
+copying doc/conf.py -> python_can-4.6.1/doc
+copying doc/configuration.rst -> python_can-4.6.1/doc
+copying doc/development.rst -> python_can-4.6.1/doc
+copying doc/errors.rst -> python_can-4.6.1/doc
+copying doc/file_io.rst -> python_can-4.6.1/doc
+copying doc/history.rst -> python_can-4.6.1/doc
+copying doc/index.rst -> python_can-4.6.1/doc
+copying doc/installation.rst -> python_can-4.6.1/doc
+copying doc/interfaces.rst -> python_can-4.6.1/doc
+copying doc/internal-api.rst -> python_can-4.6.1/doc
+copying doc/message.rst -> python_can-4.6.1/doc
+copying doc/notifier.rst -> python_can-4.6.1/doc
+copying doc/other-tools.rst -> python_can-4.6.1/doc
+copying doc/plugin-interface.rst -> python_can-4.6.1/doc
+copying doc/pycanlib.pml -> python_can-4.6.1/doc
+copying doc/scripts.rst -> python_can-4.6.1/doc
+copying doc/utils.rst -> python_can-4.6.1/doc
+copying doc/virtual-interfaces.rst -> python_can-4.6.1/doc
+copying doc/images/bit_timing_dark.svg -> python_can-4.6.1/doc/images
+copying doc/images/bit_timing_light.svg -> python_can-4.6.1/doc/images
+copying doc/images/viewer.png -> python_can-4.6.1/doc/images
+copying doc/images/viewer_changed_bytes_highlighting.png -> python_can-4.6.1/doc/images
+copying doc/images/wireshark.png -> python_can-4.6.1/doc/images
+copying doc/interfaces/canalystii.rst -> python_can-4.6.1/doc/interfaces
+copying doc/interfaces/cantact.rst -> python_can-4.6.1/doc/interfaces
+copying doc/interfaces/etas.rst -> python_can-4.6.1/doc/interfaces
+copying doc/interfaces/gs_usb.rst -> python_can-4.6.1/doc/interfaces
+copying doc/interfaces/iscan.rst -> python_can-4.6.1/doc/interfaces
+copying doc/interfaces/ixxat.rst -> python_can-4.6.1/doc/interfaces
+copying doc/interfaces/kvaser.rst -> python_can-4.6.1/doc/interfaces
+copying doc/interfaces/neousys.rst -> python_can-4.6.1/doc/interfaces
+copying doc/interfaces/neovi.rst -> python_can-4.6.1/doc/interfaces
+copying doc/interfaces/nican.rst -> python_can-4.6.1/doc/interfaces
+copying doc/interfaces/nixnet.rst -> python_can-4.6.1/doc/interfaces
+copying doc/interfaces/pcan.rst -> python_can-4.6.1/doc/interfaces
+copying doc/interfaces/robotell.rst -> python_can-4.6.1/doc/interfaces
+copying doc/interfaces/seeedstudio.rst -> python_can-4.6.1/doc/interfaces
+copying doc/interfaces/serial.rst -> python_can-4.6.1/doc/interfaces
+copying doc/interfaces/slcan.rst -> python_can-4.6.1/doc/interfaces
+copying doc/interfaces/socketcan.rst -> python_can-4.6.1/doc/interfaces
+copying doc/interfaces/socketcand.rst -> python_can-4.6.1/doc/interfaces
+copying doc/interfaces/systec.rst -> python_can-4.6.1/doc/interfaces
+copying doc/interfaces/udp_multicast.rst -> python_can-4.6.1/doc/interfaces
+copying doc/interfaces/usb2can.rst -> python_can-4.6.1/doc/interfaces
+copying doc/interfaces/vector.rst -> python_can-4.6.1/doc/interfaces
+copying doc/interfaces/virtual.rst -> python_can-4.6.1/doc/interfaces
+copying examples/asyncio_demo.py -> python_can-4.6.1/examples
+copying examples/crc.py -> python_can-4.6.1/examples
+copying examples/cyclic.py -> python_can-4.6.1/examples
+copying examples/cyclic_checksum.py -> python_can-4.6.1/examples
+copying examples/cyclic_multiple.py -> python_can-4.6.1/examples
+copying examples/print_notifier.py -> python_can-4.6.1/examples
+copying examples/receive_all.py -> python_can-4.6.1/examples
+copying examples/send_multiple.py -> python_can-4.6.1/examples
+copying examples/send_one.py -> python_can-4.6.1/examples
+copying examples/serial_com.py -> python_can-4.6.1/examples
+copying examples/simple_log_converter.py -> python_can-4.6.1/examples
+copying examples/vcan_filtered.py -> python_can-4.6.1/examples
+copying python_can.egg-info/PKG-INFO -> python_can-4.6.1/python_can.egg-info
+copying python_can.egg-info/SOURCES.txt -> python_can-4.6.1/python_can.egg-info
+copying python_can.egg-info/dependency_links.txt -> python_can-4.6.1/python_can.egg-info
+copying python_can.egg-info/entry_points.txt -> python_can-4.6.1/python_can.egg-info
+copying python_can.egg-info/requires.txt -> python_can-4.6.1/python_can.egg-info
+copying python_can.egg-info/scm_file_list.json -> python_can-4.6.1/python_can.egg-info
+copying python_can.egg-info/scm_version.json -> python_can-4.6.1/python_can.egg-info
+copying python_can.egg-info/top_level.txt -> python_can-4.6.1/python_can.egg-info
+copying test/__init__.py -> python_can-4.6.1/test
+copying test/back2back_test.py -> python_can-4.6.1/test
+copying test/config.py -> python_can-4.6.1/test
+copying test/contextmanager_test.py -> python_can-4.6.1/test
+copying test/listener_test.py -> python_can-4.6.1/test
+copying test/logformats_test.py -> python_can-4.6.1/test
+copying test/message_helper.py -> python_can-4.6.1/test
+copying test/network_test.py -> python_can-4.6.1/test
+copying test/notifier_test.py -> python_can-4.6.1/test
+copying test/open_vcan.sh -> python_can-4.6.1/test
+copying test/serial_test.py -> python_can-4.6.1/test
+copying test/simplecyclic_test.py -> python_can-4.6.1/test
+copying test/test_bit_timing.py -> python_can-4.6.1/test
+copying test/test_bridge.py -> python_can-4.6.1/test
+copying test/test_bus.py -> python_can-4.6.1/test
+copying test/test_cantact.py -> python_can-4.6.1/test
+copying test/test_cli.py -> python_can-4.6.1/test
+copying test/test_cyclic_socketcan.py -> python_can-4.6.1/test
+copying test/test_detect_available_configs.py -> python_can-4.6.1/test
+copying test/test_interface.py -> python_can-4.6.1/test
+copying test/test_interface_canalystii.py -> python_can-4.6.1/test
+copying test/test_interface_ixxat.py -> python_can-4.6.1/test
+copying test/test_interface_ixxat_fd.py -> python_can-4.6.1/test
+copying test/test_interface_virtual.py -> python_can-4.6.1/test
+copying test/test_kvaser.py -> python_can-4.6.1/test
+copying test/test_load_config.py -> python_can-4.6.1/test
+copying test/test_load_file_config.py -> python_can-4.6.1/test
+copying test/test_logger.py -> python_can-4.6.1/test
+copying test/test_message_class.py -> python_can-4.6.1/test
+copying test/test_message_filtering.py -> python_can-4.6.1/test
+copying test/test_message_sync.py -> python_can-4.6.1/test
+copying test/test_neousys.py -> python_can-4.6.1/test
+copying test/test_neovi.py -> python_can-4.6.1/test
+copying test/test_pcan.py -> python_can-4.6.1/test
+copying test/test_player.py -> python_can-4.6.1/test
+copying test/test_robotell.py -> python_can-4.6.1/test
+copying test/test_rotating_loggers.py -> python_can-4.6.1/test
+copying test/test_scripts.py -> python_can-4.6.1/test
+copying test/test_slcan.py -> python_can-4.6.1/test
+copying test/test_socketcan.py -> python_can-4.6.1/test
+copying test/test_socketcan_helpers.py -> python_can-4.6.1/test
+copying test/test_socketcan_loopback.py -> python_can-4.6.1/test
+copying test/test_socketcand.py -> python_can-4.6.1/test
+copying test/test_systec.py -> python_can-4.6.1/test
+copying test/test_util.py -> python_can-4.6.1/test
+copying test/test_vector.py -> python_can-4.6.1/test
+copying test/test_viewer.py -> python_can-4.6.1/test
+copying test/zero_dlc_test.py -> python_can-4.6.1/test
+copying test/data/__init__.py -> python_can-4.6.1/test/data
+copying test/data/example_data.py -> python_can-4.6.1/test/data
+copying test/data/ip_link_list.json -> python_can-4.6.1/test/data
+copying test/data/issue_1256.asc -> python_can-4.6.1/test/data
+copying test/data/issue_1299.asc -> python_can-4.6.1/test/data
+copying test/data/issue_1905.blf -> python_can-4.6.1/test/data
+copying test/data/logfile.asc -> python_can-4.6.1/test/data
+copying test/data/logfile_errorframes.asc -> python_can-4.6.1/test/data
+copying test/data/single_frame.asc -> python_can-4.6.1/test/data
+copying test/data/single_frame_us_locale.asc -> python_can-4.6.1/test/data
+copying test/data/test_CanErrorFrameExt.blf -> python_can-4.6.1/test/data
+copying test/data/test_CanErrorFrames.asc -> python_can-4.6.1/test/data
+copying test/data/test_CanFdMessage.asc -> python_can-4.6.1/test/data
+copying test/data/test_CanFdMessage.blf -> python_can-4.6.1/test/data
+copying test/data/test_CanFdMessage64.asc -> python_can-4.6.1/test/data
+copying test/data/test_CanFdMessage64.blf -> python_can-4.6.1/test/data
+copying test/data/test_CanFdRemoteMessage.asc -> python_can-4.6.1/test/data
+copying test/data/test_CanMessage.asc -> python_can-4.6.1/test/data
+copying test/data/test_CanMessage.asc.gz -> python_can-4.6.1/test/data
+copying test/data/test_CanMessage.blf -> python_can-4.6.1/test/data
+copying test/data/test_CanMessage.trc -> python_can-4.6.1/test/data
+copying test/data/test_CanMessage2.blf -> python_can-4.6.1/test/data
+copying test/data/test_CanMessage_V1_0_BUS1.trc -> python_can-4.6.1/test/data
+copying test/data/test_CanMessage_V1_1.trc -> python_can-4.6.1/test/data
+copying test/data/test_CanMessage_V1_3.trc -> python_can-4.6.1/test/data
+copying test/data/test_CanMessage_V2_0_BUS1.trc -> python_can-4.6.1/test/data
+copying test/data/test_CanMessage_V2_1.trc -> python_can-4.6.1/test/data
+copying test/data/test_CanRemoteMessage.asc -> python_can-4.6.1/test/data
+Writing python_can-4.6.1/setup.cfg
+Creating tar archive
+removing 'python_can-4.6.1' (and everything under it)
+* Building wheel from sdist
+* Creating isolated environment: venv+pip...
+* Installing packages in isolated environment:
+  - setuptools >= 77.0
+  - setuptools_scm>=8
+* Getting build dependencies for wheel...
+running egg_info
+writing python_can.egg-info/PKG-INFO
+writing dependency_links to python_can.egg-info/dependency_links.txt
+writing entry points to python_can.egg-info/entry_points.txt
+writing requirements to python_can.egg-info/requires.txt
+writing top-level names to python_can.egg-info/top_level.txt
+reading manifest template 'MANIFEST.in'
+adding license file 'LICENSE.txt'
+writing manifest file 'python_can.egg-info/SOURCES.txt'
+* Installed build dependency versions:
+  - setuptools==84.2.1
+  - setuptools-scm==10.3.4
+* Building wheel...
+running bdist_wheel
+running build
+running build_py
+creating build/lib/can
+copying can/cli.py -> build/lib/can
+copying can/_entry_points.py -> build/lib/can
+copying can/ctypesutil.py -> build/lib/can
+copying can/notifier.py -> build/lib/can
+copying can/message.py -> build/lib/can
+copying can/broadcastmanager.py -> build/lib/can
+copying can/__init__.py -> build/lib/can
+copying can/bit_timing.py -> build/lib/can
+copying can/bus.py -> build/lib/can
+copying can/logconvert.py -> build/lib/can
+copying can/interface.py -> build/lib/can
+copying can/util.py -> build/lib/can
+copying can/exceptions.py -> build/lib/can
+copying can/listener.py -> build/lib/can
+copying can/thread_safe_bus.py -> build/lib/can
+copying can/bridge.py -> build/lib/can
+copying can/viewer.py -> build/lib/can
+copying can/player.py -> build/lib/can
+copying can/logger.py -> build/lib/can
+copying can/typechecking.py -> build/lib/can
+creating build/lib/can/interfaces
+copying can/interfaces/iscan.py -> build/lib/can/interfaces
+copying can/interfaces/slcan.py -> build/lib/can/interfaces
+copying can/interfaces/gs_usb.py -> build/lib/can/interfaces
+copying can/interfaces/__init__.py -> build/lib/can/interfaces
+copying can/interfaces/canalystii.py -> build/lib/can/interfaces
+copying can/interfaces/cantact.py -> build/lib/can/interfaces
+copying can/interfaces/virtual.py -> build/lib/can/interfaces
+copying can/interfaces/nican.py -> build/lib/can/interfaces
+copying can/interfaces/robotell.py -> build/lib/can/interfaces
+copying can/interfaces/nixnet.py -> build/lib/can/interfaces
+creating build/lib/can/io
+copying can/io/canutils.py -> build/lib/can/io
+copying can/io/asc.py -> build/lib/can/io
+copying can/io/printer.py -> build/lib/can/io
+copying can/io/__init__.py -> build/lib/can/io
+copying can/io/csv.py -> build/lib/can/io
+copying can/io/mf4.py -> build/lib/can/io
+copying can/io/blf.py -> build/lib/can/io
+copying can/io/generic.py -> build/lib/can/io
+copying can/io/player.py -> build/lib/can/io
+copying can/io/sqlite.py -> build/lib/can/io
+copying can/io/logger.py -> build/lib/can/io
+copying can/io/trc.py -> build/lib/can/io
+creating build/lib/can/interfaces/socketcand
+copying can/interfaces/socketcand/socketcand.py -> build/lib/can/interfaces/socketcand
+copying can/interfaces/socketcand/__init__.py -> build/lib/can/interfaces/socketcand
+creating build/lib/can/interfaces/neousys
+copying can/interfaces/neousys/neousys.py -> build/lib/can/interfaces/neousys
+copying can/interfaces/neousys/__init__.py -> build/lib/can/interfaces/neousys
+creating build/lib/can/interfaces/kvaser
+copying can/interfaces/kvaser/canlib.py -> build/lib/can/interfaces/kvaser
+copying can/interfaces/kvaser/__init__.py -> build/lib/can/interfaces/kvaser
+copying can/interfaces/kvaser/constants.py -> build/lib/can/interfaces/kvaser
+copying can/interfaces/kvaser/structures.py -> build/lib/can/interfaces/kvaser
+creating build/lib/can/interfaces/udp_multicast
+copying can/interfaces/udp_multicast/__init__.py -> build/lib/can/interfaces/udp_multicast
+copying can/interfaces/udp_multicast/bus.py -> build/lib/can/interfaces/udp_multicast
+copying can/interfaces/udp_multicast/utils.py -> build/lib/can/interfaces/udp_multicast
+creating build/lib/can/interfaces/usb2can
+copying can/interfaces/usb2can/usb2canabstractionlayer.py -> build/lib/can/interfaces/usb2can
+copying can/interfaces/usb2can/__init__.py -> build/lib/can/interfaces/usb2can
+copying can/interfaces/usb2can/usb2canInterface.py -> build/lib/can/interfaces/usb2can
+copying can/interfaces/usb2can/serial_selector.py -> build/lib/can/interfaces/usb2can
+creating build/lib/can/interfaces/etas
+copying can/interfaces/etas/__init__.py -> build/lib/can/interfaces/etas
+copying can/interfaces/etas/boa.py -> build/lib/can/interfaces/etas
+creating build/lib/can/interfaces/seeedstudio
+copying can/interfaces/seeedstudio/seeedstudio.py -> build/lib/can/interfaces/seeedstudio
+copying can/interfaces/seeedstudio/__init__.py -> build/lib/can/interfaces/seeedstudio
+creating build/lib/can/interfaces/vector
+copying can/interfaces/vector/canlib.py -> build/lib/can/interfaces/vector
+copying can/interfaces/vector/xlclass.py -> build/lib/can/interfaces/vector
+copying can/interfaces/vector/xldefine.py -> build/lib/can/interfaces/vector
+copying can/interfaces/vector/xldriver.py -> build/lib/can/interfaces/vector
+copying can/interfaces/vector/__init__.py -> build/lib/can/interfaces/vector
+copying can/interfaces/vector/exceptions.py -> build/lib/can/interfaces/vector
+creating build/lib/can/interfaces/socketcan
+copying can/interfaces/socketcan/__init__.py -> build/lib/can/interfaces/socketcan
+copying can/interfaces/socketcan/socketcan.py -> build/lib/can/interfaces/socketcan
+copying can/interfaces/socketcan/constants.py -> build/lib/can/interfaces/socketcan
+copying can/interfaces/socketcan/utils.py -> build/lib/can/interfaces/socketcan
+creating build/lib/can/interfaces/ixxat
+copying can/interfaces/ixxat/canlib.py -> build/lib/can/interfaces/ixxat
+copying can/interfaces/ixxat/__init__.py -> build/lib/can/interfaces/ixxat
+copying can/interfaces/ixxat/canlib_vcinpl2.py -> build/lib/can/interfaces/ixxat
+copying can/interfaces/ixxat/constants.py -> build/lib/can/interfaces/ixxat
+copying can/interfaces/ixxat/exceptions.py -> build/lib/can/interfaces/ixxat
+copying can/interfaces/ixxat/structures.py -> build/lib/can/interfaces/ixxat
+copying can/interfaces/ixxat/canlib_vcinpl.py -> build/lib/can/interfaces/ixxat
+creating build/lib/can/interfaces/ics_neovi
+copying can/interfaces/ics_neovi/__init__.py -> build/lib/can/interfaces/ics_neovi
+copying can/interfaces/ics_neovi/neovi_bus.py -> build/lib/can/interfaces/ics_neovi
+creating build/lib/can/interfaces/systec
+copying can/interfaces/systec/ucan.py -> build/lib/can/interfaces/systec
+copying can/interfaces/systec/ucanbus.py -> build/lib/can/interfaces/systec
+copying can/interfaces/systec/__init__.py -> build/lib/can/interfaces/systec
+copying can/interfaces/systec/constants.py -> build/lib/can/interfaces/systec
+copying can/interfaces/systec/exceptions.py -> build/lib/can/interfaces/systec
+copying can/interfaces/systec/structures.py -> build/lib/can/interfaces/systec
+creating build/lib/can/interfaces/pcan
+copying can/interfaces/pcan/__init__.py -> build/lib/can/interfaces/pcan
+copying can/interfaces/pcan/basic.py -> build/lib/can/interfaces/pcan
+copying can/interfaces/pcan/pcan.py -> build/lib/can/interfaces/pcan
+creating build/lib/can/interfaces/serial
+copying can/interfaces/serial/serial_can.py -> build/lib/can/interfaces/serial
+copying can/interfaces/serial/__init__.py -> build/lib/can/interfaces/serial
+running egg_info
+writing python_can.egg-info/PKG-INFO
+writing dependency_links to python_can.egg-info/dependency_links.txt
+writing entry points to python_can.egg-info/entry_points.txt
+writing requirements to python_can.egg-info/requires.txt
+writing top-level names to python_can.egg-info/top_level.txt
+reading manifest template 'MANIFEST.in'
+adding license file 'LICENSE.txt'
+writing manifest file 'python_can.egg-info/SOURCES.txt'
+copying can/py.typed -> build/lib/can
+installing to build/bdist.linux-x86_64/wheel
+running install
+running install_lib
+creating build/bdist.linux-x86_64/wheel
+creating build/bdist.linux-x86_64/wheel/can
+copying build/lib/can/cli.py -> build/bdist.linux-x86_64/wheel/./can
+copying build/lib/can/_entry_points.py -> build/bdist.linux-x86_64/wheel/./can
+copying build/lib/can/ctypesutil.py -> build/bdist.linux-x86_64/wheel/./can
+copying build/lib/can/notifier.py -> build/bdist.linux-x86_64/wheel/./can
+copying build/lib/can/message.py -> build/bdist.linux-x86_64/wheel/./can
+copying build/lib/can/broadcastmanager.py -> build/bdist.linux-x86_64/wheel/./can
+copying build/lib/can/__init__.py -> build/bdist.linux-x86_64/wheel/./can
+copying build/lib/can/bit_timing.py -> build/bdist.linux-x86_64/wheel/./can
+copying build/lib/can/bus.py -> build/bdist.linux-x86_64/wheel/./can
+creating build/bdist.linux-x86_64/wheel/can/interfaces
+creating build/bdist.linux-x86_64/wheel/can/interfaces/socketcand
+copying build/lib/can/interfaces/socketcand/socketcand.py -> build/bdist.linux-x86_64/wheel/./can/interfaces/socketcand
+copying build/lib/can/interfaces/socketcand/__init__.py -> build/bdist.linux-x86_64/wheel/./can/interfaces/socketcand
+creating build/bdist.linux-x86_64/wheel/can/interfaces/neousys
+copying build/lib/can/interfaces/neousys/neousys.py -> build/bdist.linux-x86_64/wheel/./can/interfaces/neousys
+copying build/lib/can/interfaces/neousys/__init__.py -> build/bdist.linux-x86_64/wheel/./can/interfaces/neousys
+copying build/lib/can/interfaces/iscan.py -> build/bdist.linux-x86_64/wheel/./can/interfaces
+creating build/bdist.linux-x86_64/wheel/can/interfaces/kvaser
+copying build/lib/can/interfaces/kvaser/canlib.py -> build/bdist.linux-x86_64/wheel/./can/interfaces/kvaser
+copying build/lib/can/interfaces/kvaser/__init__.py -> build/bdist.linux-x86_64/wheel/./can/interfaces/kvaser
+copying build/lib/can/interfaces/kvaser/constants.py -> build/bdist.linux-x86_64/wheel/./can/interfaces/kvaser
+copying build/lib/can/interfaces/kvaser/structures.py -> build/bdist.linux-x86_64/wheel/./can/interfaces/kvaser
+copying build/lib/can/interfaces/slcan.py -> build/bdist.linux-x86_64/wheel/./can/interfaces
+copying build/lib/can/interfaces/gs_usb.py -> build/bdist.linux-x86_64/wheel/./can/interfaces
+creating build/bdist.linux-x86_64/wheel/can/interfaces/udp_multicast
+copying build/lib/can/interfaces/udp_multicast/__init__.py -> build/bdist.linux-x86_64/wheel/./can/interfaces/udp_multicast
+copying build/lib/can/interfaces/udp_multicast/bus.py -> build/bdist.linux-x86_64/wheel/./can/interfaces/udp_multicast
+copying build/lib/can/interfaces/udp_multicast/utils.py -> build/bdist.linux-x86_64/wheel/./can/interfaces/udp_multicast
+creating build/bdist.linux-x86_64/wheel/can/interfaces/usb2can
+copying build/lib/can/interfaces/usb2can/usb2canabstractionlayer.py -> build/bdist.linux-x86_64/wheel/./can/interfaces/usb2can
+copying build/lib/can/interfaces/usb2can/__init__.py -> build/bdist.linux-x86_64/wheel/./can/interfaces/usb2can
+copying build/lib/can/interfaces/usb2can/usb2canInterface.py -> build/bdist.linux-x86_64/wheel/./can/interfaces/usb2can
+copying build/lib/can/interfaces/usb2can/serial_selector.py -> build/bdist.linux-x86_64/wheel/./can/interfaces/usb2can
+copying build/lib/can/interfaces/__init__.py -> build/bdist.linux-x86_64/wheel/./can/interfaces
+copying build/lib/can/interfaces/canalystii.py -> build/bdist.linux-x86_64/wheel/./can/interfaces
+creating build/bdist.linux-x86_64/wheel/can/interfaces/etas
+copying build/lib/can/interfaces/etas/__init__.py -> build/bdist.linux-x86_64/wheel/./can/interfaces/etas
+copying build/lib/can/interfaces/etas/boa.py -> build/bdist.linux-x86_64/wheel/./can/interfaces/etas
+creating build/bdist.linux-x86_64/wheel/can/interfaces/seeedstudio
+copying build/lib/can/interfaces/seeedstudio/seeedstudio.py -> build/bdist.linux-x86_64/wheel/./can/interfaces/seeedstudio
+copying build/lib/can/interfaces/seeedstudio/__init__.py -> build/bdist.linux-x86_64/wheel/./can/interfaces/seeedstudio
+copying build/lib/can/interfaces/cantact.py -> build/bdist.linux-x86_64/wheel/./can/interfaces
+copying build/lib/can/interfaces/virtual.py -> build/bdist.linux-x86_64/wheel/./can/interfaces
+copying build/lib/can/interfaces/nican.py -> build/bdist.linux-x86_64/wheel/./can/interfaces
+creating build/bdist.linux-x86_64/wheel/can/interfaces/vector
+copying build/lib/can/interfaces/vector/canlib.py -> build/bdist.linux-x86_64/wheel/./can/interfaces/vector
+copying build/lib/can/interfaces/vector/xlclass.py -> build/bdist.linux-x86_64/wheel/./can/interfaces/vector
+copying build/lib/can/interfaces/vector/xldefine.py -> build/bdist.linux-x86_64/wheel/./can/interfaces/vector
+copying build/lib/can/interfaces/vector/xldriver.py -> build/bdist.linux-x86_64/wheel/./can/interfaces/vector
+copying build/lib/can/interfaces/vector/__init__.py -> build/bdist.linux-x86_64/wheel/./can/interfaces/vector
+copying build/lib/can/interfaces/vector/exceptions.py -> build/bdist.linux-x86_64/wheel/./can/interfaces/vector
+creating build/bdist.linux-x86_64/wheel/can/interfaces/socketcan
+copying build/lib/can/interfaces/socketcan/__init__.py -> build/bdist.linux-x86_64/wheel/./can/interfaces/socketcan
+copying build/lib/can/interfaces/socketcan/socketcan.py -> build/bdist.linux-x86_64/wheel/./can/interfaces/socketcan
+copying build/lib/can/interfaces/socketcan/constants.py -> build/bdist.linux-x86_64/wheel/./can/interfaces/socketcan
+copying build/lib/can/interfaces/socketcan/utils.py -> build/bdist.linux-x86_64/wheel/./can/interfaces/socketcan
+copying build/lib/can/interfaces/robotell.py -> build/bdist.linux-x86_64/wheel/./can/interfaces
+copying build/lib/can/interfaces/nixnet.py -> build/bdist.linux-x86_64/wheel/./can/interfaces
+creating build/bdist.linux-x86_64/wheel/can/interfaces/ixxat
+copying build/lib/can/interfaces/ixxat/canlib.py -> build/bdist.linux-x86_64/wheel/./can/interfaces/ixxat
+copying build/lib/can/interfaces/ixxat/__init__.py -> build/bdist.linux-x86_64/wheel/./can/interfaces/ixxat
+copying build/lib/can/interfaces/ixxat/canlib_vcinpl2.py -> build/bdist.linux-x86_64/wheel/./can/interfaces/ixxat
+copying build/lib/can/interfaces/ixxat/constants.py -> build/bdist.linux-x86_64/wheel/./can/interfaces/ixxat
+copying build/lib/can/interfaces/ixxat/exceptions.py -> build/bdist.linux-x86_64/wheel/./can/interfaces/ixxat
+copying build/lib/can/interfaces/ixxat/structures.py -> build/bdist.linux-x86_64/wheel/./can/interfaces/ixxat
+copying build/lib/can/interfaces/ixxat/canlib_vcinpl.py -> build/bdist.linux-x86_64/wheel/./can/interfaces/ixxat
+creating build/bdist.linux-x86_64/wheel/can/interfaces/ics_neovi
+copying build/lib/can/interfaces/ics_neovi/__init__.py -> build/bdist.linux-x86_64/wheel/./can/interfaces/ics_neovi
+copying build/lib/can/interfaces/ics_neovi/neovi_bus.py -> build/bdist.linux-x86_64/wheel/./can/interfaces/ics_neovi
+creating build/bdist.linux-x86_64/wheel/can/interfaces/systec
+copying build/lib/can/interfaces/systec/ucan.py -> build/bdist.linux-x86_64/wheel/./can/interfaces/systec
+copying build/lib/can/interfaces/systec/ucanbus.py -> build/bdist.linux-x86_64/wheel/./can/interfaces/systec
+copying build/lib/can/interfaces/systec/__init__.py -> build/bdist.linux-x86_64/wheel/./can/interfaces/systec
+copying build/lib/can/interfaces/systec/constants.py -> build/bdist.linux-x86_64/wheel/./can/interfaces/systec
+copying build/lib/can/interfaces/systec/exceptions.py -> build/bdist.linux-x86_64/wheel/./can/interfaces/systec
+copying build/lib/can/interfaces/systec/structures.py -> build/bdist.linux-x86_64/wheel/./can/interfaces/systec
+creating build/bdist.linux-x86_64/wheel/can/interfaces/pcan
+copying build/lib/can/interfaces/pcan/__init__.py -> build/bdist.linux-x86_64/wheel/./can/interfaces/pcan
+copying build/lib/can/interfaces/pcan/basic.py -> build/bdist.linux-x86_64/wheel/./can/interfaces/pcan
+copying build/lib/can/interfaces/pcan/pcan.py -> build/bdist.linux-x86_64/wheel/./can/interfaces/pcan
+creating build/bdist.linux-x86_64/wheel/can/interfaces/serial
+copying build/lib/can/interfaces/serial/serial_can.py -> build/bdist.linux-x86_64/wheel/./can/interfaces/serial
+copying build/lib/can/interfaces/serial/__init__.py -> build/bdist.linux-x86_64/wheel/./can/interfaces/serial
+copying build/lib/can/logconvert.py -> build/bdist.linux-x86_64/wheel/./can
+copying build/lib/can/interface.py -> build/bdist.linux-x86_64/wheel/./can
+copying build/lib/can/util.py -> build/bdist.linux-x86_64/wheel/./can
+copying build/lib/can/exceptions.py -> build/bdist.linux-x86_64/wheel/./can
+copying build/lib/can/listener.py -> build/bdist.linux-x86_64/wheel/./can
+copying build/lib/can/thread_safe_bus.py -> build/bdist.linux-x86_64/wheel/./can
+copying build/lib/can/bridge.py -> build/bdist.linux-x86_64/wheel/./can
+copying build/lib/can/viewer.py -> build/bdist.linux-x86_64/wheel/./can
+creating build/bdist.linux-x86_64/wheel/can/io
+copying build/lib/can/io/canutils.py -> build/bdist.linux-x86_64/wheel/./can/io
+copying build/lib/can/io/asc.py -> build/bdist.linux-x86_64/wheel/./can/io
+copying build/lib/can/io/printer.py -> build/bdist.linux-x86_64/wheel/./can/io
+copying build/lib/can/io/__init__.py -> build/bdist.linux-x86_64/wheel/./can/io
+copying build/lib/can/io/csv.py -> build/bdist.linux-x86_64/wheel/./can/io
+copying build/lib/can/io/mf4.py -> build/bdist.linux-x86_64/wheel/./can/io
+copying build/lib/can/io/blf.py -> build/bdist.linux-x86_64/wheel/./can/io
+copying build/lib/can/io/generic.py -> build/bdist.linux-x86_64/wheel/./can/io
+copying build/lib/can/io/player.py -> build/bdist.linux-x86_64/wheel/./can/io
+copying build/lib/can/io/sqlite.py -> build/bdist.linux-x86_64/wheel/./can/io
+copying build/lib/can/io/logger.py -> build/bdist.linux-x86_64/wheel/./can/io
+copying build/lib/can/io/trc.py -> build/bdist.linux-x86_64/wheel/./can/io
+copying build/lib/can/player.py -> build/bdist.linux-x86_64/wheel/./can
+copying build/lib/can/logger.py -> build/bdist.linux-x86_64/wheel/./can
+copying build/lib/can/py.typed -> build/bdist.linux-x86_64/wheel/./can
+copying build/lib/can/typechecking.py -> build/bdist.linux-x86_64/wheel/./can
+running install_egg_info
+Copying python_can.egg-info to build/bdist.linux-x86_64/wheel/./python_can-4.6.1-py3.13.egg-info
+running install_scripts
+creating build/bdist.linux-x86_64/wheel/python_can-4.6.1.dist-info/WHEEL
+creating '/home/claude/run/ws/python-can/src/dist/.tmp-8l3_kwh6/python_can-4.6.1-py3-none-any.whl' and adding 'build/bdist.linux-x86_64/wheel' to it
+adding 'can/__init__.py'
+adding 'can/_entry_points.py'
+adding 'can/bit_timing.py'
+adding 'can/bridge.py'
+adding 'can/broadcastmanager.py'
+adding 'can/bus.py'
+adding 'can/cli.py'
+adding 'can/ctypesutil.py'
+adding 'can/exceptions.py'
+adding 'can/interface.py'
+adding 'can/listener.py'
+adding 'can/logconvert.py'
+adding 'can/logger.py'
+adding 'can/message.py'
+adding 'can/notifier.py'
+adding 'can/player.py'
+adding 'can/py.typed'
+adding 'can/thread_safe_bus.py'
+adding 'can/typechecking.py'
+adding 'can/util.py'
+adding 'can/viewer.py'
+adding 'can/interfaces/__init__.py'
+adding 'can/interfaces/canalystii.py'
+adding 'can/interfaces/cantact.py'
+adding 'can/interfaces/gs_usb.py'
+adding 'can/interfaces/iscan.py'
+adding 'can/interfaces/nican.py'
+adding 'can/interfaces/nixnet.py'
+adding 'can/interfaces/robotell.py'
+adding 'can/interfaces/slcan.py'
+adding 'can/interfaces/virtual.py'
+adding 'can/interfaces/etas/__init__.py'
+adding 'can/interfaces/etas/boa.py'
+adding 'can/interfaces/ics_neovi/__init__.py'
+adding 'can/interfaces/ics_neovi/neovi_bus.py'
+adding 'can/interfaces/ixxat/__init__.py'
+adding 'can/interfaces/ixxat/canlib.py'
+adding 'can/interfaces/ixxat/canlib_vcinpl.py'
+adding 'can/interfaces/ixxat/canlib_vcinpl2.py'
+adding 'can/interfaces/ixxat/constants.py'
+adding 'can/interfaces/ixxat/exceptions.py'
+adding 'can/interfaces/ixxat/structures.py'
+adding 'can/interfaces/kvaser/__init__.py'
+adding 'can/interfaces/kvaser/canlib.py'
+adding 'can/interfaces/kvaser/constants.py'
+adding 'can/interfaces/kvaser/structures.py'
+adding 'can/interfaces/neousys/__init__.py'
+adding 'can/interfaces/neousys/neousys.py'
+adding 'can/interfaces/pcan/__init__.py'
+adding 'can/interfaces/pcan/basic.py'
+adding 'can/interfaces/pcan/pcan.py'
+adding 'can/interfaces/seeedstudio/__init__.py'
+adding 'can/interfaces/seeedstudio/seeedstudio.py'
+adding 'can/interfaces/serial/__init__.py'
+adding 'can/interfaces/serial/serial_can.py'
+adding 'can/interfaces/socketcan/__init__.py'
+adding 'can/interfaces/socketcan/constants.py'
+adding 'can/interfaces/socketcan/socketcan.py'
+adding 'can/interfaces/socketcan/utils.py'
+adding 'can/interfaces/socketcand/__init__.py'
+adding 'can/interfaces/socketcand/socketcand.py'
+adding 'can/interfaces/systec/__init__.py'
+adding 'can/interfaces/systec/constants.py'
+adding 'can/interfaces/systec/exceptions.py'
+adding 'can/interfaces/systec/structures.py'
+adding 'can/interfaces/systec/ucan.py'
+adding 'can/interfaces/systec/ucanbus.py'
+adding 'can/interfaces/udp_multicast/__init__.py'
+adding 'can/interfaces/udp_multicast/bus.py'
+adding 'can/interfaces/udp_multicast/utils.py'
+adding 'can/interfaces/usb2can/__init__.py'
+adding 'can/interfaces/usb2can/serial_selector.py'
+adding 'can/interfaces/usb2can/usb2canInterface.py'
+adding 'can/interfaces/usb2can/usb2canabstractionlayer.py'
+adding 'can/interfaces/vector/__init__.py'
+adding 'can/interfaces/vector/canlib.py'
+adding 'can/interfaces/vector/exceptions.py'
+adding 'can/interfaces/vector/xlclass.py'
+adding 'can/interfaces/vector/xldefine.py'
+adding 'can/interfaces/vector/xldriver.py'
+adding 'can/io/__init__.py'
+adding 'can/io/asc.py'
+adding 'can/io/blf.py'
+adding 'can/io/canutils.py'
+adding 'can/io/csv.py'
+adding 'can/io/generic.py'
+adding 'can/io/logger.py'
+adding 'can/io/mf4.py'
+adding 'can/io/player.py'
+adding 'can/io/printer.py'
+adding 'can/io/sqlite.py'
+adding 'can/io/trc.py'
+adding 'python_can-4.6.1.dist-info/licenses/LICENSE.txt'
+adding 'python_can-4.6.1.dist-info/METADATA'
+adding 'python_can-4.6.1.dist-info/WHEEL'
+adding 'python_can-4.6.1.dist-info/entry_points.txt'
+adding 'python_can-4.6.1.dist-info/top_level.txt'
+adding 'python_can-4.6.1.dist-info/RECORD'
+removing build/bdist.linux-x86_64/wheel
+Successfully built python_can-4.6.1.tar.gz and python_can-4.6.1-py3-none-any.whl
+# exit code: 0

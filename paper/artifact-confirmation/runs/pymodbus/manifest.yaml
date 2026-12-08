@@ -1,0 +1,102 @@
+# Манифест свидетельств РБПО, сформирован rbpo-pipeline; проверка: rbpo-evidence check manifest.yaml
+schema: rbpo-evidence/manifest/v1
+project: pymodbus-dev/pymodbus v3.16.3
+standard: ГОСТ Р 56939-2024
+source:
+  generator: rbpo-pipeline 0.1.0
+  repository: pymodbus-dev/pymodbus
+  commit: ''
+  ref: refs/tags/v3.16.3
+  run: ''
+scope:
+  exclude: []
+artifacts:
+  5.4.3.3:
+    state: P
+    evidence: git
+    note: 'выпуск: предыдущий тег..текущий тег; коммитов 22, изменённых файлов 43 в репозитории (ПО 37, документация 6)'
+    ref: source/changes.json
+    sha256: a371742f4e064c9fd871465a469642ba22c02e102419902424c6b0cf3f77fbde
+  5.10.3.2:
+    state: P
+    evidence: rbpo-pipeline
+    note: 'инструменты: Semgrep OSS 1.182.1; языки: Bash, Python'
+    ref: sast/tools.json
+    sha256: 0a144e9162b40646ea7bd45ac90f9522b3f17e8291cbaa498c34acd209396f40
+  5.10.3.3:
+    state: P
+    evidence: semgrep
+    note: набор правил «semgrep-rules 8eb1ac1, правила */security/ (python, c, bash, javascript, typescript, dockerfile)», правил 464, порог «error»
+    ref: sast/config.json
+    sha256: d1891d416fdecc0ed2996d5ffbca79e3ea89d6bec8178537d80eeba71b71f22c
+  5.10.3.4:
+    state: P
+    evidence: semgrep
+    note: всего срабатываний 2; не ниже уровня «error» — все размечены (ложные или принятые с обоснованием)
+    ref: sast/semgrep.triaged.sarif
+    sha256: 1f41d918216cf7e34afdf70a1b394e9f638e70f42509e9fe074a02da3836eb35
+  5.12.3.2:
+    state: P
+    evidence: rbpo-pipeline
+    note: 'Ubuntu 24.04.5 LTS, Python 3.13.18; версии инструментов совпадают с закреплёнными; не запускались: clamav, grype'
+    ref: env/environment.json
+    sha256: f268c446c734a41dc0e886961bf728bee32a021cdda5d0049c754009299762a6
+  5.13.3.4:
+    state: P
+    evidence: rbpo-pipeline
+    note: 'журнал сборки и сведения о ней: команда, время, код завершения 0, SHA-256 журнала и 2 результатов; целостность журнала защищена аттестацией комплекта свидетельств'
+    ref: build/build.log
+    sha256: 8538c1b47fd394fdded514441938a39941410914d7cd8c85cdc6dd4415bfa3df
+  5.13.3.5:
+    state: N
+    evidence: rbpo-pipeline
+    note: шаг конвейера не выполнялся
+  5.13.3.6:
+    state: F
+    evidence: rbpo-pipeline
+    note: 'повторная сборка дала другие результаты: pymodbus-3.16.3.tar.gz'
+    ref: verify/repro.json
+    sha256: 40adcf4e4caa4197412088d9ed85ae20c1c3a837d93b596a4b8a32a456b3535a
+  5.14.3.3:
+    state: P
+    evidence: git
+    note: 'коммит bf97423c1188, дерево fbb2400f3721; подписи: проверено 0, без подписи 18, не проверяется 4, недействительно 0 (политика report)'
+    ref: source/integrity.json
+    sha256: c525a663def23c97a1707e64edb5003d6bbafcff573726d9ad0adca960eb70b5
+  5.16.3.2:
+    state: P
+    evidence: syft
+    note: 'компонентов с указанием версии и источника (purl): 4'
+    ref: sca/sbom.cdx.json
+    sha256: 7daa1d77233c3da6498482fbd6aaa2d9707b2aa6a8b84ff5eb2829dc465a80e2
+  5.16.3.4:
+    state: N
+    evidence: grype
+    note: анализ известных уязвимостей не выполнялся
+  5.17.3.5:
+    state: N
+    evidence: rbpo-pipeline
+    note: шаг конвейера не выполнялся
+  5.18.3.2:
+    state: F
+    evidence: junit
+    note: 'тестов 2054, не прошли 25: test.client.test_client.TestClientBase::test_client_tls_connect[True], test.client.test_client.TestClientBase::test_client_tls_connect[False], test.client.test_client.TestClientBase::test_client_tls_connect2,
+      test.examples.test_client_server_async.TestClientServerAsyncExamples::test_combinations[tls-tls], test.examples.test_client_server_async.TestClientServerAsyncExamples::test_combinations[tls-tls]'
+    ref: tests/junit.xml
+    sha256: 81a0bb2d3b444339d07b92083f76cb4665697e0b203b1c3b368c5cc44c373a94
+  5.18.3.3:
+    state: P
+    evidence: junit
+    note: 'журнал: время запуска, результат и длительность каждого теста (JUnit) и вывод запуска'
+    ref: tests/junit.xml
+    sha256: 81a0bb2d3b444339d07b92083f76cb4665697e0b203b1c3b368c5cc44c373a94
+  5.20.3.2:
+    state: F
+    evidence: rbpo-pipeline
+    note: 'неустранённых ошибок без решения о влиянии на безопасность: 25'
+    ref: release/unresolved.json
+    sha256: abff0d67cb28a23d9ed70daaddb5b7a619a52bb82a1b7ad0056ddc09d9dae1ca
+  5.20.3.4:
+    state: N
+    evidence: gh
+    note: 'проверка аттестаций не выполнялась: аттестации происхождения создаются только в GitHub Actions'

@@ -1,0 +1,8 @@
+{
+  "analyze": 225.562322332,
+  "build": 6.584953667,
+  "sast": 35.292449168,
+  "tests": 178.113264099,
+  "rebuild": 6.475962805,
+  "tag": "v3.16.3", "slug": "pymodbus-dev/pymodbus", "commit": "bf97423c1188bf854ae5dc680f8810f161aa37e3"
+}

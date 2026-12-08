@@ -1,0 +1,2866 @@
+{
+  "range": {
+    "base": "a5a3ce0f6c012e8b09d3e9a948e25a64b2e29b37",
+    "head": "7717f5d97e9f70f3022bbab8c87691e3dab843b0",
+    "how": "выпуск: предыдущий тег..текущий тег",
+    "shallow_clone": false
+  },
+  "project_dir": ".",
+  "commits": [
+    {
+      "sha": "7717f5d97e9f70f3022bbab8c87691e3dab843b0",
+      "author": "Olivier",
+      "authored": "2026-12-06T16:11:53+01:00",
+      "committer": "Olivier",
+      "committed": "2026-12-06T16:11:53+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "new release: 2.2.0"
+    },
+    {
+      "sha": "73693a5a5a8b540f8d812ec0393441c8c27c1276",
+      "author": "Olivier",
+      "authored": "2026-12-06T10:36:04+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-06T16:08:58+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix(server): allow history read of a node marked as historizing"
+    },
+    {
+      "sha": "fb503c0046508b1bd78cf398c1d47eeb3386c8df",
+      "author": "Olivier",
+      "authored": "2026-12-06T10:35:16+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-06T16:08:58+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "test: read a historized node in the uahistoryread CLI test"
+    },
+    {
+      "sha": "2e4eb88a102cfefdd905c2dc0b037767f3d7736b",
+      "author": "Olivier",
+      "authored": "2026-12-06T10:34:37+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-06T16:08:58+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix(server): refuse a monitored item on a value the user may not read"
+    },
+    {
+      "sha": "26a0722af416a1153c22d60995d9ca9fa2b8600b",
+      "author": "Olivier",
+      "authored": "2026-12-06T10:32:21+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-06T16:08:58+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix(server): keep a published message available after Republish"
+    },
+    {
+      "sha": "92446ac5a3cfb20581d226643e5887de2ade8ebe",
+      "author": "Olivier",
+      "authored": "2026-12-05T20:12:49+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-06T16:08:58+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix(server): answer BadMessageNotAvailable to a Republish of an unknown message"
+    },
+    {
+      "sha": "4c6494f5dfb0a6581d0a69c9168d423f351fdac0",
+      "author": "Olivier",
+      "authored": "2026-12-05T19:14:08+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-06T16:08:58+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "test: remove the interoperability tests, which moved to FreeOpcUa/interop-testing"
+    },
+    {
+      "sha": "773311b1f67c9f25851cc13eaaa5140dd58a4fd5",
+      "author": "Olivier",
+      "authored": "2026-12-05T18:28:23+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-06T16:08:58+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix(server): refuse method arguments of the wrong built-in type"
+    },
+    {
+      "sha": "f11405db2746d7d54457f84efdacea4bb5ca6806",
+      "author": "Olivier",
+      "authored": "2026-12-05T18:17:11+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-06T16:08:58+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix(server): refuse raw history read of a variable that is not historized"
+    },
+    {
+      "sha": "24c6a0920601c4534c85099b580093360ef1d0f6",
+      "author": "Olivier",
+      "authored": "2026-12-05T18:15:29+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-06T16:08:58+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix(server): only send data changes for monitored items in Reporting mode"
+    },
+    {
+      "sha": "c9b4a5c33b12526d18cc0e8e4618a77e7a5a9378",
+      "author": "Olivier",
+      "authored": "2026-12-05T18:13:32+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-06T16:08:58+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix(server): accept any matching variant type when writing to a variable of an abstract data type"
+    },
+    {
+      "sha": "da2a6b98f5f0aaadf4ed398dc697667feb7b3fb8",
+      "author": "Olivier",
+      "authored": "2026-12-05T18:10:57+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-06T16:08:58+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix(server): return the status code a method callback raises"
+    },
+    {
+      "sha": "0e0230a79d11c4ebf8a3ceb833bab72afa889adc",
+      "author": "Olivier",
+      "authored": "2026-12-05T17:58:52+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-06T16:08:58+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix(server): refuse to read the value of a variable that is not readable"
+    },
+    {
+      "sha": "67034ab00adf3593165807e220ebc707462f1e0a",
+      "author": "Olivier",
+      "authored": "2026-12-05T16:28:48+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-06T16:08:58+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "chore: stop mypy from failing on optional values in the tests"
+    },
+    {
+      "sha": "c3b4b44fdbb9931e2983217d90bac2a7caee72c5",
+      "author": "Olivier",
+      "authored": "2026-12-05T16:11:45+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-06T16:08:58+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix(server): correct the type annotations of the write and call checks"
+    },
+    {
+      "sha": "8039dc9584f6b629590c726365525d2fee683bff",
+      "author": "Olivier",
+      "authored": "2026-12-05T16:10:06+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-06T16:08:58+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix(server): return a server timestamp when a read asks for one"
+    },
+    {
+      "sha": "90ae4c5c544591284d4047fcf0fde887673524c1",
+      "author": "Olivier",
+      "authored": "2026-12-05T15:57:17+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-06T16:08:58+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "test: add an open62541 simulation server and name the interoperability tests after the side they test"
+    },
+    {
+      "sha": "471b24faa6d2c6f6ea4eee28ca514f8353b2f5ed",
+      "author": "Olivier",
+      "authored": "2026-12-05T15:36:12+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-06T16:08:58+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "feat(server): page Browse results and implement BrowseNext"
+    },
+    {
+      "sha": "bc0e7f08ecf078826efbb4cd0f3aa674e3a224f1",
+      "author": "Olivier",
+      "authored": "2026-12-05T15:33:27+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-06T16:08:58+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix(server): honour the IndexRange of Read and Write requests"
+    },
+    {
+      "sha": "b3f4e289510f0a18e1297c8c89ea522067b4475b",
+      "author": "Olivier",
+      "authored": "2026-12-05T15:31:32+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-06T16:08:58+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix(server): apply the publishing interval and counts requested by ModifySubscription"
+    },
+    {
+      "sha": "bbb4597644061198be4186cd0e45ad7d160cf206",
+      "author": "Olivier",
+      "authored": "2026-12-05T15:29:59+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-06T16:08:58+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix(server): reject method calls with a wrong number of arguments"
+    },
+    {
+      "sha": "f474e56109606372200910dc4f22ee6d26e4cec3",
+      "author": "Olivier",
+      "authored": "2026-12-05T15:20:46+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-06T16:08:58+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix(server): return BadMethodInvalid when calling a method that does not exist"
+    },
+    {
+      "sha": "39e89a52527686e7b7761d43032c90d410effaff",
+      "author": "Olivier",
+      "authored": "2026-12-05T15:20:30+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-06T16:08:58+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix(server): answer BadNotWritable and BadNodeIdUnknown to refused writes"
+    },
+    {
+      "sha": "349fbf9d0c5f0c1e2b46ea1d0fc418b846242ec0",
+      "author": "Olivier",
+      "authored": "2026-12-05T15:19:41+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-06T16:08:58+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix(server): return BadNodeIdUnknown when browsing a node that does not exist"
+    },
+    {
+      "sha": "2182f6866f6a312cab1e781cf75b0a3682ecc4c1",
+      "author": "Olivier",
+      "authored": "2026-12-05T15:18:35+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-06T16:08:58+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "test: add interoperability tests with an open62541 client against the example server"
+    },
+    {
+      "sha": "38db6ca069cec26a9943b40d17187c4d0dd30909",
+      "author": "Olivier",
+      "authored": "2026-12-05T15:16:52+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-06T16:08:58+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "test: add interoperability tests against a Prosys simulation server"
+    },
+    {
+      "sha": "e736f3f79827aac059e3453cb88339520cd8a7aa",
+      "author": "Olivier",
+      "authored": "2026-12-05T15:16:52+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-06T16:08:58+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix(events): encode event type literals of the where clause as NodeId"
+    },
+    {
+      "sha": "32685b91eb23b994841287c44ae1dc64c1afc84d",
+      "author": "Zé Pedro",
+      "authored": "2026-12-06T15:08:48+00:00",
+      "committer": "GitHub",
+      "committed": "2026-12-06T16:08:48+01:00",
+      "local_signature": "E",
+      "merge": false,
+      "subject": "fix(ua): bound decode nesting depth without cost on flat values (#2135)"
+    },
+    {
+      "sha": "edfee101979ca082bbdefcf109cbb72a7f9ccd5f",
+      "author": "tarfouss3",
+      "authored": "2026-12-06T10:32:54+01:00",
+      "committer": "GitHub",
+      "committed": "2026-12-06T10:32:54+01:00",
+      "local_signature": "E",
+      "merge": false,
+      "subject": "fix(server): share a HistorySQLite column between event fields that differ only in case (#2133)"
+    },
+    {
+      "sha": "fa17c63432a2c6a39d2315f91ad3b6736fcf3c8d",
+      "author": "Zé Pedro",
+      "authored": "2026-12-06T09:32:45+00:00",
+      "committer": "GitHub",
+      "committed": "2026-12-06T10:32:45+01:00",
+      "local_signature": "E",
+      "merge": false,
+      "subject": "fix(xml): export values of variables with an abstract DataType (#2129)"
+    },
+    {
+      "sha": "eb56d1ca07c24898c2fd91551f094c4ba2479863",
+      "author": "Zé Pedro",
+      "authored": "2026-12-06T09:32:35+00:00",
+      "committer": "GitHub",
+      "committed": "2026-12-06T10:32:35+01:00",
+      "local_signature": "E",
+      "merge": false,
+      "subject": "fix(xml): import and export arrays of structures inside structures (#2128)"
+    },
+    {
+      "sha": "ccbdf0b35c4851c06905f3d57d1a18cf2f135d98",
+      "author": "Zé Pedro",
+      "authored": "2026-12-06T09:32:26+00:00",
+      "committer": "GitHub",
+      "committed": "2026-12-06T10:32:26+01:00",
+      "local_signature": "E",
+      "merge": false,
+      "subject": "fix: parse LocalizedText strings with a None Locale or Text (#2130)"
+    },
+    {
+      "sha": "4ded2c542763081ea9a848aebc0642be3c99514a",
+      "author": "Rajvir Ahmed Shuvo",
+      "authored": "2026-12-06T15:32:17+06:00",
+      "committer": "GitHub",
+      "committed": "2026-12-06T10:32:17+01:00",
+      "local_signature": "E",
+      "merge": false,
+      "subject": "fix: parse an empty array string as an empty list in string_to_val (#2132)"
+    },
+    {
+      "sha": "ae4883a1b4694226a4f023ee67b7f11c7f4313e0",
+      "author": "hereiszepedro",
+      "authored": "2026-11-25T10:34:19+00:00",
+      "committer": "oroulet",
+      "committed": "2026-12-05T11:35:33+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix: default missing DataType of standard variables to BaseDataType"
+    },
+    {
+      "sha": "4fe4c4b66bd4a962ef7d3b321db011a2986ddf4a",
+      "author": "Olivier",
+      "authored": "2026-12-05T10:36:52+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-05T10:47:38+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "build(deps): bump nodeset from 526c5e5 to ed0b821"
+    },
+    {
+      "sha": "122bca8f43edff6027d122f275798edb50200781",
+      "author": "Olivier",
+      "authored": "2026-12-05T10:36:52+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-05T10:47:38+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix(xml): skip nodes marked DesignToolOnly when importing a nodeset"
+    },
+    {
+      "sha": "78990401274005c66a8d503a6837c167598c928a",
+      "author": "George Vasiliades",
+      "authored": "2026-11-19T15:17:09+02:00",
+      "committer": "oroulet",
+      "committed": "2026-12-05T10:25:53+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix(server): pick up new event types when events of a node are historized again"
+    },
+    {
+      "sha": "0b67ce7b24179917fd5d39e37106563c52bb017d",
+      "author": "Eliot5566",
+      "authored": "2026-12-05T17:14:46+08:00",
+      "committer": "GitHub",
+      "committed": "2026-12-05T10:14:46+01:00",
+      "local_signature": "E",
+      "merge": false,
+      "subject": "Document how to call the minimal server method with uacall (#2099)"
+    },
+    {
+      "sha": "cc02a897f24a3f9ec5eb0181ea4e48322adbeae7",
+      "author": "Zé Pedro",
+      "authored": "2026-12-05T09:14:41+00:00",
+      "committer": "GitHub",
+      "committed": "2026-12-05T10:14:41+01:00",
+      "local_signature": "E",
+      "merge": false,
+      "subject": "fix(ua): encode Number fields of structures as Variant (#2115)"
+    },
+    {
+      "sha": "baa96193219fbe43ebe067f9f477c99926885389",
+      "author": "Olivier",
+      "authored": "2026-12-04T19:16:28+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-05T10:11:57+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix(ua): bound the declared length of a Null array in a Variant"
+    },
+    {
+      "sha": "0a6f22908e1b57dc7cd9d1ca8b0d5e422773e70e",
+      "author": "Olivier",
+      "authored": "2026-12-04T19:16:28+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-05T10:11:57+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix(crypto): reject certificates when TRUSTED is set without a trust store"
+    },
+    {
+      "sha": "7fda794974d1525d6e8481738a4ce95a182038c3",
+      "author": "Olivier",
+      "authored": "2026-12-04T19:16:27+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-05T10:11:57+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix(server): deny a request when the permission ruleset returns None"
+    },
+    {
+      "sha": "ddce9850d2e0b71bf55021dad9171d82f146dbda",
+      "author": "Olivier",
+      "authored": "2026-12-04T19:31:00+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-05T09:59:08+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix(examples): await the server calls in server-events-history"
+    },
+    {
+      "sha": "4b251a9eed96e8d596fcf06a2db2f2f52f4d217c",
+      "author": "Olivier",
+      "authored": "2026-12-04T19:31:00+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-05T09:59:08+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix(examples): await the client calls in client_to_prosys_cert"
+    },
+    {
+      "sha": "5683156c1bce49f83b736fd36e14f815a99e9358",
+      "author": "Olivier",
+      "authored": "2026-12-04T19:29:47+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-05T09:59:08+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix(pubsub): remove the item in remove_published_dataset and remove_connection"
+    },
+    {
+      "sha": "caeea8d2bc93126975f528587e99db8b66f9f8d6",
+      "author": "Olivier",
+      "authored": "2026-12-04T19:29:47+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-05T09:59:08+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix(pubsub): init each connection once in init_information_model"
+    },
+    {
+      "sha": "9abf99520221566e306115e06f50a32c7792cf6a",
+      "author": "Olivier",
+      "authored": "2026-12-04T19:29:47+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-05T09:59:08+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix(pubsub): create an array field in DataSetMeta.add_array"
+    },
+    {
+      "sha": "4b75a67f75c40dc194e5586d8ace2d7c74553955",
+      "author": "Olivier",
+      "authored": "2026-12-04T19:29:47+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-05T09:59:08+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix(pubsub): await the read in get_node_value"
+    },
+    {
+      "sha": "784019fc83b0eef4f3aa1a5cc4dad79501c6c879",
+      "author": "Olivier",
+      "authored": "2026-12-04T19:28:44+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-05T09:59:08+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix(server): stop the previous renewal task in register_to_discovery"
+    },
+    {
+      "sha": "66f15f8a124c2d63c38a294b405f5f71c3e58429",
+      "author": "Olivier",
+      "authored": "2026-12-04T19:27:06+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-05T09:59:08+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix: compare browse names by name in StateMachine.install"
+    },
+    {
+      "sha": "1da92ee66e1d2cd7c4b070d09d29b1440c9d0709",
+      "author": "Olivier",
+      "authored": "2026-12-04T19:26:28+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-05T09:59:08+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix: correct the swapped parameter hints of StructNode.add_field"
+    },
+    {
+      "sha": "18a636391b8c5238f7862f9a1d52da5a1abb2dbc",
+      "author": "Olivier",
+      "authored": "2026-12-04T19:26:00+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-05T09:59:08+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix: iterate the node list in XmlExporter.build_etree_chunked"
+    },
+    {
+      "sha": "31faed8a2d0242cd993ac774982d9fc3ecf399e3",
+      "author": "Olivier",
+      "authored": "2026-12-04T19:25:28+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-05T09:59:08+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix(sync): accept a SyncNode in sync Server.get_node"
+    },
+    {
+      "sha": "6179bbcf32ed4f6665bdb0518c5c2515e831fa24",
+      "author": "Olivier",
+      "authored": "2026-12-04T19:25:04+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-05T09:59:08+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix: generate VariantType data types for event fields"
+    },
+    {
+      "sha": "fdf90c74831d7537a601fcc54ff53df23d2aabf1",
+      "author": "Olivier",
+      "authored": "2026-12-04T19:24:03+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-05T09:59:08+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix(ua): switch swapped QualifiedName arguments as the warning says"
+    },
+    {
+      "sha": "1705966011f8f86eead8844a4f27c353c67ddbda",
+      "author": "Olivier",
+      "authored": "2026-12-04T19:23:56+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-05T09:59:08+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix(ua): guess VariantType.NodeId for NodeId subclasses in a Variant"
+    },
+    {
+      "sha": "acf3e5b01dba471e5c8f0dda52d41b184a315f4b",
+      "author": "Olivier",
+      "authored": "2026-12-04T19:23:47+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-05T09:59:08+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix(ua): decode ExpandedNodeId fields as ExpandedNodeId"
+    },
+    {
+      "sha": "1ca1c0998f1f46b8d3879fae3210253de9685b06",
+      "author": "Olivier",
+      "authored": "2026-12-04T19:22:07+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-05T09:59:08+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix(server): create a VariableType node in create_custom_variable_type"
+    },
+    {
+      "sha": "a0c83ec6e77931c42f11f5e992ecc6804624b73d",
+      "author": "Olivier",
+      "authored": "2026-12-04T19:21:51+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-05T09:59:08+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix(client): follow continuation points in Client.browse_nodes"
+    },
+    {
+      "sha": "1f4919e17a59e49f889df1c10a8e7e8767110df8",
+      "author": "Olivier",
+      "authored": "2026-12-04T19:21:28+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-05T09:59:08+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix(client): follow continuation points in Node.read_event_history"
+    },
+    {
+      "sha": "e5c7d9899a5636d192664b337e90b7039c585b70",
+      "author": "Olivier",
+      "authored": "2026-12-04T19:20:12+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-05T09:59:08+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix(client): log the requested session timeout in the revised timeout warning"
+    },
+    {
+      "sha": "ce92104912fe9ffb4b406b0c6cfcad5ad7152d9c",
+      "author": "Olivier",
+      "authored": "2026-12-04T19:20:12+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-05T09:59:08+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix(server): keep the default event severity when bind_condition_methods is True"
+    },
+    {
+      "sha": "da53e5b4a10a4971eca886a30d7cabfdc70f2dcf",
+      "author": "Olivier",
+      "authored": "2026-12-04T19:20:12+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-05T09:59:08+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix(ua): default DataChangeFilter.Trigger to StatusValue"
+    },
+    {
+      "sha": "9b1a58f8f1e23e6045ca83db4d235f5304ce0824",
+      "author": "Olivier",
+      "authored": "2026-12-04T19:20:12+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-05T09:59:08+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix: send max_message_size as MaxMessageSize in the Hello limits"
+    },
+    {
+      "sha": "391033f332273d136d6c8d285429450cc17f4c88",
+      "author": "tarfouss3",
+      "authored": "2026-12-05T09:46:00+01:00",
+      "committer": "GitHub",
+      "committed": "2026-12-05T09:46:00+01:00",
+      "local_signature": "E",
+      "merge": false,
+      "subject": "fix(server): await async user manager get_user (#2120)"
+    },
+    {
+      "sha": "b3978d8e682466c69f8c6fdeb238505ccfe59500",
+      "author": "Zé Pedro",
+      "authored": "2026-12-05T08:44:36+00:00",
+      "committer": "GitHub",
+      "committed": "2026-12-05T09:44:36+01:00",
+      "local_signature": "E",
+      "merge": false,
+      "subject": "fix(xml): import OptionSets that are subtypes of the UInteger types (#2123)"
+    },
+    {
+      "sha": "2d86c637461d920e5225251e81ed2bdd3a1f431b",
+      "author": "Rajvir Ahmed Shuvo",
+      "authored": "2026-12-05T14:44:31+06:00",
+      "committer": "GitHub",
+      "committed": "2026-12-05T09:44:31+01:00",
+      "local_signature": "E",
+      "merge": false,
+      "subject": "fix(xml): parse compound values written without whitespace (#2121)"
+    },
+    {
+      "sha": "14eb586632d0f1096c47ad4a790abd502639c4ab",
+      "author": "oroulet",
+      "authored": "2026-12-04T15:39:13+01:00",
+      "committer": "GitHub",
+      "committed": "2026-12-04T15:39:13+01:00",
+      "local_signature": "E",
+      "merge": false,
+      "subject": "fix(ua): default ViewDescription.Timestamp to the null DateTime (#2119)"
+    },
+    {
+      "sha": "c025d3d8190e4cbbe1803941c096585dadff906d",
+      "author": "Olivier",
+      "authored": "2026-12-04T12:50:08+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-04T15:39:07+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "refactor(server): build the reverse connect protocol on OPCUAProtocol"
+    },
+    {
+      "sha": "fa746135223f7dbc6ec8c827feff1925cfc6eb54",
+      "author": "Licht, Stefan",
+      "authored": "2026-03-09T20:29:26+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-04T15:39:07+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "Fixed union-attr errors"
+    },
+    {
+      "sha": "c1f5d7d3072dca11f24a903ad08980abfec96729",
+      "author": "Licht, Stefan",
+      "authored": "2026-03-09T20:14:18+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-04T15:39:07+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "Fixed linter fails"
+    },
+    {
+      "sha": "c8691a60900726df0cc7685e03523b773fc93031",
+      "author": "Licht, Stefan",
+      "authored": "2026-03-09T14:32:31+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-04T15:39:07+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "Added reverse connect implementation"
+    },
+    {
+      "sha": "8e895529011aa34fc31109b84eeaf9ae4e29ba66",
+      "author": "Zé Pedro",
+      "authored": "2026-12-04T12:09:12+00:00",
+      "committer": "GitHub",
+      "committed": "2026-12-04T13:09:12+01:00",
+      "local_signature": "E",
+      "merge": false,
+      "subject": "fix(structures): keep the element type of union array members (#2114)"
+    },
+    {
+      "sha": "5058ea37c742656dd4ae0519854dc06fbd6fde9c",
+      "author": "Zé Pedro",
+      "authored": "2026-12-04T12:09:06+00:00",
+      "committer": "GitHub",
+      "committed": "2026-12-04T13:09:06+01:00",
+      "local_signature": "E",
+      "merge": false,
+      "subject": "fix(ua): encode InnerDiagnosticInfo as a DiagnosticInfo (#2113)"
+    },
+    {
+      "sha": "cd2d33dd205aeaa088c54d7b2cf20d109b5d79e8",
+      "author": "Zé Pedro",
+      "authored": "2026-12-04T12:08:59+00:00",
+      "committer": "GitHub",
+      "committed": "2026-12-04T13:08:59+01:00",
+      "local_signature": "E",
+      "merge": false,
+      "subject": "fix(ua): decode lists of structures that allow subtypes (#2112)"
+    },
+    {
+      "sha": "26d8a5e0e9de49e6fccf203f5a4d11dff0e15c45",
+      "author": "Jaafer Rahmani",
+      "authored": "2026-12-04T13:08:54+01:00",
+      "committer": "GitHub",
+      "committed": "2026-12-04T13:08:54+01:00",
+      "local_signature": "E",
+      "merge": false,
+      "subject": "fix: read StatusCode fields of structures on XML import (#2116)"
+    },
+    {
+      "sha": "d3dddb528985ad2a4d9d58730b1ed6c80951a0e6",
+      "author": "Olivier",
+      "authored": "2026-12-03T22:08:51+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-03T22:29:19+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "refactor: use the new constructors and imports in examples and tests"
+    },
+    {
+      "sha": "9abd2edbfa0a792f63192dd6e4f5fab5b8293f74",
+      "author": "Olivier",
+      "authored": "2026-12-03T21:38:54+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-03T22:29:19+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "perf: write the NodeId and StatusCode constructors by hand"
+    },
+    {
+      "sha": "fd7d6f2c1f6dbd5af39b67a49143de46a667bdf5",
+      "author": "Olivier",
+      "authored": "2026-12-01T13:35:30+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-03T22:29:19+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "feat: make HaClient an async context manager"
+    },
+    {
+      "sha": "729371fbe109d3659572bab6cde2939f33a78da9",
+      "author": "Olivier",
+      "authored": "2026-12-01T13:35:02+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-03T22:29:19+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "feat: re-export common names from the asyncua package"
+    },
+    {
+      "sha": "ce2db4c6836eff61dd97c9569025dd8d58f71833",
+      "author": "Olivier",
+      "authored": "2026-12-01T13:33:47+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-03T22:29:19+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "feat: add typed scalar constructors to Variant"
+    },
+    {
+      "sha": "fea51baca8ea083d37bf39d7e7a1929195b94d8e",
+      "author": "Olivier",
+      "authored": "2026-12-01T13:32:33+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-03T22:29:19+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "feat: add to_python to Variant and DataValue"
+    },
+    {
+      "sha": "3102a91c563f6a3e2deb1e597a498cf2b4f516fb",
+      "author": "Olivier",
+      "authored": "2026-12-01T13:31:20+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-03T22:29:19+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "feat: add StatusCode constants and StatusCode.from_name"
+    },
+    {
+      "sha": "59abe191f3dbe0aba4c27e4d2fb66f741ee523e4",
+      "author": "Olivier",
+      "authored": "2026-12-01T13:30:32+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-03T22:29:19+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "feat: add ua.NodeIds with one NodeId per ObjectIds entry"
+    },
+    {
+      "sha": "5dd4187fe79169303aefc2a4722ca6857b1ee001",
+      "author": "Olivier",
+      "authored": "2026-12-01T13:27:32+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-03T22:29:19+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "feat: add named constructors to NodeId"
+    },
+    {
+      "sha": "b7d216dc322bd37f3354a43e4e1d1d0910614448",
+      "author": "Olivier",
+      "authored": "2026-12-01T13:27:00+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-03T22:29:19+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "feat!: freeze StatusCode"
+    },
+    {
+      "sha": "ae07a8116444a53430930cdb7b1b2e4b176053e1",
+      "author": "Olivier",
+      "authored": "2026-12-01T13:26:58+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-03T22:29:19+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "feat!: freeze NodeId and ExpandedNodeId"
+    },
+    {
+      "sha": "cfe3356f8be5b69e121539a33a91b14df10475fe",
+      "author": "Olivier",
+      "authored": "2026-11-29T16:09:24+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-03T21:49:44+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "perf: use tuples of classes in the isinstance checks of Variant and QualifiedName"
+    },
+    {
+      "sha": "edf2a63fc8f565bd9d34dbcd725f74a2854b45bc",
+      "author": "Olivier",
+      "authored": "2026-11-29T16:09:13+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-03T21:49:44+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "perf: decode scalar Variants without running the Variant constructor checks"
+    },
+    {
+      "sha": "53d843739bbce884c64bc07f661a4283641305fc",
+      "author": "Olivier",
+      "authored": "2026-11-29T16:08:56+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-03T21:49:44+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "perf: generate one encode and one decode function per structure"
+    },
+    {
+      "sha": "d2b6530585671b673a420b38be74c786ed19a7d3",
+      "author": "Olivier",
+      "authored": "2026-11-29T16:08:23+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-03T21:49:44+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "perf: skip the NodeId constructor checks when decoding a NodeId"
+    },
+    {
+      "sha": "2251437cf564c323c9fbde6660e5b9513fa0ad80",
+      "author": "Olivier",
+      "authored": "2026-11-29T16:07:36+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-03T21:49:44+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "perf: use precompiled struct packers in the binary primitives and the NodeId codec"
+    },
+    {
+      "sha": "71fa5c5986cc0ccff288b7f11a408a1d990280ee",
+      "author": "Olivier",
+      "authored": "2026-11-29T16:03:36+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-03T21:49:44+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "perf: compare request type ids as integers in the server request dispatch"
+    },
+    {
+      "sha": "5e0353daba826639bb21f366b78a9c8546e06d06",
+      "author": "Olivier",
+      "authored": "2026-11-29T16:03:36+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-03T21:49:44+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "perf: look up monitored items directly and queue notifications in a deque"
+    },
+    {
+      "sha": "c51ce7bc40f2cfc7093dc718ce29de7ac5a3d60c",
+      "author": "Olivier",
+      "authored": "2026-11-29T16:02:53+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-03T21:49:44+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "perf: log each received PublishResult at debug level instead of info"
+    },
+    {
+      "sha": "381d00e1efbea0cc71d37408d4086b55a3d84fb5",
+      "author": "Olivier",
+      "authored": "2026-11-29T16:02:12+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-03T21:49:44+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "perf: look up the package version on first use"
+    },
+    {
+      "sha": "4d695bfb975347a62feaba188df6d38a335a619e",
+      "author": "Olivier",
+      "authored": "2026-11-29T16:01:45+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-03T21:49:44+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "perf: build address space nodes without throwaway default objects"
+    },
+    {
+      "sha": "268f355da1c1aeb50d989287e1310686e208fb53",
+      "author": "Olivier",
+      "authored": "2026-11-29T16:00:24+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-03T21:49:44+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "perf: copy lists of primitives in one step in the sync wrapper"
+    },
+    {
+      "sha": "24fb35c89dbedcead489cc251bea4ffb0372eb4f",
+      "author": "Olivier",
+      "authored": "2026-11-29T15:59:12+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-03T21:49:44+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "perf: copy scalar values of monitored items without deepcopy"
+    },
+    {
+      "sha": "3b896aa733d85d38a2f37ef66979916cfdd9997e",
+      "author": "Olivier",
+      "authored": "2026-11-29T15:56:47+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-03T21:49:44+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "perf: index the references of nodes that have 32 or more of them"
+    },
+    {
+      "sha": "77973cc5f4344ed86925e8fb2149afb4f013af55",
+      "author": "Olivier",
+      "authored": "2026-11-29T15:54:06+01:00",
+      "committer": "oroulet",
+      "committed": "2026-12-03T21:49:44+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "perf: cache the subtypes of each reference type instead of walking them per reference"
+    },
+    {
+      "sha": "715406f542eb53edb45464b936dc542d5dd29d65",
+      "author": "Jaafer Rahmani",
+      "authored": "2026-12-01T13:33:06+01:00",
+      "committer": "GitHub",
+      "committed": "2026-12-01T13:33:06+01:00",
+      "local_signature": "E",
+      "merge": false,
+      "subject": "fix: read Guid fields of structures on XML import (#2109)"
+    },
+    {
+      "sha": "c4daa7c4baf604fb8eba18e204cbd7b0d8ac5ee3",
+      "author": "Chen-Yang Su",
+      "authored": "2026-12-01T04:33:01-08:00",
+      "committer": "GitHub",
+      "committed": "2026-12-01T13:33:01+01:00",
+      "local_signature": "E",
+      "merge": false,
+      "subject": "fix(server): use emitting_node table in HistorySQLite.save_event (#2111)"
+    },
+    {
+      "sha": "95e1abaaad1336dafbfad8c2f4cf726229bc8c48",
+      "author": "dependabot[bot]",
+      "authored": "2026-11-30T20:10:45+01:00",
+      "committer": "GitHub",
+      "committed": "2026-11-30T20:10:45+01:00",
+      "local_signature": "E",
+      "merge": false,
+      "subject": "build(deps): bump astral-sh/setup-uv from 8.2.0 to 10.4.0 (#2106)"
+    },
+    {
+      "sha": "5e1902a5ee75350b406486cfaefb9d018b19ba51",
+      "author": "dependabot[bot]",
+      "authored": "2026-11-30T19:58:14+01:00",
+      "committer": "GitHub",
+      "committed": "2026-11-30T19:58:14+01:00",
+      "local_signature": "E",
+      "merge": false,
+      "subject": "build(deps): bump softprops/action-gh-release from 2 to 3 (#2107)"
+    },
+    {
+      "sha": "09f3207190639f62d96c4d7fd8a5c4abf732f37e",
+      "author": "dependabot[bot]",
+      "authored": "2026-11-30T19:58:09+01:00",
+      "committer": "GitHub",
+      "committed": "2026-11-30T19:58:09+01:00",
+      "local_signature": "E",
+      "merge": false,
+      "subject": "build(deps): bump actions/setup-python from 6 to 7 (#2108)"
+    },
+    {
+      "sha": "62907430d9737986cc110c417488ddf9ea2cb729",
+      "author": "Jaafer Rahmani",
+      "authored": "2026-11-30T19:58:04+01:00",
+      "committer": "GitHub",
+      "committed": "2026-11-30T19:58:04+01:00",
+      "local_signature": "E",
+      "merge": false,
+      "subject": "fix: base64-decode ByteString fields of structures on XML import (#2104)"
+    },
+    {
+      "sha": "4298e15fc997822d09fbc660acb3b8c972dbfb3c",
+      "author": "Zé Pedro",
+      "authored": "2026-11-28T18:56:14+00:00",
+      "committer": "GitHub",
+      "committed": "2026-11-28T19:56:14+01:00",
+      "local_signature": "E",
+      "merge": false,
+      "subject": "fix: use BaseDataType as DataType of Variant values in add_variable (#2101)"
+    },
+    {
+      "sha": "f7a3e863f760a1cd3210a2fd5d1018ec8f18a8bd",
+      "author": "Olivier",
+      "authored": "2026-11-28T19:24:37+01:00",
+      "committer": "Olivier",
+      "committed": "2026-11-28T19:24:37+01:00",
+      "local_signature": "N",
+      "merge": true,
+      "subject": "Merge pull request #2079"
+    },
+    {
+      "sha": "fffa5b41804a36d9923987ffdbb610ccab8770d9",
+      "author": "Olivier",
+      "authored": "2026-11-28T19:24:37+01:00",
+      "committer": "Olivier",
+      "committed": "2026-11-28T19:24:37+01:00",
+      "local_signature": "N",
+      "merge": true,
+      "subject": "Merge pull request #2102"
+    },
+    {
+      "sha": "e4fbde361a09f4a178f3c0cdd5a6c1c6ba4060da",
+      "author": "Olivier",
+      "authored": "2026-11-28T19:24:26+01:00",
+      "committer": "Olivier",
+      "committed": "2026-11-28T19:24:26+01:00",
+      "local_signature": "N",
+      "merge": true,
+      "subject": "Merge pull request #2103"
+    },
+    {
+      "sha": "0b594d1b54bf228d458a73631977c3e02688dc2a",
+      "author": "hereiszepedro",
+      "authored": "2026-11-28T13:57:50+00:00",
+      "committer": "hereiszepedro",
+      "committed": "2026-11-28T13:57:50+00:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix(ua): write the length of an empty ExtensionObject body"
+    },
+    {
+      "sha": "614b8b43e945cfb615a35749a5ddb7fe7cca27db",
+      "author": "hereiszepedro",
+      "authored": "2026-11-28T13:12:11+00:00",
+      "committer": "hereiszepedro",
+      "committed": "2026-11-28T13:12:11+00:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix(ua): generate the PortableNodeId structure"
+    },
+    {
+      "sha": "1b7630a65342699653878491bb6f7cf2d78d7abf",
+      "author": "Hryhorii Biloshenko",
+      "authored": "2026-11-24T11:45:15+01:00",
+      "committer": "Olivier",
+      "committed": "2026-11-24T11:45:15+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix(sync): manage ThreadLoop with asyncio.Runner"
+    },
+    {
+      "sha": "c0866ecc6472ec7ec83060e1ae1f0253cb27649b",
+      "author": "Olivier",
+      "authored": "2026-11-24T08:56:33+01:00",
+      "committer": "Olivier",
+      "committed": "2026-11-24T08:56:33+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "test: drop explicit asyncio marks from HistorySQLite event tests"
+    },
+    {
+      "sha": "4920ba593349f99583e76eb8fae278f4a02c9550",
+      "author": "Olivier",
+      "authored": "2026-11-24T08:52:50+01:00",
+      "committer": "Olivier",
+      "committed": "2026-11-24T08:52:50+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "docs: restore CRLF line endings in minimal-server guide"
+    },
+    {
+      "sha": "fe4f705a0bdc360f95ca0299d605ac55bd9dfd9f",
+      "author": "Olivier",
+      "authored": "2026-11-24T08:52:50+01:00",
+      "committer": "Olivier",
+      "committed": "2026-11-24T08:52:50+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "chore(server): drop code comment in HistorySQLite identifier quoting"
+    },
+    {
+      "sha": "b78b303fa6445b708288bd968d566f21a75b6d0c",
+      "author": "Olivier",
+      "authored": "2026-11-24T08:52:50+01:00",
+      "committer": "Olivier",
+      "committed": "2026-11-24T08:52:50+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "refactor(server): track last reported value for deadband explicitly"
+    },
+    {
+      "sha": "c239dfec80ef212ef5713c90b1b9fa4c901338d6",
+      "author": "Olivier",
+      "authored": "2026-11-24T08:52:14+01:00",
+      "committer": "Olivier",
+      "committed": "2026-11-24T08:52:14+01:00",
+      "local_signature": "N",
+      "merge": true,
+      "subject": "Merge pull request #2095"
+    },
+    {
+      "sha": "9ea1d4d808613787a1f7929f93018c55d3dde9d1",
+      "author": "Olivier",
+      "authored": "2026-11-24T08:52:14+01:00",
+      "committer": "Olivier",
+      "committed": "2026-11-24T08:52:14+01:00",
+      "local_signature": "N",
+      "merge": true,
+      "subject": "Merge pull request #2091"
+    },
+    {
+      "sha": "78cae575793cedf78d601a46d0b32224b18f6911",
+      "author": "Olivier",
+      "authored": "2026-11-24T08:52:13+01:00",
+      "committer": "Olivier",
+      "committed": "2026-11-24T08:52:13+01:00",
+      "local_signature": "N",
+      "merge": true,
+      "subject": "Merge pull request #2096"
+    },
+    {
+      "sha": "dc58420325ac90125a0538ce7ef05a4c0b2de9a3",
+      "author": "Olivier",
+      "authored": "2026-11-24T08:52:06+01:00",
+      "committer": "Olivier",
+      "committed": "2026-11-24T08:52:06+01:00",
+      "local_signature": "N",
+      "merge": true,
+      "subject": "Merge pull request #2089"
+    },
+    {
+      "sha": "9187f0ff98ed38f88314445aa51b10ec01d18c5b",
+      "author": "Olivier",
+      "authored": "2026-11-24T08:52:06+01:00",
+      "committer": "Olivier",
+      "committed": "2026-11-24T08:52:06+01:00",
+      "local_signature": "N",
+      "merge": true,
+      "subject": "Merge pull request #2090"
+    },
+    {
+      "sha": "d365ee297f27aa462dc17cfdd717b0ea3bcf6afd",
+      "author": "Olivier",
+      "authored": "2026-11-24T08:52:06+01:00",
+      "committer": "Olivier",
+      "committed": "2026-11-24T08:52:06+01:00",
+      "local_signature": "N",
+      "merge": true,
+      "subject": "Merge pull request #2087"
+    },
+    {
+      "sha": "5a71970a66b8de1fbbca98718a9afe2cbe81eb8d",
+      "author": "Olivier",
+      "authored": "2026-11-24T08:52:06+01:00",
+      "committer": "Olivier",
+      "committed": "2026-11-24T08:52:06+01:00",
+      "local_signature": "N",
+      "merge": true,
+      "subject": "Merge pull request #2088"
+    },
+    {
+      "sha": "d520ab73aa2a7de2b0b285d571f9b29630a11351",
+      "author": "Olivier",
+      "authored": "2026-11-24T08:52:06+01:00",
+      "committer": "Olivier",
+      "committed": "2026-11-24T08:52:06+01:00",
+      "local_signature": "N",
+      "merge": true,
+      "subject": "Merge pull request #2086"
+    },
+    {
+      "sha": "fc19ee9fb4202ae2f127fdf4aa38dcc54d35359b",
+      "author": "Olivier",
+      "authored": "2026-11-24T08:52:06+01:00",
+      "committer": "Olivier",
+      "committed": "2026-11-24T08:52:06+01:00",
+      "local_signature": "N",
+      "merge": true,
+      "subject": "Merge pull request #2093"
+    },
+    {
+      "sha": "c53a8c9f57fd5653c9f2e8a889fb08aca6974d33",
+      "author": "Olivier",
+      "authored": "2026-11-24T08:52:06+01:00",
+      "committer": "Olivier",
+      "committed": "2026-11-24T08:52:06+01:00",
+      "local_signature": "N",
+      "merge": true,
+      "subject": "Merge pull request #2097"
+    },
+    {
+      "sha": "8f78d1f97761070d52b65877a5748761b8ea961a",
+      "author": "Dan Shinde",
+      "authored": "2026-11-22T03:49:25+00:00",
+      "committer": "oroulet",
+      "committed": "2026-11-23T19:51:48+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "feat(client): expose session_id on Client and sync Client"
+    },
+    {
+      "sha": "389e9de1342001ce5b34f81566f96353fbada144",
+      "author": "Dan Shinde",
+      "authored": "2026-11-22T04:08:45+00:00",
+      "committer": "Dan Shinde",
+      "committed": "2026-11-22T04:08:45+00:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "test: satisfy mypy in write mask test"
+    },
+    {
+      "sha": "009de83907ad533bc80142a50b64d0ae7294a3b0",
+      "author": "Dan Shinde",
+      "authored": "2026-11-22T04:02:22+00:00",
+      "committer": "Dan Shinde",
+      "committed": "2026-11-22T04:02:22+00:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix: handle unknown ids in modify_monitored_item(s)"
+    },
+    {
+      "sha": "da8447fbc40b7c86f4309ca50720ff7b39440c02",
+      "author": "Dan Shinde",
+      "authored": "2026-11-22T03:59:56+00:00",
+      "committer": "Dan Shinde",
+      "committed": "2026-11-22T03:59:56+00:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "feat(sync): wrap remaining Subscription methods in the sync API"
+    },
+    {
+      "sha": "74bb967dfe59256a1d94dd97de2f3c05175edfb1",
+      "author": "Dan Shinde",
+      "authored": "2026-11-22T03:49:57+00:00",
+      "committer": "Dan Shinde",
+      "committed": "2026-11-22T03:58:48+00:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "docs: show how to name method arguments with ua.Argument"
+    },
+    {
+      "sha": "1fff0782d51991a2c44288cf896d05255ea48a50",
+      "author": "Dan Shinde",
+      "authored": "2026-11-22T03:47:13+00:00",
+      "committer": "Dan Shinde",
+      "committed": "2026-11-22T03:58:45+00:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix(server): drop duplicate UserWriteMask attribute in _add_nodeattributes"
+    },
+    {
+      "sha": "40b904970a3871de0d967177a2d9b110c7975298",
+      "author": "Srihari Srithar",
+      "authored": "2026-11-20T14:53:05+00:00",
+      "committer": "Srihari Srithar",
+      "committed": "2026-11-20T14:53:05+00:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix(server): escape double quotes in HistorySQLite event field identifiers"
+    },
+    {
+      "sha": "6a10ccf2ada041d73a22a2eb2712730e763b5885",
+      "author": "Harshith Narasimhan Srivatsa",
+      "authored": "2026-11-17T23:28:01-08:00",
+      "committer": "oroulet",
+      "committed": "2026-11-18T14:53:56+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "docs(client): clarify default session property"
+    },
+    {
+      "sha": "593ac5d421a9b1be2d696884305db13eec8a3a44",
+      "author": "Harshith Narasimhan Srivatsa",
+      "authored": "2026-11-11T23:40:43-08:00",
+      "committer": "oroulet",
+      "committed": "2026-11-18T14:53:56+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "refactor(client): include default session in shared registry"
+    },
+    {
+      "sha": "faba38477bac5c3e19579d61718b8305409c1b6b",
+      "author": "Harshith Narasimhan Srivatsa",
+      "authored": "2026-11-08T18:09:29-08:00",
+      "committer": "oroulet",
+      "committed": "2026-11-18T14:53:56+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "feat(client): manage multiple sessions on one secure channel"
+    },
+    {
+      "sha": "cac8443c998be0ae05f5eecc6d16118bc2edab4e",
+      "author": "Jan H. van der Ven",
+      "authored": "2026-11-18T08:39:50+01:00",
+      "committer": "Jan H. van der Ven",
+      "committed": "2026-11-18T08:39:50+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "DataChangeFilter compares against latest reported value instead of latest value"
+    },
+    {
+      "sha": "2c38a568a9cb4f26568f06b9f20c5ff741f89cb4",
+      "author": "JR",
+      "authored": "2026-11-17T00:27:30+01:00",
+      "committer": "JR",
+      "committed": "2026-11-17T00:27:30+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "Export structures with unset optional fields to XML"
+    },
+    {
+      "sha": "e7ef41f565a2c5b2c8ee7d619d966c3ef44fad0b",
+      "author": "lucas-santos-f",
+      "authored": "2026-11-15T19:29:10-03:00",
+      "committer": "lucas-santos-f",
+      "committed": "2026-11-15T19:29:10-03:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "Add modify_monitored_item to the sync Subscription"
+    },
+    {
+      "sha": "0b7cbcf8f1f9132912dbf9393457a0b4bc8c385d",
+      "author": "lucas-santos-f",
+      "authored": "2026-11-15T14:38:19-03:00",
+      "committer": "lucas-santos-f",
+      "committed": "2026-11-15T14:38:19-03:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "Strip surrounding whitespace in clean_name"
+    },
+    {
+      "sha": "2e5b2edeeff698be215b3ff9fc86fe52d1a1a6c0",
+      "author": "Srihari Srithar",
+      "authored": "2026-11-15T14:54:09+00:00",
+      "committer": "Srihari Srithar",
+      "committed": "2026-11-15T14:54:09+00:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix(server): delete expired events in HistorySQLite"
+    },
+    {
+      "sha": "f0ede398b92457d783225838eefe29f4bf22a4d6",
+      "author": "Srihari Srithar",
+      "authored": "2026-11-14T15:02:58+00:00",
+      "committer": "Srihari Srithar",
+      "committed": "2026-11-14T15:02:58+00:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "test: type the HistorySQLite event field tests, drop code comment"
+    },
+    {
+      "sha": "64639c54aa78c9124b6fbf44bcd499f4d9d7c340",
+      "author": "Srihari Srithar",
+      "authored": "2026-11-14T15:01:19+00:00",
+      "committer": "Srihari Srithar",
+      "committed": "2026-11-14T15:01:19+00:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix(server): store event variables in HistorySQLite"
+    },
+    {
+      "sha": "94a7f03519664cc0a3abb70a7688f16152c46f3b",
+      "author": "Sankalp Thakur",
+      "authored": "2026-11-11T21:43:32+04:00",
+      "committer": "Sankalp Thakur",
+      "committed": "2026-11-11T21:43:32+04:00",
+      "local_signature": "N",
+      "merge": true,
+      "subject": "Merge branch 'master' into fix-2074-event-history-emitting-node"
+    },
+    {
+      "sha": "e506dc6bc63c13176a9ede78b905ca9ca0a2523f",
+      "author": "Olivier",
+      "authored": "2026-11-11T08:33:58+01:00",
+      "committer": "oroulet",
+      "committed": "2026-11-11T08:50:16+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "chore(schemas): generate formatter-compliant id and status code files"
+    },
+    {
+      "sha": "07a977b5110e29eca06f771457aa2f0932ab3e65",
+      "author": "Olivier",
+      "authored": "2026-11-11T08:09:50+01:00",
+      "committer": "Olivier",
+      "committed": "2026-11-11T08:09:50+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix(tests): use datetime.UTC in LogRecord test"
+    },
+    {
+      "sha": "8733740844a1b679f112e432bb0ba87c4ca5af55",
+      "author": "JR",
+      "authored": "2026-11-06T20:22:18+01:00",
+      "committer": "oroulet",
+      "committed": "2026-11-11T08:05:54+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "Write the optional-field mask of LogRecord"
+    },
+    {
+      "sha": "1815e475d8713b2617e131b1623550dccd5bff58",
+      "author": "Lim-jooyoung",
+      "authored": "2026-11-05T09:30:52+09:00",
+      "committer": "oroulet",
+      "committed": "2026-11-11T08:04:25+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix(server): bracket IPv6 addresses in endpoint URLs"
+    },
+    {
+      "sha": "0b7688e87d2459f4a1748fed8084262482ef3d9a",
+      "author": "Olivier",
+      "authored": "2026-11-03T22:16:34+01:00",
+      "committer": "oroulet",
+      "committed": "2026-11-11T08:03:42+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "refactor: use ElementTree.indent for XML pretty printing"
+    },
+    {
+      "sha": "e3ddad85be0575e5161ad89022b23752eac4d3e5",
+      "author": "Olivier",
+      "authored": "2026-11-03T22:16:34+01:00",
+      "committer": "oroulet",
+      "committed": "2026-11-11T08:03:42+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "chore: drop Python 3.10 support, add 3.15"
+    },
+    {
+      "sha": "afe47bf861cb7697609f0642403b212cb1569642",
+      "author": "Olivier",
+      "authored": "2026-11-03T21:53:08+01:00",
+      "committer": "oroulet",
+      "committed": "2026-11-11T08:03:42+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "chore: update address space to UA NodeSet 1.05.07 (2026-07-30)"
+    },
+    {
+      "sha": "0f3fedbf93cac32af5f591d6ff7155565fe78807",
+      "author": "Sankalp Thakur",
+      "authored": "2026-11-07T22:41:02+04:00",
+      "committer": "Sankalp Thakur",
+      "committed": "2026-11-07T22:55:00+04:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix(server): store event history under the historized node"
+    },
+    {
+      "sha": "ffb2d408a78496f4b8f1df58b1698db95574d09a",
+      "author": "Sankalp Thakur",
+      "authored": "2026-11-03T23:33:59+04:00",
+      "committer": "GitHub",
+      "committed": "2026-11-03T20:33:59+01:00",
+      "local_signature": "E",
+      "merge": false,
+      "subject": "fix(server): await node deletion callbacks (#2038)"
+    },
+    {
+      "sha": "b93eccd74a4cd97a46f48e56844c706051ac7e1f",
+      "author": "Luis Figueroa",
+      "authored": "2026-11-03T16:33:11-03:00",
+      "committer": "GitHub",
+      "committed": "2026-11-03T20:33:11+01:00",
+      "local_signature": "E",
+      "merge": false,
+      "subject": "Support binary encoded ExtensionObject bodies in XML import (#2055)"
+    },
+    {
+      "sha": "d2757545cb2959570c1c1f160d9db8f8e25c71a9",
+      "author": "Sankalp Thakur",
+      "authored": "2026-11-03T23:30:34+04:00",
+      "committer": "GitHub",
+      "committed": "2026-11-03T20:30:34+01:00",
+      "local_signature": "E",
+      "merge": false,
+      "subject": "fix(server): honor MaxNotificationsPerPublish (#2037)"
+    },
+    {
+      "sha": "faeba383c1a2b948cd11021ad570b9ac96d12d68",
+      "author": "ChiefBoggel",
+      "authored": "2026-10-10T19:09:05+02:00",
+      "committer": "oroulet",
+      "committed": "2026-11-03T20:13:11+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "refactor(statemachine): improved error message"
+    },
+    {
+      "sha": "82c825f68e7cd187b2fc0cd2eed3d0aacbc7e892",
+      "author": "ChiefBoggel",
+      "authored": "2026-10-10T19:08:35+02:00",
+      "committer": "oroulet",
+      "committed": "2026-11-03T20:13:11+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix(statemachine): set_available_states now returns None for all paths and raises the ValueError"
+    },
+    {
+      "sha": "580020bb87bad6015f99d36b3fd4086414661c7a",
+      "author": "ChiefBoggel",
+      "authored": "2026-10-10T19:00:26+02:00",
+      "committer": "oroulet",
+      "committed": "2026-11-03T20:13:11+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "refactor(statemachine): improved error message"
+    },
+    {
+      "sha": "df95ebad0a82e1213700001a259b215468a1e654",
+      "author": "ChiefBoggel",
+      "authored": "2026-10-10T18:56:30+02:00",
+      "committer": "oroulet",
+      "committed": "2026-11-03T20:13:11+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix(statemachine): fixed the ValueError in FiniteStateMachine.set_available_transitions"
+    },
+    {
+      "sha": "6448fa903b521149bc6eee294cc670e5bb091545",
+      "author": "JR",
+      "authored": "2026-10-07T22:38:17+02:00",
+      "committer": "oroulet",
+      "committed": "2026-11-03T20:12:37+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "Keep the value of a structure field named Encoding"
+    },
+    {
+      "sha": "0d52ac104d30d8a1721f05f3fca3d7783a2cb08f",
+      "author": "JR",
+      "authored": "2026-10-07T20:20:31+02:00",
+      "committer": "oroulet",
+      "committed": "2026-11-03T20:01:43+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "Reject a Hello whose buffer sizes are below the minimum"
+    },
+    {
+      "sha": "71c2bea5ccf473590faf21fa809d1b87627a2e55",
+      "author": "Christoph Ziebuhr",
+      "authored": "2026-10-09T11:09:56+02:00",
+      "committer": "oroulet",
+      "committed": "2026-11-03T20:00:54+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "Also encrypt password when channel is encrypted"
+    },
+    {
+      "sha": "cc842b72fda93783aa452de6edcd6e6366d4f067",
+      "author": "LuisFigueroaG",
+      "authored": "2026-10-11T13:06:25-03:00",
+      "committer": "oroulet",
+      "committed": "2026-11-03T20:00:22+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "Keep signed integers in range in set_attr_bit and unset_attr_bit"
+    },
+    {
+      "sha": "7ea60cf77e4e0d169f6369d1bf304fbd0e5a9069",
+      "author": "Claude",
+      "authored": "2026-10-25T09:41:26+00:00",
+      "committer": "oroulet",
+      "committed": "2026-11-03T19:59:32+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "Build legacy type-dictionary classes without exec"
+    },
+    {
+      "sha": "b58185012e2d43dcfc780eef8e88748ea4949973",
+      "author": "Harshith Narasimhan Srivatsa",
+      "authored": "2026-11-01T13:18:41-08:00",
+      "committer": "oroulet",
+      "committed": "2026-11-03T19:59:04+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix(client): isolate session request tokens while preserving compatibility"
+    },
+    {
+      "sha": "e77a988bc8a1a9e429dd9bb3f09a5c7735c5908d",
+      "author": "Hryhorii Biloshenko",
+      "authored": "2026-11-03T10:55:27+01:00",
+      "committer": "oroulet",
+      "committed": "2026-11-03T19:56:43+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix(rc-client): sync RC server and its clients to use a single tloop; refactor tloop usage and fix some examples"
+    },
+    {
+      "sha": "257f6f768c1714242f4bb81e7d636935abd94b9a",
+      "author": "Hryhorii Biloshenko",
+      "authored": "2026-08-18T15:08:00+02:00",
+      "committer": "oroulet",
+      "committed": "2026-11-03T19:56:43+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix(rc-client): UA client attach() to not silence exceptions in UA protocol"
+    },
+    {
+      "sha": "e6602ea48444c61da5346553976cadd136c03559",
+      "author": "Hryhorii Biloshenko",
+      "authored": "2026-08-18T15:07:09+02:00",
+      "committer": "oroulet",
+      "committed": "2026-11-03T19:56:43+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix(rc-client): RC server add ready-clients limit, double start checking, and close hanging waiters on stop"
+    },
+    {
+      "sha": "1df93e75203eb2d0c706c9a96449a248055b47bc",
+      "author": "Hryhorii Biloshenko",
+      "authored": "2026-08-18T15:04:13+02:00",
+      "committer": "oroulet",
+      "committed": "2026-11-03T19:56:43+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix(rc-client): RC client disable autoreconnect fully"
+    },
+    {
+      "sha": "4139332c43c11d1b0a36a4ec1664d08703632b0f",
+      "author": "Hryhorii Biloshenko",
+      "authored": "2026-07-20T12:42:25+02:00",
+      "committer": "oroulet",
+      "committed": "2026-11-03T19:56:43+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix(rc-client): move reverse connect client modules + add sync client"
+    },
+    {
+      "sha": "6a06ee0f25ab26b29de9f02e64960710d8029510",
+      "author": "Hryhorii Biloshenko",
+      "authored": "2026-07-20T11:37:36+02:00",
+      "committer": "oroulet",
+      "committed": "2026-11-03T19:56:43+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "docs(rc-client): reverse connect client docs"
+    },
+    {
+      "sha": "43235a7c74cd83f8860ded4e2d7b4778d3ee4a30",
+      "author": "Hryhorii Biloshenko",
+      "authored": "2026-07-17T19:00:45+02:00",
+      "committer": "oroulet",
+      "committed": "2026-11-03T19:56:43+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix(rc-client): refactor reverse connect client/server + add examples"
+    },
+    {
+      "sha": "59368b50b8e19e727e86d868dae2adcd1a59bfca",
+      "author": "Hryhorii Biloshenko",
+      "authored": "2026-07-17T19:00:17+02:00",
+      "committer": "oroulet",
+      "committed": "2026-11-03T19:56:43+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "test(rc-client): client-side reverse connection"
+    },
+    {
+      "sha": "f0e861bb037952607503d9718342c92d5954ee04",
+      "author": "Hryhorii Biloshenko",
+      "authored": "2026-07-17T16:37:34+02:00",
+      "committer": "oroulet",
+      "committed": "2026-11-03T19:56:43+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "feat(rc-client): reverse connect client"
+    },
+    {
+      "sha": "49b7a6d2d0fc272f7476580710880555d7a2dc4a",
+      "author": "Hryhorii Biloshenko",
+      "authored": "2026-07-17T16:37:11+02:00",
+      "committer": "oroulet",
+      "committed": "2026-11-03T19:56:43+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "feat(rc-client): reverse connect client-side server"
+    },
+    {
+      "sha": "f6df5215113c37bf777ade97526a44e667e894be",
+      "author": "Hryhorii Biloshenko",
+      "authored": "2026-07-15T15:07:49+02:00",
+      "committer": "oroulet",
+      "committed": "2026-11-03T19:56:43+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "feat(rc-client): reverse hello payload + typing"
+    },
+    {
+      "sha": "8a4dadcf399f825421a6b035b7bba24ac646e819",
+      "author": "dongxuelian2",
+      "authored": "2026-10-21T09:33:47+08:00",
+      "committer": "oroulet",
+      "committed": "2026-10-27T20:35:13+01:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "fix(client): handle repeated custom datatype loading"
+    },
+    {
+      "sha": "c321a240e53d083fd6e167c67f795915d8f236fd",
+      "author": "Christoph Ziebuhr",
+      "authored": "2026-10-09T15:03:22+02:00",
+      "committer": "oroulet",
+      "committed": "2026-10-10T20:15:09+02:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "Remove OverflowPolicy"
+    },
+    {
+      "sha": "9c8c3067f923eaf8611a064c2e06c8e79eccc958",
+      "author": "LuisFigueroaG",
+      "authored": "2026-10-07T22:54:01-03:00",
+      "committer": "oroulet",
+      "committed": "2026-10-10T20:14:56+02:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "Fix IsAbstract and Symmetric defaults of standard reference and variable types"
+    },
+    {
+      "sha": "f8be731dfc202513e74b7d77dfd879af1a6193a1",
+      "author": "Sankalp Thakur",
+      "authored": "2026-10-07T12:26:17+04:00",
+      "committer": "GitHub",
+      "committed": "2026-10-07T10:26:17+02:00",
+      "local_signature": "E",
+      "merge": false,
+      "subject": "fix: set event filter TypeDefinitionId to the defining EventType (#2034)"
+    },
+    {
+      "sha": "fa9a3f11afb074f69927a6c448916b4872ac54f8",
+      "author": "Igor Davinci",
+      "authored": "2026-10-05T20:44:17+02:00",
+      "committer": "oroulet",
+      "committed": "2026-10-07T10:25:01+02:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "Compare certificate DNS names case-insensitively"
+    },
+    {
+      "sha": "7224da6140e96f6cc1462809661bc8e1b11fbd27",
+      "author": "Igor Davinci",
+      "authored": "2026-10-05T20:47:38+02:00",
+      "committer": "oroulet",
+      "committed": "2026-10-07T10:24:34+02:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "Reject a repeated Hello on the same server connection"
+    },
+    {
+      "sha": "c9541ce4d7014aeed951a92bc4891608b92e450c",
+      "author": "JR",
+      "authored": "2026-10-06T22:18:39+02:00",
+      "committer": "oroulet",
+      "committed": "2026-10-07T10:23:59+02:00",
+      "local_signature": "N",
+      "merge": false,
+      "subject": "Stop swapping send and receive buffer sizes in the Hello/Acknowledge exchange"
+    }
+  ],
+  "files": [
+    {
+      "status": "M",
+      "path": ".github/workflows/python-package.yml",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": ".github/workflows/release.yml",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "README.md",
+      "kind": "documentation",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/__init__.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/client/__init__.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/client/client.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/client/ha/common.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/client/ha/ha_client.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "A",
+      "path": "asyncua/client/reverse_connect/__init__.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "A",
+      "path": "asyncua/client/reverse_connect/rc_client.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "A",
+      "path": "asyncua/client/reverse_connect/rc_server.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/client/ua_client.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/client/ua_session.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/common/connection.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/common/event_objects.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/common/events.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/common/manage_nodes.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/common/node.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/common/statemachine.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/common/structures.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/common/structures104.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/common/subscription.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/common/type_dictionary_builder.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/common/ua_utils.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/common/xmlexporter.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/common/xmlimporter.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/common/xmlparser.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/crypto/cert_gen.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/crypto/permission_rules.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/crypto/uacrypto.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/crypto/validator.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/observer.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/pubsub/dataset.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/pubsub/information_model.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/pubsub/pubsub.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/pubsub/reader.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/pubsub/utils.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/pubsub/writer.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/server/address_space.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/server/binary_server_asyncio.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "A",
+      "path": "asyncua/server/browse_continuation.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/server/event_generator.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/server/history.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/server/history_sql.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "A",
+      "path": "asyncua/server/index_range.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/server/internal_server.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/server/internal_session.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/server/internal_subscription.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/server/monitored_item_service.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "A",
+      "path": "asyncua/server/reverse_connect.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/server/server.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/server/standard_address_space/standard_address_space_services.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/server/standard_address_space/standard_address_space_services_1.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/server/standard_address_space/standard_address_space_services_10.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/server/standard_address_space/standard_address_space_services_11.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/server/standard_address_space/standard_address_space_services_12.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/server/standard_address_space/standard_address_space_services_13.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/server/standard_address_space/standard_address_space_services_14.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/server/standard_address_space/standard_address_space_services_15.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/server/standard_address_space/standard_address_space_services_16.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/server/standard_address_space/standard_address_space_services_17.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/server/standard_address_space/standard_address_space_services_18.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/server/standard_address_space/standard_address_space_services_19.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/server/standard_address_space/standard_address_space_services_2.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/server/standard_address_space/standard_address_space_services_20.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/server/standard_address_space/standard_address_space_services_21.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/server/standard_address_space/standard_address_space_services_22.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/server/standard_address_space/standard_address_space_services_23.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/server/standard_address_space/standard_address_space_services_24.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/server/standard_address_space/standard_address_space_services_25.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/server/standard_address_space/standard_address_space_services_3.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/server/standard_address_space/standard_address_space_services_4.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/server/standard_address_space/standard_address_space_services_5.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/server/standard_address_space/standard_address_space_services_6.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/server/standard_address_space/standard_address_space_services_7.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/server/standard_address_space/standard_address_space_services_8.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/server/standard_address_space/standard_address_space_services_9.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/server/subscription_service.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/server/uaprocessor.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/server/user_managers.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/sync.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/tools.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/ua/__init__.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/ua/attribute_ids.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "A",
+      "path": "asyncua/ua/node_ids.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "A",
+      "path": "asyncua/ua/node_ids.pyi",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/ua/object_ids.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/ua/status_codes.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/ua/ua_binary.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/ua/uaerrors/_auto.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/ua/uaprotocol_auto.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/ua/uaprotocol_hand.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "asyncua/ua/uatypes.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "docs/usage/client/overview.rst",
+      "kind": "documentation",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "docs/usage/get-started/minimal-server.rst",
+      "kind": "documentation",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "examples/client-cert-chain.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "A",
+      "path": "examples/client-reverse-connection.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "examples/client_to_prosys_cert.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "examples/client_to_uanet_alarm_conditions.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "examples/ha_client-example.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "examples/perf-client.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "examples/server-custom-struct-name-collision.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "examples/server-custom-structures-and-enums.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "examples/server-datavalue-history.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "examples/server-events-history.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "examples/server-events.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "examples/server-example.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "examples/server-extension-object-as-method-argument.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "examples/server-instantiate-object.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "examples/server-methods.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "examples/server-ua-python-mirror.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "examples/server-woodworking.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "examples/server-xmlexporter.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "examples/statemachine-example.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "examples/sync/server-example.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "nodeset",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "pyproject.toml",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "schemas/generate_address_space.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "schemas/generate_event_objects.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "schemas/generate_ids.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "schemas/generate_protocol_python.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "schemas/generate_statuscode.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "test_external_server.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "tests/conftest.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "A",
+      "path": "tests/custom_uinteger_option_set.xml",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "tests/test_auto_reconnect.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "A",
+      "path": "tests/test_browse_next.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "tests/test_client.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "tests/test_client_cert_chain.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "tests/test_common.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "tests/test_connections.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "tests/test_crypto_connect.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "tests/test_custom_structures.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "A",
+      "path": "tests/test_datatype_loading.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "tests/test_gen_certificates.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "tests/test_ha_client.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "tests/test_history.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "tests/test_history_events.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "tests/test_history_limits.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "A",
+      "path": "tests/test_history_sql_event_fields.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "A",
+      "path": "tests/test_history_sql_event_retention.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "tests/test_history_update.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "A",
+      "path": "tests/test_index_range.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "A",
+      "path": "tests/test_node_deletion_callbacks.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "tests/test_observer.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "tests/test_password.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "tests/test_permissions.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "A",
+      "path": "tests/test_publish_notification_limit.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "tests/test_pubsub.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "A",
+      "path": "tests/test_read_timestamps.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "tests/test_request_limiter.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "A",
+      "path": "tests/test_reverse_connect.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "A",
+      "path": "tests/test_reverse_connect_client.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "tests/test_server.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "tests/test_server_limits.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "tests/test_server_status.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "A",
+      "path": "tests/test_session_authentication.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "A",
+      "path": "tests/test_session_management.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "tests/test_standard_address_space.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "tests/test_subscription_iterator.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "tests/test_subscriptions.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "tests/test_sync.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "tests/test_tools.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "tests/test_truststore.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "tests/test_unit.py",
+      "kind": "software",
+      "in_project": true
+    },
+    {
+      "status": "M",
+      "path": "tests/test_xml.py",
+      "kind": "software",
+      "in_project": true
+    }
+  ],
+  "counts": {
+    "commits": 185,
+    "files": 166,
+    "project_files": 166,
+    "software": 163,
+    "documentation": 3
+  }
+}

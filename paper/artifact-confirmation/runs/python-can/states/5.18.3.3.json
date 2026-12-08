@@ -1,0 +1,15 @@
+{
+  "artifact": "5.18.3.3",
+  "state": "P",
+  "files": [
+    "tests/junit.xml",
+    "tests/test.log"
+  ],
+  "summary": {
+    "timestamps": [
+      "2026-12-07T22:54:42.144419+03:00"
+    ]
+  },
+  "note": "журнал: время запуска, результат и длительность каждого теста (JUnit) и вывод запуска",
+  "producer": "junit"
+}

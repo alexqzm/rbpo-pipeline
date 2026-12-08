@@ -1,0 +1,45 @@
+{
+  "role": "build",
+  "command": "python -m pip install build==1.6.1 && python -m build --outdir dist .",
+  "project_dir": "/home/claude/run/ws/asyncua/src",
+  "dist": "dist",
+  "head": "7717f5d97e9f70f3022bbab8c87691e3dab843b0",
+  "source_date_epoch": "1796569913",
+  "started": "2026-12-07T20:11:22Z",
+  "finished": "2026-12-07T20:11:25Z",
+  "duration_s": 3.2,
+  "exit_code": 0,
+  "log_sha256": "41f1370f86c81bcca66b8774d6d3fa34efd5abbbefa26bd39bba88b59f3b38a6",
+  "outputs": [
+    {
+      "path": "asyncua-2.2.0-py3-none-any.whl",
+      "sha256": "8013e3f5e56ee98518f9cb93e25575762eacd4d04d36bd6a3c08c3244578997e",
+      "size": 994473
+    },
+    {
+      "path": "asyncua-2.2.0.tar.gz",
+      "sha256": "83519eab8de14034e809364e6e1c12626628f0141efeb8fe5f94034a134d0027",
+      "size": 897788
+    }
+  ],
+  "runner": {
+    "RUNNER_NAME": "",
+    "RUNNER_OS": "",
+    "RUNNER_ARCH": "",
+    "RUNNER_ENVIRONMENT": "",
+    "ImageOS": "",
+    "ImageVersion": ""
+  },
+  "run": {
+    "GITHUB_REPOSITORY": "FreeOpcUa/opcua-asyncio",
+    "GITHUB_SHA": "",
+    "GITHUB_REF": "refs/tags/v2.2.0",
+    "GITHUB_RUN_ID": "",
+    "GITHUB_RUN_ATTEMPT": "",
+    "GITHUB_WORKFLOW_REF": "",
+    "GITHUB_JOB": "",
+    "GITHUB_EVENT_NAME": "push",
+    "GITHUB_ACTOR": "",
+    "GITHUB_SERVER_URL": ""
+  }
+}

@@ -1,0 +1,101 @@
+# Манифест свидетельств РБПО, сформирован rbpo-pipeline; проверка: rbpo-evidence check manifest.yaml
+schema: rbpo-evidence/manifest/v1
+project: FreeOpcUa/opcua-asyncio v2.2.0
+standard: ГОСТ Р 56939-2024
+source:
+  generator: rbpo-pipeline 0.1.0
+  repository: FreeOpcUa/opcua-asyncio
+  commit: ''
+  ref: refs/tags/v2.2.0
+  run: ''
+scope:
+  exclude: []
+artifacts:
+  5.4.3.3:
+    state: P
+    evidence: git
+    note: 'выпуск: предыдущий тег..текущий тег; коммитов 185, изменённых файлов 166 в репозитории (ПО 163, документация 3)'
+    ref: source/changes.json
+    sha256: af13db655d2f154b5053f5527888f80e46f41283cb235da1b5c625449ca4d731
+  5.10.3.2:
+    state: P
+    evidence: rbpo-pipeline
+    note: 'инструменты: Semgrep OSS 1.182.1; языки: Bash, Dockerfile, Python'
+    ref: sast/tools.json
+    sha256: 3b8f427f2d6585509318e1f7c87f3b0a8e4f73d4cbf9609960c5b71308b25143
+  5.10.3.3:
+    state: P
+    evidence: semgrep
+    note: набор правил «semgrep-rules 8eb1ac1, правила */security/ (python, c, bash, javascript, typescript, dockerfile)», правил 464, порог «error»
+    ref: sast/config.json
+    sha256: d1891d416fdecc0ed2996d5ffbca79e3ea89d6bec8178537d80eeba71b71f22c
+  5.10.3.4:
+    state: F
+    evidence: semgrep
+    note: 'срабатываний не ниже уровня «error» без решения или подтверждённых: 25; нужна разметка в файле решений или исправление'
+    ref: sast/semgrep.triaged.sarif
+    sha256: e5917f623854f261d32d1ea277d3d7fad9996dae6eb6b260e06f61b3fef456c9
+  5.12.3.2:
+    state: P
+    evidence: rbpo-pipeline
+    note: 'Ubuntu 24.04.5 LTS, Python 3.13.18; версии инструментов совпадают с закреплёнными; не запускались: clamav, grype'
+    ref: env/environment.json
+    sha256: 6378670d7d3edec975293980868ac5aba2bd7dafbc89252b00aeb2974924c8e6
+  5.13.3.4:
+    state: P
+    evidence: rbpo-pipeline
+    note: 'журнал сборки и сведения о ней: команда, время, код завершения 0, SHA-256 журнала и 2 результатов; целостность журнала защищена аттестацией комплекта свидетельств'
+    ref: build/build.log
+    sha256: 41f1370f86c81bcca66b8774d6d3fa34efd5abbbefa26bd39bba88b59f3b38a6
+  5.13.3.5:
+    state: N
+    evidence: rbpo-pipeline
+    note: шаг конвейера не выполнялся
+  5.13.3.6:
+    state: P
+    evidence: rbpo-pipeline
+    note: две независимые сборки дали побитово одинаковые результаты (2)
+    ref: verify/repro.json
+    sha256: a5b8e2732e393e4e79d36d55d49c83ef4ba4838107cb3fa0c317a52497dd95b0
+  5.14.3.3:
+    state: P
+    evidence: git
+    note: 'коммит 7717f5d97e9f, дерево 32f7c19e38b7; подписи: проверено 0, без подписи 158, не проверяется 27, недействительно 0 (политика report)'
+    ref: source/integrity.json
+    sha256: 82361ca5c0d57980fa5b2b01bacbc93808b588b67bd4cfdc57ed398c1a81117e
+  5.16.3.2:
+    state: P
+    evidence: syft
+    note: 'компонентов с указанием версии и источника (purl): 9'
+    ref: sca/sbom.cdx.json
+    sha256: ae54aa26ec3372cda7ff87e0932ed9c305f4069654a400fa3bf96a274fe5fcfd
+  5.16.3.4:
+    state: N
+    evidence: grype
+    note: анализ известных уязвимостей не выполнялся
+  5.17.3.5:
+    state: N
+    evidence: rbpo-pipeline
+    note: шаг конвейера не выполнялся
+  5.18.3.2:
+    state: F
+    evidence: junit
+    note: 'тестов 1241, не прошли 2: tests.test_xml::test_xml_import_companion_specifications[client], tests.test_xml::test_xml_import_companion_specifications[server]'
+    ref: tests/junit.xml
+    sha256: d2876110efc52b8fb618214dfa06982fde421f3c833a364f1ce06a2503c8c6d9
+  5.18.3.3:
+    state: P
+    evidence: junit
+    note: 'журнал: время запуска, результат и длительность каждого теста (JUnit) и вывод запуска'
+    ref: tests/junit.xml
+    sha256: d2876110efc52b8fb618214dfa06982fde421f3c833a364f1ce06a2503c8c6d9
+  5.20.3.2:
+    state: F
+    evidence: rbpo-pipeline
+    note: 'неустранённых ошибок без решения о влиянии на безопасность: 27'
+    ref: release/unresolved.json
+    sha256: 7ea4ac1fa4dc6cd1d1414452361902e47432e35ae669787b9a7ecf5e108b3bd2
+  5.20.3.4:
+    state: N
+    evidence: gh
+    note: 'проверка аттестаций не выполнялась: аттестации происхождения создаются только в GitHub Actions'

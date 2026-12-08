@@ -1,0 +1,830 @@
+# rbpo-pipeline build-run (rebuild) 2026-12-07T19:53:40Z
+# command: python -m pip install build==1.6.1 && python -m build --outdir dist .
+# SOURCE_DATE_EPOCH=1796373501
+Collecting build==1.6.1
+  Using cached build-1.6.1-py3-none-any.whl.metadata (5.6 kB)
+Collecting packaging>=24.0 (from build==1.6.1)
+  Using cached packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Collecting pyproject_hooks (from build==1.6.1)
+  Using cached pyproject_hooks-1.3.3-py3-none-any.whl.metadata (1.3 kB)
+Using cached build-1.6.1-py3-none-any.whl (31 kB)
+Using cached packaging-26.4-py3-none-any.whl (140 kB)
+Using cached pyproject_hooks-1.3.3-py3-none-any.whl (10 kB)
+Installing collected packages: pyproject_hooks, packaging, build
+
+Successfully installed build-1.6.1 packaging-26.4 pyproject_hooks-1.3.3
+* Creating isolated environment: venv+pip...
+* Installing packages in isolated environment:
+  - setuptools>=68
+  - setuptools_scm>=8
+* Getting build dependencies for sdist...
+running egg_info
+creating src/cantools.egg-info
+writing src/cantools.egg-info/PKG-INFO
+writing dependency_links to src/cantools.egg-info/dependency_links.txt
+writing entry points to src/cantools.egg-info/entry_points.txt
+writing requirements to src/cantools.egg-info/requires.txt
+writing top-level names to src/cantools.egg-info/top_level.txt
+writing manifest file 'src/cantools.egg-info/SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+warning: no files found matching 'Makefile'
+adding license file 'LICENSE'
+writing manifest file 'src/cantools.egg-info/SOURCES.txt'
+WARNING `project.license` as a TOML table is deprecated
+!!
+
+        ********************************************************************************
+        Please use a simple string containing a SPDX expression for `project.license`. You can also use `project.license-files`. (Both options available on setuptools>=77.0.0).
+
+        By 2027-Feb-18, you need to update your project and remove deprecated calls
+        or your builds will no longer be supported.
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+WARNING License classifiers are deprecated.
+!!
+
+        ********************************************************************************
+        Please consider removing the following classifiers in favor of a SPDX license expression:
+
+        License :: OSI Approved :: MIT License
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+WARNING License classifiers are deprecated.
+!!
+
+        ********************************************************************************
+        Please consider removing the following classifiers in favor of a SPDX license expression:
+
+        License :: OSI Approved :: MIT License
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+* Installed build dependency versions:
+  - setuptools==84.2.1
+  - setuptools-scm==10.3.4
+* Building sdist...
+running sdist
+running egg_info
+writing src/cantools.egg-info/PKG-INFO
+writing dependency_links to src/cantools.egg-info/dependency_links.txt
+writing entry points to src/cantools.egg-info/entry_points.txt
+writing requirements to src/cantools.egg-info/requires.txt
+writing top-level names to src/cantools.egg-info/top_level.txt
+reading manifest template 'MANIFEST.in'
+warning: no files found matching 'Makefile'
+adding license file 'LICENSE'
+writing manifest file 'src/cantools.egg-info/SOURCES.txt'
+running check
+creating cantools-45.3.1
+creating cantools-45.3.1/.github
+creating cantools-45.3.1/.github/workflows
+creating cantools-45.3.1/docs
+creating cantools-45.3.1/examples
+creating cantools-45.3.1/examples/dbc_io
+creating cantools-45.3.1/examples/diagnostics
+creating cantools-45.3.1/examples/motor_tester
+creating cantools-45.3.1/src/cantools
+creating cantools-45.3.1/src/cantools.egg-info
+creating cantools-45.3.1/src/cantools/autosar
+creating cantools-45.3.1/src/cantools/database
+creating cantools-45.3.1/src/cantools/database/can
+creating cantools-45.3.1/src/cantools/database/can/formats
+creating cantools-45.3.1/src/cantools/database/can/formats/arxml
+creating cantools-45.3.1/src/cantools/database/can/formats/dbc
+creating cantools-45.3.1/src/cantools/database/diagnostics
+creating cantools-45.3.1/src/cantools/database/diagnostics/formats
+creating cantools-45.3.1/src/cantools/subparsers
+creating cantools-45.3.1/src/cantools/subparsers/dump
+creating cantools-45.3.1/tests
+creating cantools-45.3.1/tests/files/arxml
+creating cantools-45.3.1/tests/files/c_source
+creating cantools-45.3.1/tests/files/cdd
+creating cantools-45.3.1/tests/files/dbc
+creating cantools-45.3.1/tests/files/kcd
+creating cantools-45.3.1/tests/files/sym
+creating cantools-45.3.1/tests/test_c_code
+creating cantools-45.3.1/tests/test_c_code/test_framework
+copying files to cantools-45.3.1...
+copying .gitattributes -> cantools-45.3.1
+copying .gitignore -> cantools-45.3.1
+copying .readthedocs.yml -> cantools-45.3.1
+copying LICENSE -> cantools-45.3.1
+copying MANIFEST.in -> cantools-45.3.1
+copying README.rst -> cantools-45.3.1
+copying pyproject.toml -> cantools-45.3.1
+copying tox.ini -> cantools-45.3.1
+copying .github/FUNDING.yml -> cantools-45.3.1/.github
+copying .github/dependabot.yml -> cantools-45.3.1/.github
+copying .github/release.yml -> cantools-45.3.1/.github
+copying .github/workflows/pythonpackage.yml -> cantools-45.3.1/.github/workflows
+copying docs/Makefile -> cantools-45.3.1/docs
+copying docs/conf.py -> cantools-45.3.1/docs
+copying docs/index.rst -> cantools-45.3.1/docs
+copying docs/make.bat -> cantools-45.3.1/docs
+copying docs/monitor.png -> cantools-45.3.1/docs
+copying docs/plot-1.png -> cantools-45.3.1/docs
+copying docs/plot-2-axes.png -> cantools-45.3.1/docs
+copying docs/plot-2-subplots.png -> cantools-45.3.1/docs
+copying docs/plot-seaborn.png -> cantools-45.3.1/docs
+copying docs/requirements.txt -> cantools-45.3.1/docs
+copying examples/hello_world.py -> cantools-45.3.1/examples
+copying examples/dbc_io/dbc_input.dbc -> cantools-45.3.1/examples/dbc_io
+copying examples/dbc_io/main.py -> cantools-45.3.1/examples/dbc_io
+copying examples/diagnostics/did.py -> cantools-45.3.1/examples/diagnostics
+copying examples/motor_tester/README.rst -> cantools-45.3.1/examples/motor_tester
+copying examples/motor_tester/main.py -> cantools-45.3.1/examples/motor_tester
+copying examples/motor_tester/motor.py -> cantools-45.3.1/examples/motor_tester
+copying examples/motor_tester/system.kcd -> cantools-45.3.1/examples/motor_tester
+copying src/cantools/__init__.py -> cantools-45.3.1/src/cantools
+copying src/cantools/__main__.py -> cantools-45.3.1/src/cantools
+copying src/cantools/errors.py -> cantools-45.3.1/src/cantools
+copying src/cantools/j1939.py -> cantools-45.3.1/src/cantools
+copying src/cantools/logreader.py -> cantools-45.3.1/src/cantools
+copying src/cantools/py.typed -> cantools-45.3.1/src/cantools
+copying src/cantools/tester.py -> cantools-45.3.1/src/cantools
+copying src/cantools/typechecking.py -> cantools-45.3.1/src/cantools
+copying src/cantools.egg-info/PKG-INFO -> cantools-45.3.1/src/cantools.egg-info
+copying src/cantools.egg-info/SOURCES.txt -> cantools-45.3.1/src/cantools.egg-info
+copying src/cantools.egg-info/dependency_links.txt -> cantools-45.3.1/src/cantools.egg-info
+copying src/cantools.egg-info/entry_points.txt -> cantools-45.3.1/src/cantools.egg-info
+copying src/cantools.egg-info/requires.txt -> cantools-45.3.1/src/cantools.egg-info
+copying src/cantools.egg-info/scm_file_list.json -> cantools-45.3.1/src/cantools.egg-info
+copying src/cantools.egg-info/scm_version.json -> cantools-45.3.1/src/cantools.egg-info
+copying src/cantools.egg-info/top_level.txt -> cantools-45.3.1/src/cantools.egg-info
+copying src/cantools/autosar/__init__.py -> cantools-45.3.1/src/cantools/autosar
+copying src/cantools/autosar/end_to_end.py -> cantools-45.3.1/src/cantools/autosar
+copying src/cantools/autosar/secoc.py -> cantools-45.3.1/src/cantools/autosar
+copying src/cantools/autosar/snakeauth.py -> cantools-45.3.1/src/cantools/autosar
+copying src/cantools/database/__init__.py -> cantools-45.3.1/src/cantools/database
+copying src/cantools/database/conversion.py -> cantools-45.3.1/src/cantools/database
+copying src/cantools/database/errors.py -> cantools-45.3.1/src/cantools/database
+copying src/cantools/database/namedsignalvalue.py -> cantools-45.3.1/src/cantools/database
+copying src/cantools/database/utils.py -> cantools-45.3.1/src/cantools/database
+copying src/cantools/database/can/__init__.py -> cantools-45.3.1/src/cantools/database/can
+copying src/cantools/database/can/bus.py -> cantools-45.3.1/src/cantools/database/can
+copying src/cantools/database/can/c_source.py -> cantools-45.3.1/src/cantools/database/can
+copying src/cantools/database/can/database.py -> cantools-45.3.1/src/cantools/database/can
+copying src/cantools/database/can/internal_database.py -> cantools-45.3.1/src/cantools/database/can
+copying src/cantools/database/can/message.py -> cantools-45.3.1/src/cantools/database/can
+copying src/cantools/database/can/node.py -> cantools-45.3.1/src/cantools/database/can
+copying src/cantools/database/can/signal.py -> cantools-45.3.1/src/cantools/database/can
+copying src/cantools/database/can/signal_group.py -> cantools-45.3.1/src/cantools/database/can
+copying src/cantools/database/can/formats/__init__.py -> cantools-45.3.1/src/cantools/database/can/formats
+copying src/cantools/database/can/formats/kcd.py -> cantools-45.3.1/src/cantools/database/can/formats
+copying src/cantools/database/can/formats/sym.py -> cantools-45.3.1/src/cantools/database/can/formats
+copying src/cantools/database/can/formats/utils.py -> cantools-45.3.1/src/cantools/database/can/formats
+copying src/cantools/database/can/formats/arxml/__init__.py -> cantools-45.3.1/src/cantools/database/can/formats/arxml
+copying src/cantools/database/can/formats/arxml/bus_specifics.py -> cantools-45.3.1/src/cantools/database/can/formats/arxml
+copying src/cantools/database/can/formats/arxml/database_specifics.py -> cantools-45.3.1/src/cantools/database/can/formats/arxml
+copying src/cantools/database/can/formats/arxml/ecu_extract_loader.py -> cantools-45.3.1/src/cantools/database/can/formats/arxml
+copying src/cantools/database/can/formats/arxml/end_to_end_properties.py -> cantools-45.3.1/src/cantools/database/can/formats/arxml
+copying src/cantools/database/can/formats/arxml/message_specifics.py -> cantools-45.3.1/src/cantools/database/can/formats/arxml
+copying src/cantools/database/can/formats/arxml/node_specifics.py -> cantools-45.3.1/src/cantools/database/can/formats/arxml
+copying src/cantools/database/can/formats/arxml/secoc_properties.py -> cantools-45.3.1/src/cantools/database/can/formats/arxml
+copying src/cantools/database/can/formats/arxml/system_loader.py -> cantools-45.3.1/src/cantools/database/can/formats/arxml
+copying src/cantools/database/can/formats/arxml/utils.py -> cantools-45.3.1/src/cantools/database/can/formats/arxml
+copying src/cantools/database/can/formats/dbc/__init__.py -> cantools-45.3.1/src/cantools/database/can/formats/dbc
+copying src/cantools/database/can/formats/dbc/dbc_attribute.py -> cantools-45.3.1/src/cantools/database/can/formats/dbc
+copying src/cantools/database/can/formats/dbc/dbc_attribute_definition.py -> cantools-45.3.1/src/cantools/database/can/formats/dbc
+copying src/cantools/database/can/formats/dbc/dbc_environment_variable.py -> cantools-45.3.1/src/cantools/database/can/formats/dbc
+copying src/cantools/database/can/formats/dbc/dbc_loader.py -> cantools-45.3.1/src/cantools/database/can/formats/dbc
+copying src/cantools/database/can/formats/dbc/dbc_specifics.py -> cantools-45.3.1/src/cantools/database/can/formats/dbc
+copying src/cantools/database/can/formats/dbc/dbc_writer.py -> cantools-45.3.1/src/cantools/database/can/formats/dbc
+copying src/cantools/database/diagnostics/__init__.py -> cantools-45.3.1/src/cantools/database/diagnostics
+copying src/cantools/database/diagnostics/data.py -> cantools-45.3.1/src/cantools/database/diagnostics
+copying src/cantools/database/diagnostics/database.py -> cantools-45.3.1/src/cantools/database/diagnostics
+copying src/cantools/database/diagnostics/did.py -> cantools-45.3.1/src/cantools/database/diagnostics
+copying src/cantools/database/diagnostics/internal_database.py -> cantools-45.3.1/src/cantools/database/diagnostics
+copying src/cantools/database/diagnostics/formats/__init__.py -> cantools-45.3.1/src/cantools/database/diagnostics/formats
+copying src/cantools/database/diagnostics/formats/cdd.py -> cantools-45.3.1/src/cantools/database/diagnostics/formats
+copying src/cantools/subparsers/__init__.py -> cantools-45.3.1/src/cantools/subparsers
+copying src/cantools/subparsers/__utils__.py -> cantools-45.3.1/src/cantools/subparsers
+copying src/cantools/subparsers/convert.py -> cantools-45.3.1/src/cantools/subparsers
+copying src/cantools/subparsers/decode.py -> cantools-45.3.1/src/cantools/subparsers
+copying src/cantools/subparsers/generate_c_source.py -> cantools-45.3.1/src/cantools/subparsers
+copying src/cantools/subparsers/list.py -> cantools-45.3.1/src/cantools/subparsers
+copying src/cantools/subparsers/monitor.py -> cantools-45.3.1/src/cantools/subparsers
+copying src/cantools/subparsers/plot.py -> cantools-45.3.1/src/cantools/subparsers
+copying src/cantools/subparsers/dump/__init__.py -> cantools-45.3.1/src/cantools/subparsers/dump
+copying src/cantools/subparsers/dump/formatting.py -> cantools-45.3.1/src/cantools/subparsers/dump
+copying tests/__init__.py -> cantools-45.3.1/tests
+copying tests/conftest.py -> cantools-45.3.1/tests
+copying tests/test_autosar.py -> cantools-45.3.1/tests
+copying tests/test_command_line.py -> cantools-45.3.1/tests
+copying tests/test_conversion.py -> cantools-45.3.1/tests
+copying tests/test_convert.py -> cantools-45.3.1/tests
+copying tests/test_database.py -> cantools-45.3.1/tests
+copying tests/test_database_merge.py -> cantools-45.3.1/tests
+copying tests/test_database_utils.py -> cantools-45.3.1/tests
+copying tests/test_dbc_display_text.py -> cantools-45.3.1/tests
+copying tests/test_diagnostics_database.py -> cantools-45.3.1/tests
+copying tests/test_dump.py -> cantools-45.3.1/tests
+copying tests/test_list.py -> cantools-45.3.1/tests
+copying tests/test_logreader.py -> cantools-45.3.1/tests
+copying tests/test_monitor.py -> cantools-45.3.1/tests
+copying tests/test_plot.py -> cantools-45.3.1/tests
+copying tests/test_plot_unittests.py -> cantools-45.3.1/tests
+copying tests/test_plot_without_mock.py -> cantools-45.3.1/tests
+copying tests/test_sym_hex_numbers.py -> cantools-45.3.1/tests
+copying tests/test_tester.py -> cantools-45.3.1/tests
+copying tests/test_tester_multiplexed.py -> cantools-45.3.1/tests
+copying tests/files/arxml/compu_method_no_category.arxml -> cantools-45.3.1/tests/files/arxml
+copying tests/files/arxml/ecu-extract-4.2.arxml -> cantools-45.3.1/tests/files/arxml
+copying tests/files/arxml/system-3.2.3.arxml -> cantools-45.3.1/tests/files/arxml
+copying tests/files/arxml/system-4.2.arxml -> cantools-45.3.1/tests/files/arxml
+copying tests/files/arxml/system-DAI-3.1.2.arxml -> cantools-45.3.1/tests/files/arxml
+copying tests/files/arxml/system-bad-root-tag-4.2.arxml -> cantools-45.3.1/tests/files/arxml
+copying tests/files/arxml/system-dangling-reference-4.2.arxml -> cantools-45.3.1/tests/files/arxml
+copying tests/files/arxml/system-float-limits-missing-compu-scale-4.2.arxml -> cantools-45.3.1/tests/files/arxml
+copying tests/files/arxml/system-float-values.arxml -> cantools-45.3.1/tests/files/arxml
+copying tests/files/arxml/system-illegal-namespace-4.2.arxml -> cantools-45.3.1/tests/files/arxml
+copying tests/files/arxml/system-illegal-root-4.2.arxml -> cantools-45.3.1/tests/files/arxml
+copying tests/files/arxml/system-illegal-version-4.2.2.1.0.arxml -> cantools-45.3.1/tests/files/arxml
+copying tests/files/arxml/system-missing-denominator-4.2.arxml -> cantools-45.3.1/tests/files/arxml
+copying tests/files/arxml/system-missing-factor-4.2.arxml -> cantools-45.3.1/tests/files/arxml
+copying tests/files/arxml/system-missing-rational-4.2.arxml -> cantools-45.3.1/tests/files/arxml
+copying tests/files/c_source/abs.c -> cantools-45.3.1/tests/files/c_source
+copying tests/files/c_source/abs.h -> cantools-45.3.1/tests/files/c_source
+copying tests/files/c_source/camel_case_empty.c -> cantools-45.3.1/tests/files/c_source
+copying tests/files/c_source/camel_case_empty.h -> cantools-45.3.1/tests/files/c_source
+copying tests/files/c_source/choices.c -> cantools-45.3.1/tests/files/c_source
+copying tests/files/c_source/choices.h -> cantools-45.3.1/tests/files/c_source
+copying tests/files/c_source/floating_point.c -> cantools-45.3.1/tests/files/c_source
+copying tests/files/c_source/floating_point.h -> cantools-45.3.1/tests/files/c_source
+copying tests/files/c_source/floating_point_bit_fields.c -> cantools-45.3.1/tests/files/c_source
+copying tests/files/c_source/floating_point_bit_fields.h -> cantools-45.3.1/tests/files/c_source
+copying tests/files/c_source/floating_point_use_float.c -> cantools-45.3.1/tests/files/c_source
+copying tests/files/c_source/floating_point_use_float.h -> cantools-45.3.1/tests/files/c_source
+copying tests/files/c_source/letter_terminated_can_id_6_0.c -> cantools-45.3.1/tests/files/c_source
+copying tests/files/c_source/letter_terminated_can_id_6_0.h -> cantools-45.3.1/tests/files/c_source
+copying tests/files/c_source/min_max_only_6_0.c -> cantools-45.3.1/tests/files/c_source
+copying tests/files/c_source/min_max_only_6_0.h -> cantools-45.3.1/tests/files/c_source
+copying tests/files/c_source/motohawk.c -> cantools-45.3.1/tests/files/c_source
+copying tests/files/c_source/motohawk.h -> cantools-45.3.1/tests/files/c_source
+copying tests/files/c_source/motohawk_bit_fields.c -> cantools-45.3.1/tests/files/c_source
+copying tests/files/c_source/motohawk_bit_fields.h -> cantools-45.3.1/tests/files/c_source
+copying tests/files/c_source/motohawk_no_floating_point_numbers.c -> cantools-45.3.1/tests/files/c_source
+copying tests/files/c_source/motohawk_no_floating_point_numbers.h -> cantools-45.3.1/tests/files/c_source
+copying tests/files/c_source/motohawk_sender_node.c -> cantools-45.3.1/tests/files/c_source
+copying tests/files/c_source/motohawk_sender_node.h -> cantools-45.3.1/tests/files/c_source
+copying tests/files/c_source/motohawk_sender_node_no_floating_point_numbers.c -> cantools-45.3.1/tests/files/c_source
+copying tests/files/c_source/motohawk_sender_node_no_floating_point_numbers.h -> cantools-45.3.1/tests/files/c_source
+copying tests/files/c_source/motohawk_use_round.c -> cantools-45.3.1/tests/files/c_source
+copying tests/files/c_source/motohawk_use_round.h -> cantools-45.3.1/tests/files/c_source
+copying tests/files/c_source/multiplex.c -> cantools-45.3.1/tests/files/c_source
+copying tests/files/c_source/multiplex.h -> cantools-45.3.1/tests/files/c_source
+copying tests/files/c_source/multiplex_2.c -> cantools-45.3.1/tests/files/c_source
+copying tests/files/c_source/multiplex_2.h -> cantools-45.3.1/tests/files/c_source
+copying tests/files/c_source/multiplex_2_fuzzer.c -> cantools-45.3.1/tests/files/c_source
+copying tests/files/c_source/multiplex_2_fuzzer.h -> cantools-45.3.1/tests/files/c_source
+copying tests/files/c_source/multiplex_2_fuzzer.mk -> cantools-45.3.1/tests/files/c_source
+copying tests/files/c_source/my_database_name.c -> cantools-45.3.1/tests/files/c_source
+copying tests/files/c_source/my_database_name.h -> cantools-45.3.1/tests/files/c_source
+copying tests/files/c_source/no_signals.c -> cantools-45.3.1/tests/files/c_source
+copying tests/files/c_source/no_signals.h -> cantools-45.3.1/tests/files/c_source
+copying tests/files/c_source/open_actuator.c -> cantools-45.3.1/tests/files/c_source
+copying tests/files/c_source/open_actuator.h -> cantools-45.3.1/tests/files/c_source
+copying tests/files/c_source/open_actuator_no_floating_point_numbers.c -> cantools-45.3.1/tests/files/c_source
+copying tests/files/c_source/open_actuator_no_floating_point_numbers.h -> cantools-45.3.1/tests/files/c_source
+copying tests/files/c_source/open_actuator_sender_node.c -> cantools-45.3.1/tests/files/c_source
+copying tests/files/c_source/open_actuator_sender_node.h -> cantools-45.3.1/tests/files/c_source
+copying tests/files/c_source/open_actuator_sender_node_no_floating_point_numbers.c -> cantools-45.3.1/tests/files/c_source
+copying tests/files/c_source/open_actuator_sender_node_no_floating_point_numbers.h -> cantools-45.3.1/tests/files/c_source
+copying tests/files/c_source/padding_bit_order.c -> cantools-45.3.1/tests/files/c_source
+copying tests/files/c_source/padding_bit_order.h -> cantools-45.3.1/tests/files/c_source
+copying tests/files/c_source/signed.c -> cantools-45.3.1/tests/files/c_source
+copying tests/files/c_source/signed.h -> cantools-45.3.1/tests/files/c_source
+copying tests/files/c_source/signed_bit_fields.c -> cantools-45.3.1/tests/files/c_source
+copying tests/files/c_source/signed_bit_fields.h -> cantools-45.3.1/tests/files/c_source
+copying tests/files/c_source/vehicle.c -> cantools-45.3.1/tests/files/c_source
+copying tests/files/c_source/vehicle.h -> cantools-45.3.1/tests/files/c_source
+copying tests/files/cdd/example-diddatarefs.cdd -> cantools-45.3.1/tests/files/cdd
+copying tests/files/cdd/example.cdd -> cantools-45.3.1/tests/files/cdd
+copying tests/files/cdd/invalid-bo-example.cdd -> cantools-45.3.1/tests/files/cdd
+copying tests/files/cdd/le-example.cdd -> cantools-45.3.1/tests/files/cdd
+copying tests/files/dbc/BU_BO_REL_.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/BU_BO_REL_Message.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/BU_EV_REL_.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/CamelCaseEmpty.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/abs.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/add_two_dbc_files_1.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/add_two_dbc_files_2.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/attribute_Event.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/attributes.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/bad_message_length.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/big_numbers.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/bus_comment.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/bus_comment_bare.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/bus_comment_bare_out.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/bus_fd_baudrate.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/bus_fd_baudrate_alias.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/c_keyword_signal_names.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/choices.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/choices_issue_with_name.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/comments_hex_and_motorola_converted_from_sym.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/cp1252.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/dump_signal_choices.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/emc32.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/empty_choice.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/empty_ns.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/environment_variable_data.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/environment_variable_multiple_access_nodes.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/fd_test.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/fd_test_int.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/floating_point.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/floating_point_use_float.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/foobar.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/is_in_phys_range.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/issue_163_newline.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/issue_168.DBC -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/issue_184_extended_mux_cascaded.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/issue_184_extended_mux_cascaded_dumped.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/issue_184_extended_mux_independent_multiplexors.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/issue_184_extended_mux_independent_multiplexors_dumped.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/issue_184_extended_mux_multiple_values.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/issue_184_extended_mux_multiple_values_dumped.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/issue_199.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/issue_199_extended.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/issue_207_sig_plus.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/issue_228.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/issue_62.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/issue_63.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/issue_636_negative_scaling.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/issue_725.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/issue_784.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/j1939.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/long_names.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/long_names_multiple_relations.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/long_names_multiple_relations_dumped.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/message-dlc-zero.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/mod_name_len_dest.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/mod_name_len_src.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/motohawk.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/motohawk_fd.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/motohawk_use_round.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/motohawk_with_comments.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/msxii_system_can.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/multiple_senders.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/multiplex.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/multiplex_2.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/multiplex_2_dumped.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/multiplex_choices.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/multiplex_choices_dumped.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/multiplex_dumped.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/no_sender.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/no_signals.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/open_actuator.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/padding_bit_order.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/relation_attributes.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/sig_groups.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/sig_groups_del.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/sig_groups_out.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/signed.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/socialledge-written-by-cantools-with-default-sort-signals.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/socialledge-written-by-cantools-with-sort-signals-by-name.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/socialledge-written-by-cantools.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/socialledge.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/string_attribute_escaping.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/test_extended_id_dump.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/test_multiplex_dump.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/timing.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/unquoted_attributes.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/val_table.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/variable_dlc.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/vehicle.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/dbc/vframeformat_int.dbc -> cantools-45.3.1/tests/files/dbc
+copying tests/files/kcd/auto_message_length.kcd -> cantools-45.3.1/tests/files/kcd
+copying tests/files/kcd/bad_message_length.kcd -> cantools-45.3.1/tests/files/kcd
+copying tests/files/kcd/dump.kcd -> cantools-45.3.1/tests/files/kcd
+copying tests/files/kcd/empty.kcd -> cantools-45.3.1/tests/files/kcd
+copying tests/files/kcd/message_layout.kcd -> cantools-45.3.1/tests/files/kcd
+copying tests/files/kcd/signal_range.kcd -> cantools-45.3.1/tests/files/kcd
+copying tests/files/kcd/tester.kcd -> cantools-45.3.1/tests/files/kcd
+copying tests/files/kcd/the_homer.kcd -> cantools-45.3.1/tests/files/kcd
+copying tests/files/kcd/vehicle.kcd -> cantools-45.3.1/tests/files/kcd
+copying tests/files/sym/bad_message_length.sym -> cantools-45.3.1/tests/files/sym
+copying tests/files/sym/big-endian.sym -> cantools-45.3.1/tests/files/sym
+copying tests/files/sym/comments_hex_and_motorola.sym -> cantools-45.3.1/tests/files/sym
+copying tests/files/sym/empty-6.0.sym -> cantools-45.3.1/tests/files/sym
+copying tests/files/sym/empty-enum-6.0.sym -> cantools-45.3.1/tests/files/sym
+copying tests/files/sym/fd-types.sym -> cantools-45.3.1/tests/files/sym
+copying tests/files/sym/issue_138.sym -> cantools-45.3.1/tests/files/sym
+copying tests/files/sym/issue_205.sym -> cantools-45.3.1/tests/files/sym
+copying tests/files/sym/jopp-5.0.sym -> cantools-45.3.1/tests/files/sym
+copying tests/files/sym/jopp-6.0.sym -> cantools-45.3.1/tests/files/sym
+copying tests/files/sym/letter-terminated-can-id-6.0.sym -> cantools-45.3.1/tests/files/sym
+copying tests/files/sym/min-max-only-6.0.sym -> cantools-45.3.1/tests/files/sym
+copying tests/files/sym/multiplexed_variables.sym -> cantools-45.3.1/tests/files/sym
+copying tests/files/sym/receive-6.0.sym -> cantools-45.3.1/tests/files/sym
+copying tests/files/sym/send-6.0.sym -> cantools-45.3.1/tests/files/sym
+copying tests/files/sym/sendreceive-6.0.sym -> cantools-45.3.1/tests/files/sym
+copying tests/files/sym/signal-types-6.0.sym -> cantools-45.3.1/tests/files/sym
+copying tests/files/sym/special-chars-6.0.sym -> cantools-45.3.1/tests/files/sym
+copying tests/files/sym/test_extended_id_dump.sym -> cantools-45.3.1/tests/files/sym
+copying tests/files/sym/test_multiline_enum.sym -> cantools-45.3.1/tests/files/sym
+copying tests/files/sym/test_multiplex_dump.sym -> cantools-45.3.1/tests/files/sym
+copying tests/files/sym/type-extended-cycle-dash-p.sym -> cantools-45.3.1/tests/files/sym
+copying tests/files/sym/variables-color-enum-6.0.sym -> cantools-45.3.1/tests/files/sym
+copying tests/test_c_code/.gitignore -> cantools-45.3.1/tests/test_c_code
+copying tests/test_c_code/CMakeLists.txt -> cantools-45.3.1/tests/test_c_code
+copying tests/test_c_code/test_basic.c -> cantools-45.3.1/tests/test_c_code
+copying tests/test_c_code/test_basic.h -> cantools-45.3.1/tests/test_c_code
+copying tests/test_c_code/test_bit_fields.c -> cantools-45.3.1/tests/test_c_code
+copying tests/test_c_code/test_bit_fields.h -> cantools-45.3.1/tests/test_c_code
+copying tests/test_c_code/test_initial_values.c -> cantools-45.3.1/tests/test_c_code
+copying tests/test_c_code/test_initial_values.h -> cantools-45.3.1/tests/test_c_code
+copying tests/test_c_code/test_runner.c -> cantools-45.3.1/tests/test_c_code
+copying tests/test_c_code/test_framework/CMakeLists.txt -> cantools-45.3.1/tests/test_c_code/test_framework
+copying tests/test_c_code/test_framework/LICENSE.txt -> cantools-45.3.1/tests/test_c_code/test_framework
+copying tests/test_c_code/test_framework/unity.c -> cantools-45.3.1/tests/test_c_code/test_framework
+copying tests/test_c_code/test_framework/unity.h -> cantools-45.3.1/tests/test_c_code/test_framework
+copying tests/test_c_code/test_framework/unity_internals.h -> cantools-45.3.1/tests/test_c_code/test_framework
+Writing cantools-45.3.1/setup.cfg
+Creating tar archive
+removing 'cantools-45.3.1' (and everything under it)
+WARNING `project.license` as a TOML table is deprecated
+!!
+
+        ********************************************************************************
+        Please use a simple string containing a SPDX expression for `project.license`. You can also use `project.license-files`. (Both options available on setuptools>=77.0.0).
+
+        By 2027-Feb-18, you need to update your project and remove deprecated calls
+        or your builds will no longer be supported.
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+WARNING License classifiers are deprecated.
+!!
+
+        ********************************************************************************
+        Please consider removing the following classifiers in favor of a SPDX license expression:
+
+        License :: OSI Approved :: MIT License
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+WARNING License classifiers are deprecated.
+!!
+
+        ********************************************************************************
+        Please consider removing the following classifiers in favor of a SPDX license expression:
+
+        License :: OSI Approved :: MIT License
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+* Building wheel from sdist
+* Creating isolated environment: venv+pip...
+* Installing packages in isolated environment:
+  - setuptools>=68
+  - setuptools_scm>=8
+* Getting build dependencies for wheel...
+running egg_info
+writing src/cantools.egg-info/PKG-INFO
+writing dependency_links to src/cantools.egg-info/dependency_links.txt
+writing entry points to src/cantools.egg-info/entry_points.txt
+writing requirements to src/cantools.egg-info/requires.txt
+writing top-level names to src/cantools.egg-info/top_level.txt
+reading manifest file 'src/cantools.egg-info/SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+warning: no files found matching 'Makefile'
+adding license file 'LICENSE'
+writing manifest file 'src/cantools.egg-info/SOURCES.txt'
+WARNING `project.license` as a TOML table is deprecated
+!!
+
+        ********************************************************************************
+        Please use a simple string containing a SPDX expression for `project.license`. You can also use `project.license-files`. (Both options available on setuptools>=77.0.0).
+
+        By 2027-Feb-18, you need to update your project and remove deprecated calls
+        or your builds will no longer be supported.
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+WARNING License classifiers are deprecated.
+!!
+
+        ********************************************************************************
+        Please consider removing the following classifiers in favor of a SPDX license expression:
+
+        License :: OSI Approved :: MIT License
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+WARNING License classifiers are deprecated.
+!!
+
+        ********************************************************************************
+        Please consider removing the following classifiers in favor of a SPDX license expression:
+
+        License :: OSI Approved :: MIT License
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+* Installed build dependency versions:
+  - setuptools==84.2.1
+  - setuptools-scm==10.3.4
+* Building wheel...
+running bdist_wheel
+running build
+running build_py
+creating build/lib/cantools
+copying src/cantools/errors.py -> build/lib/cantools
+copying src/cantools/logreader.py -> build/lib/cantools
+copying src/cantools/tester.py -> build/lib/cantools
+copying src/cantools/__init__.py -> build/lib/cantools
+copying src/cantools/__main__.py -> build/lib/cantools
+copying src/cantools/typechecking.py -> build/lib/cantools
+copying src/cantools/j1939.py -> build/lib/cantools
+creating build/lib/cantools/database
+copying src/cantools/database/namedsignalvalue.py -> build/lib/cantools/database
+copying src/cantools/database/errors.py -> build/lib/cantools/database
+copying src/cantools/database/conversion.py -> build/lib/cantools/database
+copying src/cantools/database/__init__.py -> build/lib/cantools/database
+copying src/cantools/database/utils.py -> build/lib/cantools/database
+creating build/lib/cantools/autosar
+copying src/cantools/autosar/secoc.py -> build/lib/cantools/autosar
+copying src/cantools/autosar/__init__.py -> build/lib/cantools/autosar
+copying src/cantools/autosar/snakeauth.py -> build/lib/cantools/autosar
+copying src/cantools/autosar/end_to_end.py -> build/lib/cantools/autosar
+creating build/lib/cantools/subparsers
+copying src/cantools/subparsers/monitor.py -> build/lib/cantools/subparsers
+copying src/cantools/subparsers/plot.py -> build/lib/cantools/subparsers
+copying src/cantools/subparsers/__init__.py -> build/lib/cantools/subparsers
+copying src/cantools/subparsers/generate_c_source.py -> build/lib/cantools/subparsers
+copying src/cantools/subparsers/list.py -> build/lib/cantools/subparsers
+copying src/cantools/subparsers/decode.py -> build/lib/cantools/subparsers
+copying src/cantools/subparsers/convert.py -> build/lib/cantools/subparsers
+copying src/cantools/subparsers/__utils__.py -> build/lib/cantools/subparsers
+creating build/lib/cantools/database/can
+copying src/cantools/database/can/message.py -> build/lib/cantools/database/can
+copying src/cantools/database/can/internal_database.py -> build/lib/cantools/database/can
+copying src/cantools/database/can/__init__.py -> build/lib/cantools/database/can
+copying src/cantools/database/can/c_source.py -> build/lib/cantools/database/can
+copying src/cantools/database/can/bus.py -> build/lib/cantools/database/can
+copying src/cantools/database/can/signal.py -> build/lib/cantools/database/can
+copying src/cantools/database/can/signal_group.py -> build/lib/cantools/database/can
+copying src/cantools/database/can/database.py -> build/lib/cantools/database/can
+copying src/cantools/database/can/node.py -> build/lib/cantools/database/can
+creating build/lib/cantools/database/diagnostics
+copying src/cantools/database/diagnostics/internal_database.py -> build/lib/cantools/database/diagnostics
+copying src/cantools/database/diagnostics/__init__.py -> build/lib/cantools/database/diagnostics
+copying src/cantools/database/diagnostics/data.py -> build/lib/cantools/database/diagnostics
+copying src/cantools/database/diagnostics/database.py -> build/lib/cantools/database/diagnostics
+copying src/cantools/database/diagnostics/did.py -> build/lib/cantools/database/diagnostics
+creating build/lib/cantools/database/can/formats
+copying src/cantools/database/can/formats/__init__.py -> build/lib/cantools/database/can/formats
+copying src/cantools/database/can/formats/kcd.py -> build/lib/cantools/database/can/formats
+copying src/cantools/database/can/formats/sym.py -> build/lib/cantools/database/can/formats
+copying src/cantools/database/can/formats/utils.py -> build/lib/cantools/database/can/formats
+creating build/lib/cantools/database/can/formats/arxml
+copying src/cantools/database/can/formats/arxml/database_specifics.py -> build/lib/cantools/database/can/formats/arxml
+copying src/cantools/database/can/formats/arxml/ecu_extract_loader.py -> build/lib/cantools/database/can/formats/arxml
+copying src/cantools/database/can/formats/arxml/__init__.py -> build/lib/cantools/database/can/formats/arxml
+copying src/cantools/database/can/formats/arxml/system_loader.py -> build/lib/cantools/database/can/formats/arxml
+copying src/cantools/database/can/formats/arxml/node_specifics.py -> build/lib/cantools/database/can/formats/arxml
+copying src/cantools/database/can/formats/arxml/end_to_end_properties.py -> build/lib/cantools/database/can/formats/arxml
+copying src/cantools/database/can/formats/arxml/message_specifics.py -> build/lib/cantools/database/can/formats/arxml
+copying src/cantools/database/can/formats/arxml/secoc_properties.py -> build/lib/cantools/database/can/formats/arxml
+copying src/cantools/database/can/formats/arxml/bus_specifics.py -> build/lib/cantools/database/can/formats/arxml
+copying src/cantools/database/can/formats/arxml/utils.py -> build/lib/cantools/database/can/formats/arxml
+creating build/lib/cantools/database/can/formats/dbc
+copying src/cantools/database/can/formats/dbc/__init__.py -> build/lib/cantools/database/can/formats/dbc
+copying src/cantools/database/can/formats/dbc/dbc_attribute.py -> build/lib/cantools/database/can/formats/dbc
+copying src/cantools/database/can/formats/dbc/dbc_environment_variable.py -> build/lib/cantools/database/can/formats/dbc
+copying src/cantools/database/can/formats/dbc/dbc_specifics.py -> build/lib/cantools/database/can/formats/dbc
+copying src/cantools/database/can/formats/dbc/dbc_writer.py -> build/lib/cantools/database/can/formats/dbc
+copying src/cantools/database/can/formats/dbc/dbc_attribute_definition.py -> build/lib/cantools/database/can/formats/dbc
+copying src/cantools/database/can/formats/dbc/dbc_loader.py -> build/lib/cantools/database/can/formats/dbc
+creating build/lib/cantools/database/diagnostics/formats
+copying src/cantools/database/diagnostics/formats/__init__.py -> build/lib/cantools/database/diagnostics/formats
+copying src/cantools/database/diagnostics/formats/cdd.py -> build/lib/cantools/database/diagnostics/formats
+creating build/lib/cantools/subparsers/dump
+copying src/cantools/subparsers/dump/__init__.py -> build/lib/cantools/subparsers/dump
+copying src/cantools/subparsers/dump/formatting.py -> build/lib/cantools/subparsers/dump
+running egg_info
+writing src/cantools.egg-info/PKG-INFO
+writing dependency_links to src/cantools.egg-info/dependency_links.txt
+writing entry points to src/cantools.egg-info/entry_points.txt
+writing requirements to src/cantools.egg-info/requires.txt
+writing top-level names to src/cantools.egg-info/top_level.txt
+reading manifest file 'src/cantools.egg-info/SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+warning: no files found matching 'Makefile'
+adding license file 'LICENSE'
+writing manifest file 'src/cantools.egg-info/SOURCES.txt'
+copying src/cantools/py.typed -> build/lib/cantools
+installing to build/bdist.linux-x86_64/wheel
+running install
+running install_lib
+creating build/bdist.linux-x86_64/wheel
+creating build/bdist.linux-x86_64/wheel/cantools
+creating build/bdist.linux-x86_64/wheel/cantools/database
+copying build/lib/cantools/database/namedsignalvalue.py -> build/bdist.linux-x86_64/wheel/./cantools/database
+copying build/lib/cantools/database/errors.py -> build/bdist.linux-x86_64/wheel/./cantools/database
+copying build/lib/cantools/database/conversion.py -> build/bdist.linux-x86_64/wheel/./cantools/database
+creating build/bdist.linux-x86_64/wheel/cantools/database/can
+copying build/lib/cantools/database/can/message.py -> build/bdist.linux-x86_64/wheel/./cantools/database/can
+copying build/lib/cantools/database/can/internal_database.py -> build/bdist.linux-x86_64/wheel/./cantools/database/can
+copying build/lib/cantools/database/can/__init__.py -> build/bdist.linux-x86_64/wheel/./cantools/database/can
+copying build/lib/cantools/database/can/c_source.py -> build/bdist.linux-x86_64/wheel/./cantools/database/can
+copying build/lib/cantools/database/can/bus.py -> build/bdist.linux-x86_64/wheel/./cantools/database/can
+creating build/bdist.linux-x86_64/wheel/cantools/database/can/formats
+creating build/bdist.linux-x86_64/wheel/cantools/database/can/formats/arxml
+copying build/lib/cantools/database/can/formats/arxml/database_specifics.py -> build/bdist.linux-x86_64/wheel/./cantools/database/can/formats/arxml
+copying build/lib/cantools/database/can/formats/arxml/ecu_extract_loader.py -> build/bdist.linux-x86_64/wheel/./cantools/database/can/formats/arxml
+copying build/lib/cantools/database/can/formats/arxml/__init__.py -> build/bdist.linux-x86_64/wheel/./cantools/database/can/formats/arxml
+copying build/lib/cantools/database/can/formats/arxml/system_loader.py -> build/bdist.linux-x86_64/wheel/./cantools/database/can/formats/arxml
+copying build/lib/cantools/database/can/formats/arxml/node_specifics.py -> build/bdist.linux-x86_64/wheel/./cantools/database/can/formats/arxml
+copying build/lib/cantools/database/can/formats/arxml/end_to_end_properties.py -> build/bdist.linux-x86_64/wheel/./cantools/database/can/formats/arxml
+copying build/lib/cantools/database/can/formats/arxml/message_specifics.py -> build/bdist.linux-x86_64/wheel/./cantools/database/can/formats/arxml
+copying build/lib/cantools/database/can/formats/arxml/secoc_properties.py -> build/bdist.linux-x86_64/wheel/./cantools/database/can/formats/arxml
+copying build/lib/cantools/database/can/formats/arxml/bus_specifics.py -> build/bdist.linux-x86_64/wheel/./cantools/database/can/formats/arxml
+copying build/lib/cantools/database/can/formats/arxml/utils.py -> build/bdist.linux-x86_64/wheel/./cantools/database/can/formats/arxml
+copying build/lib/cantools/database/can/formats/__init__.py -> build/bdist.linux-x86_64/wheel/./cantools/database/can/formats
+copying build/lib/cantools/database/can/formats/kcd.py -> build/bdist.linux-x86_64/wheel/./cantools/database/can/formats
+copying build/lib/cantools/database/can/formats/sym.py -> build/bdist.linux-x86_64/wheel/./cantools/database/can/formats
+creating build/bdist.linux-x86_64/wheel/cantools/database/can/formats/dbc
+copying build/lib/cantools/database/can/formats/dbc/__init__.py -> build/bdist.linux-x86_64/wheel/./cantools/database/can/formats/dbc
+copying build/lib/cantools/database/can/formats/dbc/dbc_attribute.py -> build/bdist.linux-x86_64/wheel/./cantools/database/can/formats/dbc
+copying build/lib/cantools/database/can/formats/dbc/dbc_environment_variable.py -> build/bdist.linux-x86_64/wheel/./cantools/database/can/formats/dbc
+copying build/lib/cantools/database/can/formats/dbc/dbc_specifics.py -> build/bdist.linux-x86_64/wheel/./cantools/database/can/formats/dbc
+copying build/lib/cantools/database/can/formats/dbc/dbc_writer.py -> build/bdist.linux-x86_64/wheel/./cantools/database/can/formats/dbc
+copying build/lib/cantools/database/can/formats/dbc/dbc_attribute_definition.py -> build/bdist.linux-x86_64/wheel/./cantools/database/can/formats/dbc
+copying build/lib/cantools/database/can/formats/dbc/dbc_loader.py -> build/bdist.linux-x86_64/wheel/./cantools/database/can/formats/dbc
+copying build/lib/cantools/database/can/formats/utils.py -> build/bdist.linux-x86_64/wheel/./cantools/database/can/formats
+copying build/lib/cantools/database/can/signal.py -> build/bdist.linux-x86_64/wheel/./cantools/database/can
+copying build/lib/cantools/database/can/signal_group.py -> build/bdist.linux-x86_64/wheel/./cantools/database/can
+copying build/lib/cantools/database/can/database.py -> build/bdist.linux-x86_64/wheel/./cantools/database/can
+copying build/lib/cantools/database/can/node.py -> build/bdist.linux-x86_64/wheel/./cantools/database/can
+copying build/lib/cantools/database/__init__.py -> build/bdist.linux-x86_64/wheel/./cantools/database
+creating build/bdist.linux-x86_64/wheel/cantools/database/diagnostics
+copying build/lib/cantools/database/diagnostics/internal_database.py -> build/bdist.linux-x86_64/wheel/./cantools/database/diagnostics
+copying build/lib/cantools/database/diagnostics/__init__.py -> build/bdist.linux-x86_64/wheel/./cantools/database/diagnostics
+creating build/bdist.linux-x86_64/wheel/cantools/database/diagnostics/formats
+copying build/lib/cantools/database/diagnostics/formats/__init__.py -> build/bdist.linux-x86_64/wheel/./cantools/database/diagnostics/formats
+copying build/lib/cantools/database/diagnostics/formats/cdd.py -> build/bdist.linux-x86_64/wheel/./cantools/database/diagnostics/formats
+copying build/lib/cantools/database/diagnostics/data.py -> build/bdist.linux-x86_64/wheel/./cantools/database/diagnostics
+copying build/lib/cantools/database/diagnostics/database.py -> build/bdist.linux-x86_64/wheel/./cantools/database/diagnostics
+copying build/lib/cantools/database/diagnostics/did.py -> build/bdist.linux-x86_64/wheel/./cantools/database/diagnostics
+copying build/lib/cantools/database/utils.py -> build/bdist.linux-x86_64/wheel/./cantools/database
+copying build/lib/cantools/errors.py -> build/bdist.linux-x86_64/wheel/./cantools
+copying build/lib/cantools/logreader.py -> build/bdist.linux-x86_64/wheel/./cantools
+copying build/lib/cantools/tester.py -> build/bdist.linux-x86_64/wheel/./cantools
+creating build/bdist.linux-x86_64/wheel/cantools/autosar
+copying build/lib/cantools/autosar/secoc.py -> build/bdist.linux-x86_64/wheel/./cantools/autosar
+copying build/lib/cantools/autosar/__init__.py -> build/bdist.linux-x86_64/wheel/./cantools/autosar
+copying build/lib/cantools/autosar/snakeauth.py -> build/bdist.linux-x86_64/wheel/./cantools/autosar
+copying build/lib/cantools/autosar/end_to_end.py -> build/bdist.linux-x86_64/wheel/./cantools/autosar
+copying build/lib/cantools/__init__.py -> build/bdist.linux-x86_64/wheel/./cantools
+creating build/bdist.linux-x86_64/wheel/cantools/subparsers
+copying build/lib/cantools/subparsers/monitor.py -> build/bdist.linux-x86_64/wheel/./cantools/subparsers
+copying build/lib/cantools/subparsers/plot.py -> build/bdist.linux-x86_64/wheel/./cantools/subparsers
+copying build/lib/cantools/subparsers/__init__.py -> build/bdist.linux-x86_64/wheel/./cantools/subparsers
+copying build/lib/cantools/subparsers/generate_c_source.py -> build/bdist.linux-x86_64/wheel/./cantools/subparsers
+creating build/bdist.linux-x86_64/wheel/cantools/subparsers/dump
+copying build/lib/cantools/subparsers/dump/__init__.py -> build/bdist.linux-x86_64/wheel/./cantools/subparsers/dump
+copying build/lib/cantools/subparsers/dump/formatting.py -> build/bdist.linux-x86_64/wheel/./cantools/subparsers/dump
+copying build/lib/cantools/subparsers/list.py -> build/bdist.linux-x86_64/wheel/./cantools/subparsers
+copying build/lib/cantools/subparsers/decode.py -> build/bdist.linux-x86_64/wheel/./cantools/subparsers
+copying build/lib/cantools/subparsers/convert.py -> build/bdist.linux-x86_64/wheel/./cantools/subparsers
+copying build/lib/cantools/subparsers/__utils__.py -> build/bdist.linux-x86_64/wheel/./cantools/subparsers
+copying build/lib/cantools/__main__.py -> build/bdist.linux-x86_64/wheel/./cantools
+copying build/lib/cantools/py.typed -> build/bdist.linux-x86_64/wheel/./cantools
+copying build/lib/cantools/typechecking.py -> build/bdist.linux-x86_64/wheel/./cantools
+copying build/lib/cantools/j1939.py -> build/bdist.linux-x86_64/wheel/./cantools
+running install_egg_info
+Copying src/cantools.egg-info to build/bdist.linux-x86_64/wheel/./cantools-45.3.1-py3.13.egg-info
+running install_scripts
+creating build/bdist.linux-x86_64/wheel/cantools-45.3.1.dist-info/WHEEL
+creating '/home/claude/run/ws/cantools/src/dist/.tmp-z_iv0kil/cantools-45.3.1-py3-none-any.whl' and adding 'build/bdist.linux-x86_64/wheel' to it
+adding 'cantools/__init__.py'
+adding 'cantools/__main__.py'
+adding 'cantools/errors.py'
+adding 'cantools/j1939.py'
+adding 'cantools/logreader.py'
+adding 'cantools/py.typed'
+adding 'cantools/tester.py'
+adding 'cantools/typechecking.py'
+adding 'cantools/autosar/__init__.py'
+adding 'cantools/autosar/end_to_end.py'
+adding 'cantools/autosar/secoc.py'
+adding 'cantools/autosar/snakeauth.py'
+adding 'cantools/database/__init__.py'
+adding 'cantools/database/conversion.py'
+adding 'cantools/database/errors.py'
+adding 'cantools/database/namedsignalvalue.py'
+adding 'cantools/database/utils.py'
+adding 'cantools/database/can/__init__.py'
+adding 'cantools/database/can/bus.py'
+adding 'cantools/database/can/c_source.py'
+adding 'cantools/database/can/database.py'
+adding 'cantools/database/can/internal_database.py'
+adding 'cantools/database/can/message.py'
+adding 'cantools/database/can/node.py'
+adding 'cantools/database/can/signal.py'
+adding 'cantools/database/can/signal_group.py'
+adding 'cantools/database/can/formats/__init__.py'
+adding 'cantools/database/can/formats/kcd.py'
+adding 'cantools/database/can/formats/sym.py'
+adding 'cantools/database/can/formats/utils.py'
+adding 'cantools/database/can/formats/arxml/__init__.py'
+adding 'cantools/database/can/formats/arxml/bus_specifics.py'
+adding 'cantools/database/can/formats/arxml/database_specifics.py'
+adding 'cantools/database/can/formats/arxml/ecu_extract_loader.py'
+adding 'cantools/database/can/formats/arxml/end_to_end_properties.py'
+adding 'cantools/database/can/formats/arxml/message_specifics.py'
+adding 'cantools/database/can/formats/arxml/node_specifics.py'
+adding 'cantools/database/can/formats/arxml/secoc_properties.py'
+adding 'cantools/database/can/formats/arxml/system_loader.py'
+adding 'cantools/database/can/formats/arxml/utils.py'
+adding 'cantools/database/can/formats/dbc/__init__.py'
+adding 'cantools/database/can/formats/dbc/dbc_attribute.py'
+adding 'cantools/database/can/formats/dbc/dbc_attribute_definition.py'
+adding 'cantools/database/can/formats/dbc/dbc_environment_variable.py'
+adding 'cantools/database/can/formats/dbc/dbc_loader.py'
+adding 'cantools/database/can/formats/dbc/dbc_specifics.py'
+adding 'cantools/database/can/formats/dbc/dbc_writer.py'
+adding 'cantools/database/diagnostics/__init__.py'
+adding 'cantools/database/diagnostics/data.py'
+adding 'cantools/database/diagnostics/database.py'
+adding 'cantools/database/diagnostics/did.py'
+adding 'cantools/database/diagnostics/internal_database.py'
+adding 'cantools/database/diagnostics/formats/__init__.py'
+adding 'cantools/database/diagnostics/formats/cdd.py'
+adding 'cantools/subparsers/__init__.py'
+adding 'cantools/subparsers/__utils__.py'
+adding 'cantools/subparsers/convert.py'
+adding 'cantools/subparsers/decode.py'
+adding 'cantools/subparsers/generate_c_source.py'
+adding 'cantools/subparsers/list.py'
+adding 'cantools/subparsers/monitor.py'
+adding 'cantools/subparsers/plot.py'
+adding 'cantools/subparsers/dump/__init__.py'
+adding 'cantools/subparsers/dump/formatting.py'
+adding 'cantools-45.3.1.dist-info/licenses/LICENSE'
+adding 'cantools-45.3.1.dist-info/METADATA'
+adding 'cantools-45.3.1.dist-info/WHEEL'
+adding 'cantools-45.3.1.dist-info/entry_points.txt'
+adding 'cantools-45.3.1.dist-info/top_level.txt'
+adding 'cantools-45.3.1.dist-info/RECORD'
+removing build/bdist.linux-x86_64/wheel
+WARNING `project.license` as a TOML table is deprecated
+!!
+
+        ********************************************************************************
+        Please use a simple string containing a SPDX expression for `project.license`. You can also use `project.license-files`. (Both options available on setuptools>=77.0.0).
+
+        By 2027-Feb-18, you need to update your project and remove deprecated calls
+        or your builds will no longer be supported.
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+WARNING License classifiers are deprecated.
+!!
+
+        ********************************************************************************
+        Please consider removing the following classifiers in favor of a SPDX license expression:
+
+        License :: OSI Approved :: MIT License
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+WARNING License classifiers are deprecated.
+!!
+
+        ********************************************************************************
+        Please consider removing the following classifiers in favor of a SPDX license expression:
+
+        License :: OSI Approved :: MIT License
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+Successfully built cantools-45.3.1.tar.gz and cantools-45.3.1-py3-none-any.whl
+# exit code: 0

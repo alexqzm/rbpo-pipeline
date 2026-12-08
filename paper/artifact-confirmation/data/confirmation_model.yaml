@@ -1,0 +1,2569 @@
+schema: kuzmin-rbpo-confirmation/v1
+source_model: rbpo-evidence 0.1.0, model/gost-r-56939-2024.yaml (DOI 10.5281/zenodo.24045219)
+pipeline: rbpo-pipeline 3c99544
+classes:
+  T: формирует конвейер
+  D: проверяется на наличие
+  E: оценивает эксперт
+artifacts:
+  5.1.3.1:
+    process: '5.1'
+    label: Результаты анализа статуса процессов РБПО
+    content: required
+    class: D
+    class_potential: D
+    implemented: false
+    refutable: false
+    borderline: false
+  5.1.3.2:
+    process: '5.1'
+    label: Результаты анализа потребностей в ресурсах
+    content: optional
+    class: D
+    class_potential: D
+    implemented: false
+    refutable: false
+    borderline: false
+  5.1.3.3:
+    process: '5.1'
+    label: План развития процессов РБПО
+    content: required
+    class: D
+    class_potential: D
+    implemented: false
+    refutable: false
+    borderline: false
+  5.1.3.4:
+    process: '5.1'
+    label: План реализации процессов РБПО
+    content: required
+    class: D
+    class_potential: D
+    implemented: false
+    refutable: false
+    borderline: false
+  5.1.3.5:
+    process: '5.1'
+    label: Описание области применения процессов РБПО
+    content: required
+    class: D
+    class_potential: D
+    implemented: false
+    refutable: false
+    borderline: false
+  5.2.3.1:
+    process: '5.2'
+    label: Результаты анализа практик, курсов и тренингов
+    content: required
+    class: D
+    class_potential: D
+    implemented: false
+    refutable: false
+    borderline: false
+  5.2.3.2:
+    process: '5.2'
+    label: План обучения
+    content: required
+    class: D
+    class_potential: D
+    implemented: false
+    refutable: false
+    borderline: false
+  5.2.3.3:
+    process: '5.2'
+    label: Подтверждения прохождения обучения
+    content: required
+    class: D
+    class_potential: D
+    implemented: false
+    refutable: false
+    borderline: false
+  5.2.3.4:
+    process: '5.2'
+    label: Учёт обучения сотрудников
+    content: required
+    class: D
+    class_potential: D
+    implemented: false
+    refutable: false
+    borderline: false
+  5.2.3.5:
+    process: '5.2'
+    label: Критерии пересмотра программ обучения
+    content: required
+    class: D
+    class_potential: D
+    implemented: false
+    refutable: false
+    borderline: false
+  5.2.3.6:
+    process: '5.2'
+    label: Сведения о мероприятиях по повышению осведомлённости
+    content: required
+    class: D
+    class_potential: D
+    implemented: false
+    refutable: false
+    borderline: false
+  5.3.3.1:
+    process: '5.3'
+    label: Регламент управления требованиями безопасности ПО
+    content: required
+    class: D
+    class_potential: D
+    implemented: false
+    refutable: false
+    borderline: false
+  5.3.3.2:
+    process: '5.3'
+    label: Набор требований безопасности ПО
+    content: required
+    class: E
+    class_potential: E
+    implemented: false
+    refutable: false
+    borderline: false
+  5.3.3.3:
+    process: '5.3'
+    label: Учёт предъявленных требований безопасности
+    content: required
+    class: E
+    class_potential: E
+    implemented: false
+    refutable: false
+    borderline: true
+  5.3.3.4:
+    process: '5.3'
+    label: Уточнённый набор требований безопасности
+    content: required
+    class: E
+    class_potential: E
+    implemented: false
+    refutable: false
+    borderline: false
+  5.4.3.1:
+    process: '5.4'
+    label: Регламент управления конфигурацией ПО
+    content: required
+    class: D
+    class_potential: D
+    implemented: false
+    refutable: false
+    borderline: false
+  5.4.3.2:
+    process: '5.4'
+    label: Перечень элементов конфигурации
+    content: required
+    class: D
+    class_potential: D
+    implemented: false
+    refutable: false
+    borderline: true
+  5.4.3.3:
+    process: '5.4'
+    label: Свидетельства контроля изменений ПО и документации
+    content: required
+    class: T
+    class_potential: T
+    implemented: true
+    refutable: false
+    borderline: false
+    conditions:
+      data: 'git: коммиты и изменённые файлы диапазона выпуска'
+      F: —
+      N: нет репозитория git
+  5.5.3.1:
+    process: '5.5'
+    label: Регламент управления недостатками ПО
+    content: required
+    class: D
+    class_potential: D
+    implemented: false
+    refutable: false
+    borderline: false
+  5.5.3.2:
+    process: '5.5'
+    label: Регламент управления запросами на изменение ПО
+    content: required
+    class: D
+    class_potential: D
+    implemented: false
+    refutable: false
+    borderline: false
+  5.5.3.3:
+    process: '5.5'
+    label: Записи об изменениях, связанных с недостатками
+    content: required
+    class: D
+    class_potential: D
+    implemented: false
+    refutable: false
+    borderline: false
+  5.5.3.4:
+    process: '5.5'
+    label: Записи о запросах на изменение
+    content: required
+    class: D
+    class_potential: D
+    implemented: false
+    refutable: false
+    borderline: false
+  5.6.3.1:
+    process: '5.6'
+    label: Требования к принципам проектирования архитектуры
+    content: required
+    class: D
+    class_potential: D
+    implemented: false
+    refutable: false
+    borderline: true
+  5.6.3.2:
+    process: '5.6'
+    label: Описание архитектуры ПО
+    content: required
+    class: E
+    class_potential: E
+    implemented: false
+    refutable: false
+    borderline: false
+  5.6.3.3:
+    process: '5.6'
+    label: Критерии уточнения архитектуры
+    content: required
+    class: D
+    class_potential: D
+    implemented: false
+    refutable: false
+    borderline: false
+  5.6.3.4:
+    process: '5.6'
+    label: Уточнённая архитектура ПО
+    content: required
+    class: E
+    class_potential: E
+    implemented: false
+    refutable: false
+    borderline: false
+  5.7.3.1:
+    process: '5.7'
+    label: Модель угроз
+    content: required
+    class: E
+    class_potential: E
+    implemented: false
+    refutable: false
+    borderline: false
+  5.7.3.2:
+    process: '5.7'
+    label: Перечень мер нейтрализации угроз
+    content: required
+    class: E
+    class_potential: E
+    implemented: false
+    refutable: false
+    borderline: false
+  5.7.3.3:
+    process: '5.7'
+    label: Описание поверхности атаки
+    content: required
+    class: E
+    class_potential: E
+    implemented: false
+    refutable: false
+    borderline: false
+  5.7.3.4:
+    process: '5.7'
+    label: Перечень целей исследований безопасности
+    content: required
+    class: E
+    class_potential: E
+    implemented: false
+    refutable: false
+    borderline: false
+  5.7.3.5:
+    process: '5.7'
+    label: Уточнённая модель угроз
+    content: required
+    class: E
+    class_potential: E
+    implemented: false
+    refutable: false
+    borderline: false
+  5.7.3.6:
+    process: '5.7'
+    label: Уточнённое описание поверхности атаки
+    content: required
+    class: E
+    class_potential: E
+    implemented: false
+    refutable: false
+    borderline: false
+  5.7.3.7:
+    process: '5.7'
+    label: Уточнённый перечень целей исследований
+    content: required
+    class: E
+    class_potential: E
+    implemented: false
+    refutable: false
+    borderline: false
+  5.8.3.1:
+    process: '5.8'
+    label: Регламент оформления кода и безопасного кодирования
+    content: required
+    class: D
+    class_potential: D
+    implemented: false
+    refutable: false
+    borderline: false
+  5.9.3.1:
+    process: '5.9'
+    label: Регламент экспертизы исходного кода
+    content: required
+    class: D
+    class_potential: D
+    implemented: false
+    refutable: false
+    borderline: false
+  5.9.3.2:
+    process: '5.9'
+    label: Результаты экспертизы кода
+    content: required
+    class: E
+    class_potential: T
+    implemented: false
+    refutable: false
+    borderline: false
+    potential_rule: каждое изменение диапазона выпуска одобрено рецензентом, отличным от автора (API платформы); F — изменение без рецензии
+  5.10.3.1:
+    process: '5.10'
+    label: Регламент статического анализа
+    content: required
+    class: D
+    class_potential: D
+    implemented: false
+    refutable: false
+    borderline: false
+  5.10.3.2:
+    process: '5.10'
+    label: Перечень инструментов статического анализа
+    content: required
+    class: T
+    class_potential: T
+    implemented: true
+    refutable: true
+    borderline: false
+    conditions:
+      data: 'Semgrep: разобранные файлы; языки по файлам git'
+      F: язык проекта без анализа и без обоснования
+      N: нет перечня разобранных файлов
+  5.10.3.3:
+    process: '5.10'
+    label: Конфигурации инструментов статического анализа
+    content: required
+    class: T
+    class_potential: T
+    implemented: true
+    refutable: false
+    borderline: false
+    conditions:
+      data: 'Semgrep: правила, уровни, SHA-256 набора, порог'
+      F: —
+      N: в отчёте нет сведений о правилах
+  5.10.3.4:
+    process: '5.10'
+    label: Отчёты статического анализа с разметкой срабатываний
+    content: required
+    class: T
+    class_potential: T
+    implemented: true
+    refutable: true
+    borderline: false
+    conditions:
+      data: SARIF Semgrep и файл решений о разметке
+      F: срабатывание не ниже порога без решения или подтверждённое
+      N: сбой анализатора
+  5.10.3.5:
+    process: '5.10'
+    label: Уточнённые конфигурации инструментов статического анализа
+    content: required
+    class: D
+    class_potential: D
+    implemented: false
+    refutable: false
+    borderline: true
+  5.11.3.1:
+    process: '5.11'
+    label: Регламент динамического анализа
+    content: required
+    class: D
+    class_potential: D
+    implemented: false
+    refutable: false
+    borderline: false
+  5.11.3.2:
+    process: '5.11'
+    label: Перечень инструментов динамического анализа и фаззинга
+    content: required
+    class: D
+    class_potential: D
+    implemented: false
+    refutable: false
+    borderline: false
+  5.11.3.3:
+    process: '5.11'
+    label: Перечень модулей для динамического анализа
+    content: required
+    class: E
+    class_potential: E
+    implemented: false
+    refutable: false
+    borderline: true
+  5.11.3.4:
+    process: '5.11'
+    label: Сценарии динамического тестирования
+    content: required
+    class: E
+    class_potential: E
+    implemented: false
+    refutable: false
+    borderline: true
+  5.11.3.5:
+    process: '5.11'
+    label: Отчёты динамического анализа
+    content: required
+    class: E
+    class_potential: T
+    implemented: false
+    refutable: false
+    borderline: false
+    potential_rule: прогон набора сценариев с санитайзерами или средством DAST; F — ошибка без решения о разметке
+  5.11.3.6:
+    process: '5.11'
+    label: Отчёты фаззинг-тестирования
+    content: required
+    class: E
+    class_potential: T
+    implemented: false
+    refutable: false
+    borderline: false
+    potential_rule: прогон фаззера на коллекции входных данных; F — аварийное завершение без решения
+  5.12.3.1:
+    process: '5.12'
+    label: Регламент использования системы безопасной сборки
+    content: required
+    class: D
+    class_potential: D
+    implemented: false
+    refutable: false
+    borderline: false
+  5.12.3.2:
+    process: '5.12'
+    label: Сведения о сборочной среде и её инструментах
+    content: required
+    class: T
+    class_potential: T
+    implemented: true
+    refutable: true
+    borderline: false
+    conditions:
+      data: сведения об ОС, образе, версиях инструментов
+      F: фактическая версия инструмента не совпала с закреплённой
+      N: —
+  5.12.3.3:
+    process: '5.12'
+    label: Перечень выполненных рекомендаций по инструментам сборки
+    content: required
+    class: D
+    class_potential: D
+    implemented: false
+    refutable: false
+    borderline: false
+  5.13.3.1:
+    process: '5.13'
+    label: Регламент безопасности сборочной среды
+    content: required
+    class: D
+    class_potential: D
+    implemented: false
+    refutable: false
+    borderline: false
+  5.13.3.2:
+    process: '5.13'
+    label: Сведения о безопасности сборочной среды
+    content: required
+    class: D
+    class_potential: D
+    implemented: false
+    refutable: false
+    borderline: false
+  5.13.3.3:
+    process: '5.13'
+    label: Схема сборочной среды
+    content: required
+    class: D
+    class_potential: D
+    implemented: false
+    refutable: false
+    borderline: false
+  5.13.3.4:
+    process: '5.13'
+    label: Журналы аудита сборки
+    content: required
+    class: T
+    class_potential: T
+    implemented: true
+    refutable: false
+    borderline: false
+    conditions:
+      data: журнал сборки, команда, время, код завершения, SHA-256
+      F: —
+      N: —
+  5.13.3.5:
+    process: '5.13'
+    label: Подтверждение хранения результатов сборки (журнал, контрольные суммы)
+    content: optional
+    class: T
+    class_potential: T
+    implemented: true
+    refutable: true
+    borderline: false
+    conditions:
+      data: результаты из хранилища и контрольные суммы сборки
+      F: результат не совпал, отсутствует или лишний
+      N: нет контрольных сумм или результатов
+  5.13.3.6:
+    process: '5.13'
+    label: Подтверждение повторяемости сборки (сравнение сборок)
+    content: optional
+    class: T
+    class_potential: T
+    implemented: true
+    refutable: true
+    borderline: false
+    conditions:
+      data: контрольные суммы двух сборок на разных исполнителях
+      F: результаты различаются
+      N: нет повторной сборки
+  5.14.3.1:
+    process: '5.14'
+    label: Регламент доступа к коду и обеспечения целостности
+    content: required
+    class: D
+    class_potential: D
+    implemented: false
+    refutable: false
+    borderline: false
+  5.14.3.2:
+    process: '5.14'
+    label: Описание модели управления доступом к коду
+    content: required
+    class: D
+    class_potential: D
+    implemented: false
+    refutable: false
+    borderline: false
+  5.14.3.3:
+    process: '5.14'
+    label: Результаты контроля целостности исходного кода
+    content: required
+    class: T
+    class_potential: T
+    implemented: true
+    refutable: true
+    borderline: false
+    conditions:
+      data: git status, хэш дерева и архива, подписи коммитов
+      F: дерево изменено; подпись недействительна; нет подписи при политике require
+      N: нет репозитория git
+  5.15.3.1:
+    process: '5.15'
+    label: Регламент использования секретов
+    content: optional
+    class: D
+    class_potential: D
+    implemented: false
+    refutable: false
+    borderline: false
+  5.15.3.2:
+    process: '5.15'
+    label: Описание процедуры использования секретов (подпись кода)
+    content: optional
+    class: D
+    class_potential: D
+    implemented: false
+    refutable: false
+    borderline: false
+  5.16.3.1:
+    process: '5.16'
+    label: Регламент композиционного анализа
+    content: required
+    class: D
+    class_potential: D
+    implemented: false
+    refutable: false
+    borderline: false
+  5.16.3.2:
+    process: '5.16'
+    label: Перечень зависимостей ПО
+    content: required
+    class: T
+    class_potential: T
+    implemented: true
+    refutable: false
+    borderline: false
+    conditions:
+      data: SBOM CycloneDX (Syft)
+      F: —
+      N: нет компонентов с идентификатором пакета
+  5.16.3.3:
+    process: '5.16'
+    label: Результаты контроля актуальности перечня зависимостей
+    content: required
+    class: E
+    class_potential: T
+    implemented: false
+    refutable: false
+    borderline: false
+    potential_rule: сравнение перечня зависимостей с предыдущим выпуском и с файлами блокировки; F — расхождение перечня
+  5.16.3.4:
+    process: '5.16'
+    label: Результаты анализа заимствованных компонентов
+    content: required
+    class: T
+    class_potential: T
+    implemented: true
+    refutable: true
+    borderline: false
+    conditions:
+      data: Grype по SBOM и файл решений
+      F: уязвимость не ниже порога без решения или подтверждённая
+      N: анализ не выполнялся
+  5.16.3.5:
+    process: '5.16'
+    label: Результаты корректирующих воздействий
+    content: optional
+    class: E
+    class_potential: E
+    implemented: false
+    refutable: false
+    borderline: true
+  5.17.3.1:
+    process: '5.17'
+    label: Перечень процессов, инфраструктуры и компонентов, зависящих от поставщиков
+    content: required
+    class: D
+    class_potential: D
+    implemented: false
+    refutable: false
+    borderline: true
+  5.17.3.2:
+    process: '5.17'
+    label: Сведения о договорных обязательствах поставщиков
+    content: optional
+    class: D
+    class_potential: D
+    implemented: false
+    refutable: false
+    borderline: false
+  5.17.3.3:
+    process: '5.17'
+    label: Сведения о критичных элементах инфраструктуры
+    content: required
+    class: E
+    class_potential: E
+    implemented: false
+    refutable: false
+    borderline: true
+  5.17.3.4:
+    process: '5.17'
+    label: Результаты контроля предсобранного ПО
+    content: required
+    class: E
+    class_potential: T
+    implemented: false
+    refutable: false
+    borderline: false
+    potential_rule: сверка предсобранных файлов с перечнем закреплённых дайджестов; F — неизвестный предсобранный файл
+  5.17.3.5:
+    process: '5.17'
+    label: Результаты анализа на вредоносное ПО (отчёты антивирусной проверки)
+    content: required
+    class: T
+    class_potential: T
+    implemented: true
+    refutable: true
+    borderline: false
+    conditions:
+      data: журнал ClamAV
+      F: найдено заражение
+      N: проверка не выполнялась или сбой
+  5.18.3.1:
+    process: '5.18'
+    label: План функционального тестирования
+    content: required
+    class: D
+    class_potential: D
+    implemented: false
+    refutable: false
+    borderline: true
+  5.18.3.2:
+    process: '5.18'
+    label: Отчёт о функциональном тестировании
+    content: required
+    class: T
+    class_potential: T
+    implemented: true
+    refutable: true
+    borderline: false
+    conditions:
+      data: отчёт JUnit
+      F: тест не прошёл
+      N: тестов нет или отчёт не получен
+  5.18.3.3:
+    process: '5.18'
+    label: Журналы функционального тестирования
+    content: required
+    class: T
+    class_potential: T
+    implemented: true
+    refutable: false
+    borderline: false
+    conditions:
+      data: JUnit и вывод запуска тестов
+      F: —
+      N: нет отчёта и журнала
+  5.18.3.4:
+    process: '5.18'
+    label: Сведения системы управления ошибками
+    content: required
+    class: D
+    class_potential: D
+    implemented: false
+    refutable: false
+    borderline: false
+  5.19.3.1:
+    process: '5.19'
+    label: Регламент нефункционального тестирования
+    content: required
+    class: D
+    class_potential: D
+    implemented: false
+    refutable: false
+    borderline: false
+  5.19.3.2:
+    process: '5.19'
+    label: Отчёт о нефункциональном тестировании
+    content: required
+    class: E
+    class_potential: E
+    implemented: false
+    refutable: false
+    borderline: false
+  5.19.3.3:
+    process: '5.19'
+    label: Сравнение архитектуры, модели угроз и поверхности атаки с фактом
+    content: required
+    class: E
+    class_potential: E
+    implemented: false
+    refutable: false
+    borderline: false
+  5.20.3.1:
+    process: '5.20'
+    label: Регламент приёмки ПО
+    content: required
+    class: D
+    class_potential: D
+    implemented: false
+    refutable: false
+    borderline: false
+  5.20.3.2:
+    process: '5.20'
+    label: Результаты анализа влияния неустранённых ошибок
+    content: required
+    class: T
+    class_potential: T
+    implemented: true
+    refutable: true
+    borderline: false
+    conditions:
+      data: неустранённые срабатывания, уязвимости, отказы тестов и решения
+      F: ошибка выше порога без решения, отказ теста
+      N: нет результатов SAST и SCA
+  5.20.3.3:
+    process: '5.20'
+    label: Регламент обеспечения целостности ПО для пользователей
+    content: required
+    class: D
+    class_potential: D
+    implemented: false
+    refutable: false
+    borderline: false
+  5.20.3.4:
+    process: '5.20'
+    label: Результаты проверки мер обеспечения целостности
+    content: required
+    class: T
+    class_potential: T
+    implemented: true
+    refutable: true
+    borderline: false
+    conditions:
+      data: gh attestation verify для каждого результата сборки
+      F: аттестация не подтверждена
+      N: аттестации не создавались
+  5.21.3.1:
+    process: '5.21'
+    label: Регламент безопасной поставки ПО
+    content: required
+    class: D
+    class_potential: D
+    implemented: false
+    refutable: false
+    borderline: false
+  5.21.3.2:
+    process: '5.21'
+    label: Сведения о версии в поставляемой документации
+    content: required
+    class: D
+    class_potential: T
+    implemented: false
+    refutable: false
+    borderline: false
+    potential_rule: версия в поставляемой документации совпадает с тегом выпуска; F — несовпадение
+  5.21.3.3:
+    process: '5.21'
+    label: Сведения о месте хранения копий версий
+    content: required
+    class: D
+    class_potential: D
+    implemented: false
+    refutable: false
+    borderline: false
+  5.21.3.4:
+    process: '5.21'
+    label: Сведения о поставляемой эксплуатационной документации
+    content: required
+    class: D
+    class_potential: D
+    implemented: false
+    refutable: false
+    borderline: false
+  5.22.3.1:
+    process: '5.22'
+    label: Регламент технической поддержки
+    content: required
+    class: D
+    class_potential: D
+    implemented: false
+    refutable: false
+    borderline: false
+  5.22.3.2:
+    process: '5.22'
+    label: Подтверждения наличия технической поддержки
+    content: optional
+    class: D
+    class_potential: D
+    implemented: false
+    refutable: false
+    borderline: false
+  5.22.3.3:
+    process: '5.22'
+    label: Сведения о каналах оповещения об обновлениях
+    content: required
+    class: D
+    class_potential: D
+    implemented: false
+    refutable: false
+    borderline: false
+  5.22.3.4:
+    process: '5.22'
+    label: Сведения об обучении специалистов поддержки
+    content: optional
+    class: D
+    class_potential: D
+    implemented: false
+    refutable: false
+    borderline: false
+  5.22.3.5:
+    process: '5.22'
+    label: Сведения о каналах информирования об уязвимостях
+    content: required
+    class: D
+    class_potential: D
+    implemented: false
+    refutable: false
+    borderline: false
+  5.23.3.1:
+    process: '5.23'
+    label: Регламент реагирования на информацию об уязвимостях
+    content: required
+    class: D
+    class_potential: D
+    implemented: false
+    refutable: false
+    borderline: false
+  5.23.3.2:
+    process: '5.23'
+    label: Записи об обработке запросов пользователей
+    content: required
+    class: D
+    class_potential: D
+    implemented: false
+    refutable: false
+    borderline: false
+  5.23.3.3:
+    process: '5.23'
+    label: Результаты анализа сведений о найденных уязвимостях
+    content: required
+    class: E
+    class_potential: E
+    implemented: false
+    refutable: false
+    borderline: false
+  5.23.3.4:
+    process: '5.23'
+    label: Результаты оценки актуальности и критичности уязвимостей
+    content: required
+    class: E
+    class_potential: E
+    implemented: false
+    refutable: false
+    borderline: false
+  5.24.3.1:
+    process: '5.24'
+    label: Регламент поиска ошибок и уязвимостей при эксплуатации
+    content: required
+    class: D
+    class_potential: D
+    implemented: false
+    refutable: false
+    borderline: false
+  5.24.3.2:
+    process: '5.24'
+    label: Регулярные отчёты по результатам проверок
+    content: required
+    class: E
+    class_potential: T
+    implemented: false
+    refutable: false
+    borderline: false
+    potential_rule: плановый повторный анализ выпущенной версии по свежей базе уязвимостей; F — новая уязвимость выше порога без решения
+  5.25.3.1:
+    process: '5.25'
+    label: Регламент вывода ПО из эксплуатации
+    content: required
+    class: D
+    class_potential: D
+    implemented: false
+    refutable: false
+    borderline: false
+requirements:
+  5.1.2.1:
+    process: '5.1'
+    label: Периодический анализ текущего статуса процессов РБПО
+    obligation: mandatory
+    confirmed_by:
+    - 5.1.3.1
+    inferred: false
+    considers: []
+    class_local: D
+    class_graph: D
+    class_local_potential: D
+    class_graph_potential: D
+  5.1.2.2:
+    process: '5.1'
+    label: Периодический анализ потребностей в ресурсах
+    obligation: mandatory
+    confirmed_by:
+    - 5.1.3.2
+    inferred: false
+    considers: []
+    class_local: D
+    class_graph: D
+    class_local_potential: D
+    class_graph_potential: D
+  5.1.2.3:
+    process: '5.1'
+    label: План развития процессов РБПО
+    obligation: mandatory
+    confirmed_by:
+    - 5.1.3.3
+    inferred: false
+    considers:
+    - 5.1.3.1
+    - 5.1.3.2
+    class_local: D
+    class_graph: D
+    class_local_potential: D
+    class_graph_potential: D
+  5.1.2.4:
+    process: '5.1'
+    label: План реализации процессов РБПО
+    obligation: mandatory
+    confirmed_by:
+    - 5.1.3.4
+    inferred: false
+    considers:
+    - 5.1.3.1
+    - 5.1.3.2
+    class_local: D
+    class_graph: D
+    class_local_potential: D
+    class_graph_potential: D
+  5.1.2.5:
+    process: '5.1'
+    label: Область применения процессов РБПО
+    obligation: mandatory
+    confirmed_by:
+    - 5.1.3.5
+    inferred: false
+    considers: []
+    class_local: D
+    class_graph: D
+    class_local_potential: D
+    class_graph_potential: D
+  5.2.2.1:
+    process: '5.2'
+    label: Анализ доступных практик, курсов и тренингов по РБПО
+    obligation: mandatory
+    confirmed_by:
+    - 5.2.3.1
+    inferred: false
+    considers: []
+    class_local: D
+    class_graph: D
+    class_local_potential: D
+    class_graph_potential: D
+  5.2.2.2:
+    process: '5.2'
+    label: План обучения с учётом потребностей разработчика
+    obligation: mandatory
+    confirmed_by:
+    - 5.2.3.2
+    inferred: false
+    considers:
+    - 5.2.3.1
+    class_local: D
+    class_graph: D
+    class_local_potential: D
+    class_graph_potential: D
+  5.2.2.3:
+    process: '5.2'
+    label: Обучение сотрудников
+    obligation: mandatory
+    confirmed_by:
+    - 5.2.3.3
+    inferred: false
+    considers:
+    - 5.2.3.2
+    class_local: D
+    class_graph: D
+    class_local_potential: D
+    class_graph_potential: D
+  5.2.2.4:
+    process: '5.2'
+    label: Учёт обучения сотрудников
+    obligation: mandatory
+    confirmed_by:
+    - 5.2.3.4
+    inferred: false
+    considers:
+    - 5.2.3.2
+    - 5.2.3.3
+    - 5.2.3.6
+    class_local: D
+    class_graph: D
+    class_local_potential: D
+    class_graph_potential: D
+  5.2.2.5:
+    process: '5.2'
+    label: Критерии пересмотра программ обучения
+    obligation: mandatory
+    confirmed_by:
+    - 5.2.3.5
+    inferred: false
+    considers: []
+    class_local: D
+    class_graph: D
+    class_local_potential: D
+    class_graph_potential: D
+  5.2.2.6:
+    process: '5.2'
+    label: Повышение осведомлённости о типовых угрозах, ошибках и уязвимостях
+    obligation: mandatory
+    confirmed_by:
+    - 5.2.3.6
+    inferred: false
+    considers:
+    - 5.2.3.1
+    class_local: D
+    class_graph: D
+    class_local_potential: D
+    class_graph_potential: D
+  5.3.2.1:
+    process: '5.3'
+    label: Регламент управления требованиями безопасности ПО
+    obligation: mandatory
+    confirmed_by:
+    - 5.3.3.1
+    inferred: false
+    considers: []
+    class_local: D
+    class_graph: D
+    class_local_potential: D
+    class_graph_potential: D
+  5.3.2.2:
+    process: '5.3'
+    label: Предъявление требований безопасности к ПО
+    obligation: mandatory
+    confirmed_by:
+    - 5.3.3.2
+    inferred: false
+    considers:
+    - 5.3.3.1
+    class_local: E
+    class_graph: E
+    class_local_potential: E
+    class_graph_potential: E
+  5.3.2.3:
+    process: '5.3'
+    label: Учёт требований, контроль однозначности и непротиворечивости
+    obligation: mandatory
+    confirmed_by:
+    - 5.3.3.3
+    inferred: false
+    considers:
+    - 5.3.3.2
+    class_local: E
+    class_graph: E
+    class_local_potential: E
+    class_graph_potential: E
+  5.3.2.4:
+    process: '5.3'
+    label: Пересмотр набора требований безопасности по критериям
+    obligation: mandatory
+    confirmed_by:
+    - 5.3.3.4
+    inferred: false
+    considers:
+    - 5.3.3.1
+    - 5.3.3.2
+    class_local: E
+    class_graph: E
+    class_local_potential: E
+    class_graph_potential: E
+  5.4.2.1:
+    process: '5.4'
+    label: Регламент управления конфигурацией
+    obligation: mandatory
+    confirmed_by:
+    - 5.4.3.1
+    inferred: false
+    considers: []
+    class_local: D
+    class_graph: D
+    class_local_potential: D
+    class_graph_potential: D
+  5.4.2.2:
+    process: '5.4'
+    label: Перечень элементов конфигурации
+    obligation: mandatory
+    confirmed_by:
+    - 5.4.3.2
+    inferred: false
+    considers: []
+    class_local: D
+    class_graph: D
+    class_local_potential: D
+    class_graph_potential: D
+  5.4.2.3:
+    process: '5.4'
+    label: Контроль изменений элементов конфигурации
+    obligation: mandatory
+    confirmed_by:
+    - 5.4.3.3
+    inferred: false
+    considers: []
+    class_local: T
+    class_graph: T
+    class_local_potential: T
+    class_graph_potential: T
+  5.5.2.1:
+    process: '5.5'
+    label: Регламент управления недостатками ПО
+    obligation: mandatory
+    confirmed_by:
+    - 5.5.3.1
+    inferred: false
+    considers: []
+    class_local: D
+    class_graph: D
+    class_local_potential: D
+    class_graph_potential: D
+  5.5.2.2:
+    process: '5.5'
+    label: Регламент управления запросами на изменение
+    obligation: mandatory
+    confirmed_by:
+    - 5.5.3.2
+    inferred: false
+    considers: []
+    class_local: D
+    class_graph: D
+    class_local_potential: D
+    class_graph_potential: D
+  5.5.2.3:
+    process: '5.5'
+    label: Контроль изменений, связанных с недостатками
+    obligation: mandatory
+    confirmed_by:
+    - 5.5.3.3
+    inferred: false
+    considers: []
+    class_local: D
+    class_graph: D
+    class_local_potential: D
+    class_graph_potential: D
+  5.5.2.4:
+    process: '5.5'
+    label: Контроль запросов на изменение
+    obligation: mandatory
+    confirmed_by:
+    - 5.5.3.4
+    inferred: false
+    considers: []
+    class_local: D
+    class_graph: D
+    class_local_potential: D
+    class_graph_potential: D
+  5.5.2.5:
+    process: '5.5'
+    label: Средства автоматизации управления недостатками и запросами
+    obligation: mandatory
+    confirmed_by:
+    - 5.5.3.3
+    - 5.5.3.4
+    inferred: true
+    considers: []
+    class_local: D
+    class_graph: D
+    class_local_potential: D
+    class_graph_potential: D
+  5.6.2.1:
+    process: '5.6'
+    label: Требования безопасности к принципам проектирования архитектуры
+    obligation: mandatory
+    confirmed_by:
+    - 5.6.3.1
+    inferred: false
+    considers:
+    - 5.3.3.2
+    class_local: D
+    class_graph: E
+    class_local_potential: D
+    class_graph_potential: E
+  5.6.2.2:
+    process: '5.6'
+    label: Первичное проектирование архитектуры
+    obligation: mandatory
+    confirmed_by:
+    - 5.6.3.2
+    inferred: false
+    considers:
+    - 5.3.3.1
+    - 5.6.3.1
+    class_local: E
+    class_graph: E
+    class_local_potential: E
+    class_graph_potential: E
+  5.6.2.3:
+    process: '5.6'
+    label: Критерии уточнения архитектуры
+    obligation: mandatory
+    confirmed_by:
+    - 5.6.3.3
+    inferred: false
+    considers:
+    - 5.6.3.2
+    class_local: D
+    class_graph: E
+    class_local_potential: D
+    class_graph_potential: E
+  5.6.2.4:
+    process: '5.6'
+    label: Уточнение архитектуры в ходе разработки
+    obligation: mandatory
+    confirmed_by:
+    - 5.6.3.4
+    inferred: false
+    considers:
+    - 5.6.3.2
+    - 5.6.3.3
+    class_local: E
+    class_graph: E
+    class_local_potential: E
+    class_graph_potential: E
+  5.7.2.1:
+    process: '5.7'
+    label: Первичная модель угроз и перечень мер нейтрализации
+    obligation: mandatory
+    confirmed_by:
+    - 5.7.3.1
+    - 5.7.3.2
+    inferred: false
+    considers:
+    - 5.6.3.2
+    class_local: E
+    class_graph: E
+    class_local_potential: E
+    class_graph_potential: E
+  5.7.2.2:
+    process: '5.7'
+    label: Первичное описание поверхности атаки
+    obligation: mandatory
+    confirmed_by:
+    - 5.7.3.3
+    inferred: false
+    considers:
+    - 5.6.3.2
+    class_local: E
+    class_graph: E
+    class_local_potential: E
+    class_graph_potential: E
+  5.7.2.3:
+    process: '5.7'
+    label: Перечень целей для дальнейших исследований безопасности
+    obligation: mandatory
+    confirmed_by:
+    - 5.7.3.4
+    inferred: false
+    considers:
+    - 5.6.3.2
+    class_local: E
+    class_graph: E
+    class_local_potential: E
+    class_graph_potential: E
+  5.7.2.4:
+    process: '5.7'
+    label: Уточнение модели угроз
+    obligation: mandatory
+    confirmed_by:
+    - 5.7.3.5
+    inferred: false
+    considers:
+    - 5.7.3.1
+    - 5.7.3.3
+    - 5.7.3.4
+    class_local: E
+    class_graph: E
+    class_local_potential: E
+    class_graph_potential: E
+  5.7.2.5:
+    process: '5.7'
+    label: Уточнение описания поверхности атаки
+    obligation: mandatory
+    confirmed_by:
+    - 5.7.3.6
+    inferred: false
+    considers:
+    - 5.7.3.1
+    - 5.7.3.3
+    - 5.7.3.4
+    class_local: E
+    class_graph: E
+    class_local_potential: E
+    class_graph_potential: E
+  5.7.2.6:
+    process: '5.7'
+    label: Анализ поверхности атаки через идентификацию интерфейсов
+    obligation: mandatory
+    confirmed_by:
+    - 5.7.3.6
+    inferred: true
+    considers:
+    - 5.7.3.1
+    - 5.7.3.3
+    - 5.7.3.4
+    class_local: E
+    class_graph: E
+    class_local_potential: E
+    class_graph_potential: E
+  5.7.2.7:
+    process: '5.7'
+    label: Уточнение перечня целей исследований
+    obligation: mandatory
+    confirmed_by:
+    - 5.7.3.7
+    inferred: false
+    considers:
+    - 5.7.3.1
+    - 5.7.3.3
+    - 5.7.3.4
+    class_local: E
+    class_graph: E
+    class_local_potential: E
+    class_graph_potential: E
+  5.8.2.1:
+    process: '5.8'
+    label: Регламент оформления кода и безопасного кодирования
+    obligation: mandatory
+    confirmed_by:
+    - 5.8.3.1
+    inferred: false
+    considers: []
+    class_local: D
+    class_graph: D
+    class_local_potential: D
+    class_graph_potential: D
+  5.8.2.2:
+    process: '5.8'
+    label: Учёт примеров опасных и безопасных конструкций
+    obligation: mandatory
+    confirmed_by:
+    - 5.8.3.1
+    inferred: true
+    considers: []
+    class_local: D
+    class_graph: D
+    class_local_potential: D
+    class_graph_potential: D
+  5.8.2.3:
+    process: '5.8'
+    label: Учёт общепринятых стандартов кодирования
+    obligation: mandatory
+    confirmed_by:
+    - 5.8.3.1
+    inferred: true
+    considers: []
+    class_local: D
+    class_graph: D
+    class_local_potential: D
+    class_graph_potential: D
+  5.8.2.4:
+    process: '5.8'
+    label: Автоматическая проверка правил кодирования
+    obligation: recommended
+    confirmed_by: []
+    inferred: false
+    considers: []
+    class_local: '0'
+    class_graph: '0'
+    class_local_potential: '0'
+    class_graph_potential: '0'
+  5.9.2.1:
+    process: '5.9'
+    label: Регламент экспертизы исходного кода
+    obligation: mandatory
+    confirmed_by:
+    - 5.9.3.1
+    inferred: false
+    considers: []
+    class_local: D
+    class_graph: D
+    class_local_potential: D
+    class_graph_potential: D
+  5.9.2.2:
+    process: '5.9'
+    label: Экспертиза кода, прежде всего поверхности атаки
+    obligation: mandatory
+    confirmed_by:
+    - 5.9.3.2
+    inferred: false
+    considers:
+    - 5.9.3.1
+    class_local: E
+    class_graph: E
+    class_local_potential: T
+    class_graph_potential: D
+  5.9.2.3:
+    process: '5.9'
+    label: Автоматизация экспертизы и связь с системой контроля версий
+    obligation: recommended
+    confirmed_by:
+    - 5.9.3.2
+    inferred: true
+    considers: []
+    class_local: E
+    class_graph: E
+    class_local_potential: T
+    class_graph_potential: T
+  5.10.2.1:
+    process: '5.10'
+    label: Регламент статического анализа
+    obligation: mandatory
+    confirmed_by:
+    - 5.10.3.1
+    inferred: false
+    considers:
+    - 5.6.3.2
+    class_local: D
+    class_graph: E
+    class_local_potential: D
+    class_graph_potential: E
+  5.10.2.2:
+    process: '5.10'
+    label: Инструменты статического анализа для каждого языка
+    obligation: mandatory
+    confirmed_by:
+    - 5.10.3.2
+    inferred: false
+    considers:
+    - 5.6.3.2
+    - 5.10.3.1
+    class_local: T
+    class_graph: E
+    class_local_potential: T
+    class_graph_potential: E
+  5.10.2.3:
+    process: '5.10'
+    label: Конфигурация инструментов статического анализа
+    obligation: mandatory
+    confirmed_by:
+    - 5.10.3.3
+    inferred: false
+    considers:
+    - 5.10.3.1
+    - 5.10.3.2
+    class_local: T
+    class_graph: D
+    class_local_potential: T
+    class_graph_potential: D
+  5.10.2.4:
+    process: '5.10'
+    label: Статический анализ с регистрацией всех предупреждений
+    obligation: mandatory
+    confirmed_by:
+    - 5.10.3.4
+    inferred: false
+    considers:
+    - 5.10.3.1
+    - 5.10.3.2
+    - 5.10.3.3
+    class_local: T
+    class_graph: D
+    class_local_potential: T
+    class_graph_potential: D
+  5.10.2.5:
+    process: '5.10'
+    label: Пересмотр конфигурации анализаторов по событиям
+    obligation: mandatory
+    confirmed_by:
+    - 5.10.3.5
+    inferred: false
+    considers:
+    - 5.10.3.1
+    - 5.10.3.2
+    - 5.10.3.3
+    class_local: D
+    class_graph: D
+    class_local_potential: D
+    class_graph_potential: D
+  5.10.2.6:
+    process: '5.10'
+    label: Повторный статический анализ
+    obligation: mandatory
+    confirmed_by:
+    - 5.10.3.4
+    inferred: true
+    considers:
+    - 5.10.3.1
+    - 5.10.3.2
+    class_local: T
+    class_graph: D
+    class_local_potential: T
+    class_graph_potential: D
+  5.11.2.1:
+    process: '5.11'
+    label: Регламент динамического анализа
+    obligation: mandatory
+    confirmed_by:
+    - 5.11.3.1
+    inferred: false
+    considers:
+    - 5.6.3.2
+    - 5.7.3.1
+    - 5.7.3.3
+    class_local: D
+    class_graph: E
+    class_local_potential: D
+    class_graph_potential: E
+  5.11.2.2:
+    process: '5.11'
+    label: Инструменты динамического анализа и фаззинга
+    obligation: mandatory
+    confirmed_by:
+    - 5.11.3.2
+    inferred: false
+    considers:
+    - 5.6.3.2
+    - 5.7.3.1
+    - 5.7.3.3
+    - 5.7.3.4
+    - 5.11.3.1
+    class_local: D
+    class_graph: E
+    class_local_potential: D
+    class_graph_potential: E
+  5.11.2.3:
+    process: '5.11'
+    label: Перечень модулей для динамического анализа и фаззинга
+    obligation: mandatory
+    confirmed_by:
+    - 5.11.3.3
+    inferred: false
+    considers:
+    - 5.6.3.2
+    - 5.7.3.1
+    - 5.7.3.3
+    - 5.7.3.4
+    - 5.11.3.1
+    - 5.11.3.2
+    class_local: E
+    class_graph: E
+    class_local_potential: E
+    class_graph_potential: E
+  5.11.2.4:
+    process: '5.11'
+    label: Сценарии тестирования для каждого модуля
+    obligation: mandatory
+    confirmed_by:
+    - 5.11.3.4
+    inferred: false
+    considers:
+    - 5.6.3.2
+    - 5.7.3.1
+    - 5.7.3.3
+    - 5.7.3.4
+    - 5.11.3.1
+    - 5.11.3.2
+    - 5.11.3.3
+    class_local: E
+    class_graph: E
+    class_local_potential: E
+    class_graph_potential: E
+  5.11.2.5:
+    process: '5.11'
+    label: Динамический анализ
+    obligation: mandatory
+    confirmed_by:
+    - 5.11.3.5
+    inferred: false
+    considers:
+    - 5.6.3.2
+    - 5.11.3.1
+    - 5.11.3.2
+    - 5.11.3.3
+    - 5.11.3.4
+    class_local: E
+    class_graph: E
+    class_local_potential: T
+    class_graph_potential: E
+  5.11.2.6:
+    process: '5.11'
+    label: Повторный динамический анализ после исправлений
+    obligation: mandatory
+    confirmed_by:
+    - 5.11.3.5
+    inferred: true
+    considers:
+    - 5.6.3.2
+    - 5.11.3.1
+    - 5.11.3.2
+    - 5.11.3.3
+    - 5.11.3.4
+    class_local: E
+    class_graph: E
+    class_local_potential: T
+    class_graph_potential: E
+  5.11.2.7:
+    process: '5.11'
+    label: Фаззинг-тестирование
+    obligation: mandatory
+    confirmed_by:
+    - 5.11.3.6
+    inferred: false
+    considers:
+    - 5.6.3.2
+    - 5.11.3.1
+    - 5.11.3.2
+    - 5.11.3.3
+    - 5.11.3.4
+    class_local: E
+    class_graph: E
+    class_local_potential: T
+    class_graph_potential: E
+  5.11.2.8:
+    process: '5.11'
+    label: Тестовые коллекции входных данных для фаззинга
+    obligation: mandatory
+    confirmed_by:
+    - 5.11.3.6
+    inferred: true
+    considers:
+    - 5.6.3.2
+    - 5.7.3.1
+    - 5.7.3.3
+    - 5.7.3.4
+    - 5.11.3.1
+    - 5.11.3.2
+    - 5.11.3.3
+    - 5.11.3.4
+    class_local: E
+    class_graph: E
+    class_local_potential: T
+    class_graph_potential: E
+  5.11.2.9:
+    process: '5.11'
+    label: Устранение ошибок, найденных динамическим анализом
+    obligation: mandatory
+    confirmed_by:
+    - 5.11.3.5
+    - 5.11.3.6
+    inferred: true
+    considers:
+    - 5.11.3.1
+    - 5.11.3.5
+    - 5.11.3.6
+    class_local: E
+    class_graph: E
+    class_local_potential: T
+    class_graph_potential: D
+  5.12.2.1:
+    process: '5.12'
+    label: Регламент использования безопасной системы сборки
+    obligation: mandatory
+    confirmed_by:
+    - 5.12.3.1
+    inferred: false
+    considers: []
+    class_local: D
+    class_graph: D
+    class_local_potential: D
+    class_graph_potential: D
+  5.12.2.2:
+    process: '5.12'
+    label: Сведения о системе сборки и сборочной среде
+    obligation: mandatory
+    confirmed_by:
+    - 5.12.3.2
+    inferred: false
+    considers:
+    - 5.12.3.1
+    class_local: T
+    class_graph: D
+    class_local_potential: T
+    class_graph_potential: D
+  5.12.2.3:
+    process: '5.12'
+    label: Выполнение рекомендаций производителей инструментов сборки
+    obligation: mandatory
+    confirmed_by:
+    - 5.12.3.3
+    inferred: false
+    considers: []
+    class_local: D
+    class_graph: D
+    class_local_potential: D
+    class_graph_potential: D
+  5.13.2.1:
+    process: '5.13'
+    label: Регламент безопасности сборочной среды
+    obligation: mandatory
+    confirmed_by:
+    - 5.13.3.1
+    inferred: false
+    considers: []
+    class_local: D
+    class_graph: D
+    class_local_potential: D
+    class_graph_potential: D
+  5.13.2.2:
+    process: '5.13'
+    label: Ожидаемые результаты сборки, права доступа и роли
+    obligation: mandatory
+    confirmed_by:
+    - 5.13.3.2
+    inferred: true
+    considers: []
+    class_local: D
+    class_graph: D
+    class_local_potential: D
+    class_graph_potential: D
+  5.13.2.3:
+    process: '5.13'
+    label: Схема сборочной среды
+    obligation: mandatory
+    confirmed_by:
+    - 5.13.3.3
+    inferred: false
+    considers:
+    - 5.13.3.2
+    class_local: D
+    class_graph: D
+    class_local_potential: D
+    class_graph_potential: D
+  5.13.2.4:
+    process: '5.13'
+    label: Журналы аудита сборки с защитой целостности
+    obligation: mandatory
+    confirmed_by:
+    - 5.13.3.4
+    inferred: false
+    considers:
+    - 5.13.3.1
+    - 5.13.3.2
+    class_local: T
+    class_graph: D
+    class_local_potential: T
+    class_graph_potential: D
+  5.13.2.5:
+    process: '5.13'
+    label: Хранилище результатов сборки
+    obligation: mandatory
+    confirmed_by:
+    - 5.13.3.5
+    inferred: false
+    considers:
+    - 5.13.3.1
+    - 5.13.3.2
+    class_local: T
+    class_graph: D
+    class_local_potential: T
+    class_graph_potential: D
+  5.13.2.6:
+    process: '5.13'
+    label: Повторяемость сборки
+    obligation: mandatory
+    confirmed_by:
+    - 5.13.3.6
+    inferred: false
+    considers: []
+    class_local: T
+    class_graph: T
+    class_local_potential: T
+    class_graph_potential: T
+  5.13.2.7:
+    process: '5.13'
+    label: Ролевое управление доступом к среде сборки
+    obligation: mandatory
+    confirmed_by:
+    - 5.13.3.2
+    inferred: true
+    considers: []
+    class_local: D
+    class_graph: D
+    class_local_potential: D
+    class_graph_potential: D
+  5.13.2.8:
+    process: '5.13'
+    label: Защита каналов связи с внешними источниками
+    obligation: mandatory
+    confirmed_by:
+    - 5.13.3.2
+    inferred: true
+    considers: []
+    class_local: D
+    class_graph: D
+    class_local_potential: D
+    class_graph_potential: D
+  5.14.2.1:
+    process: '5.14'
+    label: Регламент доступа к исходному коду и его целостности
+    obligation: mandatory
+    confirmed_by:
+    - 5.14.3.1
+    inferred: false
+    considers: []
+    class_local: D
+    class_graph: D
+    class_local_potential: D
+    class_graph_potential: D
+  5.14.2.2:
+    process: '5.14'
+    label: Управление доступом к исходному коду по модели доступа
+    obligation: mandatory
+    confirmed_by:
+    - 5.14.3.2
+    inferred: false
+    considers:
+    - 5.14.3.1
+    class_local: D
+    class_graph: D
+    class_local_potential: D
+    class_graph_potential: D
+  5.14.2.3:
+    process: '5.14'
+    label: Контроль целостности собственного исходного кода
+    obligation: mandatory
+    confirmed_by:
+    - 5.14.3.3
+    inferred: false
+    considers:
+    - 5.14.3.1
+    - 5.14.3.2
+    class_local: T
+    class_graph: D
+    class_local_potential: T
+    class_graph_potential: D
+  5.15.2.1:
+    process: '5.15'
+    label: Регламент использования секретов
+    obligation: discretionary
+    confirmed_by:
+    - 5.15.3.1
+    inferred: false
+    considers:
+    - 5.6.3.1
+    - 5.7.3.1
+    - 5.7.3.3
+    class_local: D
+    class_graph: E
+    class_local_potential: D
+    class_graph_potential: E
+  5.15.2.2:
+    process: '5.15'
+    label: Использование секретов
+    obligation: discretionary
+    confirmed_by:
+    - 5.15.3.2
+    inferred: true
+    considers:
+    - 5.15.3.1
+    class_local: D
+    class_graph: D
+    class_local_potential: D
+    class_graph_potential: D
+  5.15.2.3:
+    process: '5.15'
+    label: Проверка кода и конфигураций на наличие секретов
+    obligation: discretionary
+    confirmed_by: []
+    inferred: false
+    considers: []
+    class_local: '0'
+    class_graph: '0'
+    class_local_potential: '0'
+    class_graph_potential: '0'
+  5.15.2.4:
+    process: '5.15'
+    label: Система управления секретами
+    obligation: discretionary
+    confirmed_by: []
+    inferred: false
+    considers: []
+    class_local: '0'
+    class_graph: '0'
+    class_local_potential: '0'
+    class_graph_potential: '0'
+  5.16.2.1:
+    process: '5.16'
+    label: Регламент композиционного анализа
+    obligation: mandatory
+    confirmed_by:
+    - 5.16.3.1
+    inferred: false
+    considers:
+    - 5.6.3.1
+    - 5.7.3.1
+    - 5.7.3.3
+    class_local: D
+    class_graph: E
+    class_local_potential: D
+    class_graph_potential: E
+  5.16.2.2:
+    process: '5.16'
+    label: Перечень зависимостей ПО
+    obligation: mandatory
+    confirmed_by:
+    - 5.16.3.2
+    inferred: false
+    considers:
+    - 5.6.3.1
+    - 5.7.3.1
+    - 5.7.3.3
+    - 5.16.3.1
+    class_local: T
+    class_graph: E
+    class_local_potential: T
+    class_graph_potential: E
+  5.16.2.3:
+    process: '5.16'
+    label: Контроль и актуализация зависимостей по известным уязвимостям
+    obligation: mandatory
+    confirmed_by:
+    - 5.16.3.3
+    inferred: false
+    considers:
+    - 5.6.3.1
+    - 5.7.3.1
+    - 5.7.3.3
+    - 5.16.3.1
+    - 5.16.3.2
+    class_local: E
+    class_graph: E
+    class_local_potential: T
+    class_graph_potential: E
+  5.16.2.4:
+    process: '5.16'
+    label: Анализ заимствованных компонентов поверхности атаки перед сборкой
+    obligation: mandatory
+    confirmed_by:
+    - 5.16.3.4
+    inferred: false
+    considers:
+    - 5.6.3.1
+    - 5.7.3.1
+    - 5.7.3.3
+    - 5.16.3.1
+    - 5.16.3.2
+    class_local: T
+    class_graph: E
+    class_local_potential: T
+    class_graph_potential: E
+  5.16.2.5:
+    process: '5.16'
+    label: Корректирующие воздействия по результатам анализа
+    obligation: mandatory
+    confirmed_by:
+    - 5.16.3.5
+    inferred: false
+    considers:
+    - 5.16.3.1
+    - 5.16.3.2
+    - 5.16.3.3
+    - 5.16.3.4
+    - 5.16.3.5
+    class_local: E
+    class_graph: E
+    class_local_potential: E
+    class_graph_potential: E
+  5.17.2.1:
+    process: '5.17'
+    label: Контроль элементов разработки, зависящих от сторонних поставщиков
+    obligation: mandatory
+    confirmed_by:
+    - 5.17.3.1
+    inferred: false
+    considers:
+    - 5.6.3.1
+    - 5.12.3.2
+    - 5.16.3.2
+    class_local: D
+    class_graph: D
+    class_local_potential: D
+    class_graph_potential: D
+  5.17.2.2:
+    process: '5.17'
+    label: Контроль договорных обязательств поставщиков
+    obligation: mandatory
+    confirmed_by:
+    - 5.17.3.2
+    inferred: false
+    considers:
+    - 5.17.3.1
+    class_local: D
+    class_graph: D
+    class_local_potential: D
+    class_graph_potential: D
+  5.17.2.3:
+    process: '5.17'
+    label: Выявление элементов инфраструктуры, влияющих на появление НДВ
+    obligation: mandatory
+    confirmed_by:
+    - 5.17.3.3
+    inferred: false
+    considers:
+    - 5.6.3.1
+    - 5.7.3.1
+    - 5.7.3.3
+    - 5.17.3.1
+    class_local: E
+    class_graph: E
+    class_local_potential: E
+    class_graph_potential: E
+  5.17.2.4:
+    process: '5.17'
+    label: Контроль использования предсобранного ПО
+    obligation: mandatory
+    confirmed_by:
+    - 5.17.3.4
+    inferred: false
+    considers:
+    - 5.6.3.1
+    class_local: E
+    class_graph: E
+    class_local_potential: T
+    class_graph_potential: D
+  5.17.2.5:
+    process: '5.17'
+    label: Анализ кода из цепочек поставок на вредоносное ПО
+    obligation: mandatory
+    confirmed_by:
+    - 5.17.3.5
+    inferred: false
+    considers:
+    - 5.17.3.1
+    - 5.17.3.3
+    class_local: T
+    class_graph: E
+    class_local_potential: T
+    class_graph_potential: E
+  5.18.2.1:
+    process: '5.18'
+    label: План функционального тестирования
+    obligation: mandatory
+    confirmed_by:
+    - 5.18.3.1
+    inferred: false
+    considers:
+    - 5.3.3.2
+    - 5.6.3.1
+    - 5.7.3.1
+    - 5.7.3.3
+    class_local: D
+    class_graph: E
+    class_local_potential: D
+    class_graph_potential: E
+  5.18.2.2:
+    process: '5.18'
+    label: Функциональное тестирование и отчёты о нём
+    obligation: mandatory
+    confirmed_by:
+    - 5.18.3.2
+    inferred: false
+    considers:
+    - 5.18.3.1
+    class_local: T
+    class_graph: D
+    class_local_potential: T
+    class_graph_potential: D
+  5.18.2.3:
+    process: '5.18'
+    label: Тестирование модулей, подсистем и ПО в целом
+    obligation: mandatory
+    confirmed_by:
+    - 5.18.3.2
+    inferred: true
+    considers:
+    - 5.18.3.1
+    class_local: T
+    class_graph: D
+    class_local_potential: T
+    class_graph_potential: D
+  5.18.2.4:
+    process: '5.18'
+    label: Регистрация хода тестирования
+    obligation: mandatory
+    confirmed_by:
+    - 5.18.3.3
+    inferred: false
+    considers:
+    - 5.18.3.1
+    class_local: T
+    class_graph: D
+    class_local_potential: T
+    class_graph_potential: D
+  5.18.2.5:
+    process: '5.18'
+    label: Исправление ошибок через систему управления ошибками
+    obligation: mandatory
+    confirmed_by:
+    - 5.18.3.4
+    inferred: false
+    considers:
+    - 5.18.3.2
+    - 5.18.3.3
+    class_local: D
+    class_graph: D
+    class_local_potential: D
+    class_graph_potential: D
+  5.19.2.1:
+    process: '5.19'
+    label: Нефункциональное тестирование в объёме разработчика
+    obligation: mandatory
+    confirmed_by:
+    - 5.19.3.2
+    inferred: true
+    considers: []
+    class_local: E
+    class_graph: E
+    class_local_potential: E
+    class_graph_potential: E
+  5.19.2.2:
+    process: '5.19'
+    label: Регламент нефункционального тестирования
+    obligation: mandatory
+    confirmed_by:
+    - 5.19.3.1
+    inferred: false
+    considers:
+    - 5.6.3.1
+    - 5.7.3.1
+    - 5.7.3.3
+    class_local: D
+    class_graph: E
+    class_local_potential: D
+    class_graph_potential: E
+  5.19.2.3:
+    process: '5.19'
+    label: Выявление локальных и сетевых интерфейсов
+    obligation: mandatory
+    confirmed_by:
+    - 5.19.3.3
+    inferred: true
+    considers:
+    - 5.6.3.1
+    - 5.7.3.1
+    - 5.7.3.3
+    - 5.19.3.1
+    class_local: E
+    class_graph: E
+    class_local_potential: E
+    class_graph_potential: E
+  5.19.2.4:
+    process: '5.19'
+    label: Нефункциональные тесты, в том числе имитирующие нарушителя
+    obligation: mandatory
+    confirmed_by:
+    - 5.19.3.2
+    inferred: false
+    considers:
+    - 5.6.3.1
+    - 5.7.3.1
+    - 5.7.3.3
+    - 5.19.3.1
+    class_local: E
+    class_graph: E
+    class_local_potential: E
+    class_graph_potential: E
+  5.19.2.5:
+    process: '5.19'
+    label: Корректировка поверхности атаки, модели угроз и архитектуры
+    obligation: mandatory
+    confirmed_by:
+    - 5.19.3.3
+    inferred: false
+    considers:
+    - 5.6.3.1
+    - 5.7.3.1
+    - 5.7.3.3
+    - 5.19.3.2
+    - 5.19.3.3
+    class_local: E
+    class_graph: E
+    class_local_potential: E
+    class_graph_potential: E
+  5.20.2.1:
+    process: '5.20'
+    label: Регламент приёмки ПО
+    obligation: mandatory
+    confirmed_by:
+    - 5.20.3.1
+    inferred: false
+    considers: []
+    class_local: D
+    class_graph: D
+    class_local_potential: D
+    class_graph_potential: D
+  5.20.2.2:
+    process: '5.20'
+    label: Анализ влияния неустранённых ошибок на безопасность
+    obligation: mandatory
+    confirmed_by:
+    - 5.20.3.2
+    inferred: false
+    considers:
+    - 5.9.3.2
+    - 5.20.3.1
+    - 5.10.3.4
+    - 5.11.3.5
+    - 5.16.3.5
+    - 5.18.3.2
+    class_local: T
+    class_graph: E
+    class_local_potential: T
+    class_graph_potential: E
+  5.20.2.3:
+    process: '5.20'
+    label: Регламент обеспечения целостности ПО для пользователей
+    obligation: mandatory
+    confirmed_by:
+    - 5.20.3.3
+    inferred: false
+    considers: []
+    class_local: D
+    class_graph: D
+    class_local_potential: D
+    class_graph_potential: D
+  5.20.2.4:
+    process: '5.20'
+    label: Возможность проверки целостности ПО пользователями
+    obligation: mandatory
+    confirmed_by:
+    - 5.20.3.4
+    inferred: false
+    considers: []
+    class_local: T
+    class_graph: T
+    class_local_potential: T
+    class_graph_potential: T
+  5.21.2.1:
+    process: '5.21'
+    label: Регламент безопасной поставки
+    obligation: mandatory
+    confirmed_by:
+    - 5.21.3.1
+    inferred: false
+    considers: []
+    class_local: D
+    class_graph: D
+    class_local_potential: D
+    class_graph_potential: D
+  5.21.2.2:
+    process: '5.21'
+    label: Фиксация версий поставляемого ПО и документации
+    obligation: mandatory
+    confirmed_by:
+    - 5.21.3.2
+    inferred: false
+    considers:
+    - 5.21.3.1
+    class_local: D
+    class_graph: D
+    class_local_potential: T
+    class_graph_potential: D
+  5.21.2.3:
+    process: '5.21'
+    label: Хранение копий поставляемых версий
+    obligation: mandatory
+    confirmed_by:
+    - 5.21.3.3
+    inferred: false
+    considers:
+    - 5.21.3.1
+    class_local: D
+    class_graph: D
+    class_local_potential: D
+    class_graph_potential: D
+  5.21.2.4:
+    process: '5.21'
+    label: Поставка с эксплуатационной документацией
+    obligation: mandatory
+    confirmed_by:
+    - 5.21.3.4
+    inferred: false
+    considers:
+    - 5.21.3.1
+    class_local: D
+    class_graph: D
+    class_local_potential: D
+    class_graph_potential: D
+  5.22.2.1:
+    process: '5.22'
+    label: Регламент технической поддержки
+    obligation: mandatory
+    confirmed_by:
+    - 5.22.3.1
+    inferred: false
+    considers: []
+    class_local: D
+    class_graph: D
+    class_local_potential: D
+    class_graph_potential: D
+  5.22.2.2:
+    process: '5.22'
+    label: Служба технической поддержки
+    obligation: mandatory
+    confirmed_by:
+    - 5.22.3.2
+    inferred: false
+    considers:
+    - 5.22.3.1
+    class_local: D
+    class_graph: D
+    class_local_potential: D
+    class_graph_potential: D
+  5.22.2.3:
+    process: '5.22'
+    label: Оповещение пользователей о выпуске обновлений
+    obligation: mandatory
+    confirmed_by:
+    - 5.22.3.3
+    inferred: false
+    considers:
+    - 5.22.3.1
+    class_local: D
+    class_graph: D
+    class_local_potential: D
+    class_graph_potential: D
+  5.22.2.4:
+    process: '5.22'
+    label: Обучение специалистов поддержки
+    obligation: mandatory
+    confirmed_by:
+    - 5.22.3.4
+    inferred: false
+    considers:
+    - 5.22.3.1
+    class_local: D
+    class_graph: D
+    class_local_potential: D
+    class_graph_potential: D
+  5.22.2.5:
+    process: '5.22'
+    label: Информирование пользователей об уязвимостях до выхода исправлений
+    obligation: mandatory
+    confirmed_by:
+    - 5.22.3.5
+    inferred: false
+    considers:
+    - 5.22.3.1
+    class_local: D
+    class_graph: D
+    class_local_potential: D
+    class_graph_potential: D
+  5.23.2.1:
+    process: '5.23'
+    label: Регламент реагирования на информацию об уязвимостях
+    obligation: mandatory
+    confirmed_by:
+    - 5.23.3.1
+    inferred: false
+    considers:
+    - 5.6.3.1
+    - 5.7.3.1
+    - 5.7.3.3
+    class_local: D
+    class_graph: E
+    class_local_potential: D
+    class_graph_potential: E
+  5.23.2.2:
+    process: '5.23'
+    label: Обработка запросов пользователей и анализ ошибок на уязвимости
+    obligation: mandatory
+    confirmed_by:
+    - 5.23.3.2
+    inferred: false
+    considers:
+    - 5.23.3.1
+    class_local: D
+    class_graph: D
+    class_local_potential: D
+    class_graph_potential: D
+  5.23.2.3:
+    process: '5.23'
+    label: Средства автоматизации обработки запросов
+    obligation: mandatory
+    confirmed_by:
+    - 5.23.3.2
+    inferred: true
+    considers: []
+    class_local: D
+    class_graph: D
+    class_local_potential: D
+    class_graph_potential: D
+  5.23.2.4:
+    process: '5.23'
+    label: Анализ сведений о найденных уязвимостях и решение об устранении
+    obligation: mandatory
+    confirmed_by:
+    - 5.23.3.3
+    inferred: false
+    considers:
+    - 5.23.3.2
+    class_local: E
+    class_graph: E
+    class_local_potential: E
+    class_graph_potential: E
+  5.23.2.5:
+    process: '5.23'
+    label: Оценка актуальности и критичности уязвимостей из внешних источников
+    obligation: mandatory
+    confirmed_by:
+    - 5.23.3.4
+    inferred: false
+    considers:
+    - 5.23.3.3
+    class_local: E
+    class_graph: E
+    class_local_potential: E
+    class_graph_potential: E
+  5.24.2.1:
+    process: '5.24'
+    label: Регламент поиска ошибок и уязвимостей при эксплуатации
+    obligation: mandatory
+    confirmed_by:
+    - 5.24.3.1
+    inferred: false
+    considers:
+    - 5.6.3.1
+    - 5.7.3.1
+    - 5.7.3.3
+    class_local: D
+    class_graph: E
+    class_local_potential: D
+    class_graph_potential: E
+  5.24.2.2:
+    process: '5.24'
+    label: Регулярная актуализация сведений об уязвимостях из открытых источников
+    obligation: mandatory
+    confirmed_by:
+    - 5.24.3.2
+    inferred: false
+    considers:
+    - 5.16.3.2
+    - 5.24.3.1
+    class_local: E
+    class_graph: E
+    class_local_potential: T
+    class_graph_potential: D
+  5.24.2.3:
+    process: '5.24'
+    label: Регулярные проверки кода и конфигураций
+    obligation: discretionary
+    confirmed_by:
+    - 5.24.3.2
+    inferred: true
+    considers:
+    - 5.24.3.1
+    class_local: E
+    class_graph: E
+    class_local_potential: T
+    class_graph_potential: D
+  5.24.2.4:
+    process: '5.24'
+    label: Оценка найденных ошибок на наличие уязвимостей
+    obligation: discretionary
+    confirmed_by:
+    - 5.24.3.2
+    inferred: true
+    considers: []
+    class_local: E
+    class_graph: E
+    class_local_potential: T
+    class_graph_potential: T
+  5.25.2.1:
+    process: '5.25'
+    label: Регламент вывода ПО из эксплуатации
+    obligation: mandatory
+    confirmed_by:
+    - 5.25.3.1
+    inferred: false
+    considers: []
+    class_local: D
+    class_graph: D
+    class_local_potential: D
+    class_graph_potential: D
+  5.25.2.2:
+    process: '5.25'
+    label: Информирование о прекращении поддержки
+    obligation: mandatory
+    confirmed_by: []
+    inferred: false
+    considers: []
+    class_local: '0'
+    class_graph: '0'
+    class_local_potential: '0'
+    class_graph_potential: '0'

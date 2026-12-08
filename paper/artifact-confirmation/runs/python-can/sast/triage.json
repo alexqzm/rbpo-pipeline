@@ -1,0 +1,145 @@
+{
+  "fail_on": "error",
+  "items": [
+    {
+      "rule": "semgrep-rules.python.lang.security.audit.non-literal-import",
+      "level": "warning",
+      "path": "can/_entry_points.py",
+      "line": 15,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": false
+    },
+    {
+      "rule": "semgrep-rules.python.lang.security.audit.non-literal-import",
+      "level": "warning",
+      "path": "can/interface.py",
+      "line": 42,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": false
+    },
+    {
+      "rule": "semgrep-rules.python.lang.security.audit.dangerous-subprocess-use-audit",
+      "level": "error",
+      "path": "can/interfaces/socketcan/utils.py",
+      "line": 54,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": true
+    },
+    {
+      "rule": "semgrep-rules.python.lang.security.use-defused-xml",
+      "level": "error",
+      "path": "can/interfaces/socketcand/socketcand.py",
+      "line": 18,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": true
+    },
+    {
+      "rule": "semgrep-rules.python.lang.security.audit.network.avoid-bind-to-all-interfaces",
+      "level": "note",
+      "path": "can/interfaces/udp_multicast/bus.py",
+      "line": 258,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": false
+    },
+    {
+      "rule": "semgrep-rules.python.lang.security.insecure-hash-algorithm-md5",
+      "level": "warning",
+      "path": "can/io/mf4.py",
+      "line": 138,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": false
+    },
+    {
+      "rule": "semgrep-rules.python.lang.security.audit.formatted-sql-query",
+      "level": "warning",
+      "path": "can/io/sqlite.py",
+      "line": 61,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": false
+    },
+    {
+      "rule": "semgrep-rules.python.sqlalchemy.security.sqlalchemy-execute-raw-query",
+      "level": "error",
+      "path": "can/io/sqlite.py",
+      "line": 61,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": true
+    },
+    {
+      "rule": "semgrep-rules.python.lang.security.audit.formatted-sql-query",
+      "level": "warning",
+      "path": "can/io/sqlite.py",
+      "line": 79,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": false
+    },
+    {
+      "rule": "semgrep-rules.python.sqlalchemy.security.sqlalchemy-execute-raw-query",
+      "level": "error",
+      "path": "can/io/sqlite.py",
+      "line": 79,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": true
+    },
+    {
+      "rule": "semgrep-rules.python.lang.security.audit.formatted-sql-query",
+      "level": "warning",
+      "path": "can/io/sqlite.py",
+      "line": 87,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": false
+    },
+    {
+      "rule": "semgrep-rules.python.sqlalchemy.security.sqlalchemy-execute-raw-query",
+      "level": "error",
+      "path": "can/io/sqlite.py",
+      "line": 87,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": true
+    },
+    {
+      "rule": "semgrep-rules.python.lang.security.audit.formatted-sql-query",
+      "level": "warning",
+      "path": "can/io/sqlite.py",
+      "line": 183,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": false
+    },
+    {
+      "rule": "semgrep-rules.python.sqlalchemy.security.sqlalchemy-execute-raw-query",
+      "level": "error",
+      "path": "can/io/sqlite.py",
+      "line": 183,
+      "verdict": "untriaged",
+      "reason": "",
+      "expired_decisions": [],
+      "blocking": true
+    }
+  ]
+}

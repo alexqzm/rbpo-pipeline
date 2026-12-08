@@ -1,0 +1,15 @@
+{
+  "artifact": "5.13.3.6",
+  "state": "P",
+  "files": [
+    "verify/repro.json",
+    "build/SHA256SUMS",
+    "rebuild/SHA256SUMS"
+  ],
+  "summary": {
+    "outputs": 2,
+    "differ": 0
+  },
+  "note": "две независимые сборки дали побитово одинаковые результаты (2)",
+  "producer": "rbpo-pipeline"
+}

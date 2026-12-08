@@ -1,0 +1,18 @@
+{
+  "artifact": "5.10.3.2",
+  "state": "P",
+  "files": [
+    "sast/tools.json"
+  ],
+  "summary": {
+    "tools": [
+      {
+        "name": "Semgrep OSS",
+        "version": "1.182.1"
+      }
+    ],
+    "uncovered": []
+  },
+  "note": "инструменты: Semgrep OSS 1.182.1; языки: Python",
+  "producer": "rbpo-pipeline"
+}
